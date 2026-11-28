@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:18:05+01:00",
+ "updated": "2026-11-28T18:57:30+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -135,16 +135,16 @@
    "team": "Linköping HC J20",
    "lg": "U20 Nationell",
    "dr": "2026 R6 #187",
-   "s": "16 GP · 8-8 · 3.04 GAA · .884",
+   "s": "17 GP · 8-9 · 3.02 GAA · .883",
    "l5": "",
    "l5p": -1,
    "note": "Dansk målvakt som flyttade från Frederikshavn till Linköping i somras.",
    "raw": {
-    "gpi": 16,
-    "svs": 365,
-    "ga": 48,
+    "gpi": 17,
+    "svs": 384,
+    "ga": 51,
     "w": 8,
-    "l": 8
+    "l": 9
    }
   }
  ],
@@ -195,6 +195,26 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-11-28-Joki-2701489",
+   "d": "2026-11-28",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK föll 1–3 mot Ilves",
+   "game": "Ilves 3–1 HIFK",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
+   "id": "2026-11-28-Wilde Larsen-HV",
+   "d": "2026-11-28",
+   "who": "Anton Emil Wilde Larsen",
+   "kind": "news",
+   "title": "Wilde Larsen stod när Linköping föll 3–4 efter förlängning mot HV 71",
+   "game": "HV 71 4–3 Linköping HC",
+   "sum": "19 räddningar, 3 insläppta mål.",
+   "auto": true
+  },
   {
    "id": "2026-11-27-Schmidt-1023353",
    "d": "2026-11-27",
@@ -307,24 +327,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Wilde Larsen",
-   "club": "Linköping HC J20",
-   "t": "2026-11-28T13:00:00Z",
-   "opp": "HV 71 J20",
-   "s": "HV 71",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-11-28T15:00:00Z",
-   "opp": "Ilves",
-   "s": "Ilves",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Fegaras",
@@ -548,6 +550,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Wilde Larsen",
+   "club": "Linköping HC J20",
+   "t": "2026-12-05T14:00:00Z",
+   "opp": "BIK Karlskoga J20",
+   "s": "Karlskoga",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2026-12-06T02:00:00Z",
    "opp": "San Jose Barracuda",
@@ -578,9 +589,15 @@
  ],
  "top": [
   {
-   "t": "Våldsamma protester i Albaniens huvudstad",
-   "sum": "Våldsamma protester slås under lördagen ned av polis i Albaniens huvudstad Tirana, enligt lokala medier. Sammandrabbningar har skett utanför premiärminister Edi Ramas kansli, och demonstranter ska ha kastat brandbomber enligt tidningen Shqiptarja.",
-   "url": "https://www.svt.se/nyheter/utrikes/valdsamma-protester-i-albaniens-huvudstad",
+   "t": "Netanyahu föreslår Eisenkot som premiärminister",
+   "sum": "Benjamin Netanyahu föreslår att han och oppositionsledaren Gadi Eisenkot turas om premiärministerposten.",
+   "url": "https://www.svt.se/nyheter/utrikes/netanyahu-foreslar-eisenkot-som-premiarminister",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "SD viktigaste partiet att motverka för C-väljare",
+   "sum": "Centerpartiet är det parti där störst andel väljare uppger att de röstade för att motverka andra partier. Nästan alla C-väljare som fick följdfrågan om vilka partier de ville motverka pekade i första hand ut Sverigedemokraterna. Det visar opublicerade siffror från Indikator Opinion som läckt till SVT från en annan källa.",
+   "url": "https://www.svt.se/nyheter/inrikes/sd-viktigaste-partiet-att-motverka-for-c-valjare",
    "src": "SVT Nyheter"
   },
   {
@@ -600,13 +617,7 @@
    "sum": "Månaderna efter valet har dominerats av en lång och komplicerad regeringsbildning – och därmed en intensiv mediebevakning.\n\nHur kommer det sig att vissa partier synts mer än andra i rutan? Och varför hänvisar SVT så ofta till anonyma källor? Hör Christofer Brask, ställföreträdande ansvarig utgivare SVT Nyheter & Samhälle, om politikbevakningen.",
    "url": "https://www.svt.se/nyheter/video/0de8d5cb53e18d94-utgivaren-fragan-om-politik-som-vi-staller-till-oss-sjalva-varje-dag",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ukraina försöker strypa Rysslands väg till Krim",
-   "sum": "Sedan Ukraina sprängde bilbron mellan Ryssland och ockuperade Krim-halvön har de ryska förbanden där allt svårare att få försörjning. Genom utökade drönarattacker längs den enda landförbindelsen försöker Ukraina nu strypa viktiga militära transporter dit och isolera Krim.",
-   "url": "https://www.svt.se/nyheter/utrikes/ukraina-forsoker-strypa-rysslands-vag-till-krym",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-11-28T14:18+01:00"
+ "topUpdated": "2026-11-28T18:57+01:00"
 }
