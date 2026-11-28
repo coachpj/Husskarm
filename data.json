@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:57:30+01:00",
+ "updated": "2026-11-28T23:00:32+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "21 GP · 7 M · 21 A · 28 P · +8",
-   "l5": "2+1=3",
-   "l5p": 3,
+   "s": "22 GP · 7 M · 21 A · 28 P · +8",
+   "l5": "2+0=2",
+   "l5p": 2,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -95,9 +95,9 @@
    "team": "Cornell",
    "lg": "NCAA",
    "dr": "",
-   "s": "8 GP · 0 M · 5 A · 5 P · +2",
-   "l5": "0+4=4",
-   "l5p": 4,
+   "s": "9 GP · 0 M · 5 A · 5 P · +3",
+   "l5": "0+3=3",
+   "l5p": 3,
    "note": "Seniorår och given ankare i Cornells backlinje. Ännu ej kontrakterad av Dallas."
   },
   {
@@ -216,6 +216,16 @@
    "auto": true
   },
   {
+   "id": "2026-11-28-Fegaras-Maine",
+   "d": "2026-11-28",
+   "who": "George Fegaras",
+   "kind": "news",
+   "title": "Fegaras poänglös när Cornell vann 3–2 mot Maine",
+   "game": "Cornell 3–2 Maine",
+   "sum": "+1 i plus/minus, 1 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-11-27-Schmidt-1023353",
    "d": "2026-11-27",
    "who": "Cameron Schmidt",
@@ -327,15 +337,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Fegaras",
-   "club": "Cornell",
-   "t": "2026-11-28T17:00:00Z",
-   "opp": "University of Maine",
-   "s": "Maine",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -589,12 +590,6 @@
  ],
  "top": [
   {
-   "t": "Netanyahu föreslår Eisenkot som premiärminister",
-   "sum": "Benjamin Netanyahu föreslår att han och oppositionsledaren Gadi Eisenkot turas om premiärministerposten.",
-   "url": "https://www.svt.se/nyheter/utrikes/netanyahu-foreslar-eisenkot-som-premiarminister",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "SD viktigaste partiet att motverka för C-väljare",
    "sum": "Centerpartiet är det parti där störst andel väljare uppger att de röstade för att motverka andra partier. Nästan alla C-väljare som fick följdfrågan om vilka partier de ville motverka pekade i första hand ut Sverigedemokraterna. Det visar opublicerade siffror från Indikator Opinion som läckt till SVT från en annan källa.",
    "url": "https://www.svt.se/nyheter/inrikes/sd-viktigaste-partiet-att-motverka-for-c-valjare",
@@ -617,7 +612,13 @@
    "sum": "Månaderna efter valet har dominerats av en lång och komplicerad regeringsbildning – och därmed en intensiv mediebevakning.\n\nHur kommer det sig att vissa partier synts mer än andra i rutan? Och varför hänvisar SVT så ofta till anonyma källor? Hör Christofer Brask, ställföreträdande ansvarig utgivare SVT Nyheter & Samhälle, om politikbevakningen.",
    "url": "https://www.svt.se/nyheter/video/0de8d5cb53e18d94-utgivaren-fragan-om-politik-som-vi-staller-till-oss-sjalva-varje-dag",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Mordvåg i Johannesburg väcker liv i våldsdebatt",
+   "sum": "Mellan juli och september i år mördades nära 600 kvinnor i Sydafrika, enligt ny statistik från landet. Siffrorna är i linje med landets skyhöga nivåer av dödligt våld. Efter en mordvåg i Johannesburg gav sig människor ut på gatorna för att protesterna.",
+   "url": "https://www.svt.se/nyheter/utrikes/mordvag-i-johannesburg-vacker-liv-i-valdsdebatt",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-11-28T18:57+01:00"
+ "topUpdated": "2026-11-28T23:00+01:00"
 }
