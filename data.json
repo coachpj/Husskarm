@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:10:43+01:00",
+ "updated": "2026-11-29T10:05:46+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -666,21 +666,15 @@
  ],
  "top": [
   {
-   "t": "Bondi Beach-hjälte får tapperhetsutmärkelse efter insatsen i Sydney",
-   "sum": "Ahmed al-Ahmed övermannade och lyckades avväpna en av gärningsmännen under terrordådet på Bondi Beach 2025. Nu tilldelas han Australiens högsta civila utmärkelse för tapperhet, rapporterar Reuters.",
-   "url": "https://www.svt.se/nyheter/utrikes/bondi-hjalte-far-tapperhetsutmarkelse",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "29 november: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/29-november-nattens-nyheter-ptph8e",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "I dag avgörs Centerpartiets hållning i regeringsfrågan",
    "sum": "Klockan 13 i dag inleds Centerpartiets möte där de ska ta ställning till om partiet kan ingå i en borgerlig regering. På lördagskvällen hade ja-sidan övertaget.",
    "url": "https://www.svt.se/nyheter/inrikes/vagvalet-i-dag-avgors-centerpartiets-hallning-i-regeringsfragn",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Senaste nytt om valet 2026",
+   "sum": "Söndagen den 13 september 2026 är det val i Sverige och maktkampen är igång. Här kan du följa senaste nytt inom svensk politik",
+   "url": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026",
    "src": "SVT Nyheter"
   },
   {
@@ -690,11 +684,17 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Senaste nytt om valet 2026",
-   "sum": "Söndagen den 13 september 2026 är det val i Sverige och maktkampen är igång. Här kan du följa senaste nytt inom svensk politik",
-   "url": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026",
+   "t": "Efter C:s ”ödesmöte” – det här händer nu",
+   "sum": "Efter ett extrainsatt möte har Centerpartiets ledning beslutat att man vill rösta igenom Ulf Kristersson (M) till statsminister. Nu återstår de här stegen C måste ta om Sverige ska få en regering på måndag.",
+   "url": "https://www.svt.se/nyheter/inrikes/efter-cs-odesmote-det-har-hander-nu",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Utgivaren: Frågan om politik som vi ställer till oss själva varje dag",
+   "sum": "Månaderna efter valet har dominerats av en lång och komplicerad regeringsbildning – och därmed en intensiv mediebevakning.\n\nHur kommer det sig att vissa partier synts mer än andra i rutan? Och varför hänvisar SVT så ofta till anonyma källor? Hör Christofer Brask, ställföreträdande ansvarig utgivare SVT Nyheter & Samhälle, om politikbevakningen.",
+   "url": "https://www.svt.se/nyheter/video/0de8d5cb53e18d94-utgivaren-fragan-om-politik-som-vi-staller-till-oss-sjalva-varje-dag",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-11-29T07:10+01:00"
+ "topUpdated": "2026-11-29T10:05+01:00"
 }
