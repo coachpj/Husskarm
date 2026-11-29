@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:05:46+01:00",
+ "updated": "2026-11-29T14:19:08+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -636,6 +636,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Wilde Larsen",
+   "club": "Linköping HC J20",
+   "t": "2026-12-06T11:00:00Z",
+   "opp": "Färjestad BK J20",
+   "s": "Färjestad",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-10T00:30:00Z",
    "opp": "Toronto Maple Leafs",
@@ -666,21 +675,15 @@
  ],
  "top": [
   {
-   "t": "I dag avgörs Centerpartiets hållning i regeringsfrågan",
-   "sum": "Klockan 13 i dag inleds Centerpartiets möte där de ska ta ställning till om partiet kan ingå i en borgerlig regering. På lördagskvällen hade ja-sidan övertaget.",
-   "url": "https://www.svt.se/nyheter/inrikes/vagvalet-i-dag-avgors-centerpartiets-hallning-i-regeringsfragn",
+   "t": "Statsvetaren: C riskerar att spricka efter avgörandet",
+   "sum": "Centerpartiet är djupt splittrat inför söndagens avgörande om partiets hållning i regeringsfrågan. Motsättningarna riskerar att leda till en parlamentarisk kris och en partisprängning, menar statsvetaren Tommy Möller. – Det är en exceptionellt ovanlig situation, säger han.",
+   "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-c-riskerar-att-spricka-efter-avgorandet",
    "src": "SVT Nyheter"
   },
   {
    "t": "Senaste nytt om valet 2026",
    "sum": "Söndagen den 13 september 2026 är det val i Sverige och maktkampen är igång. Här kan du följa senaste nytt inom svensk politik",
    "url": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "SD viktigaste partiet att motverka för C-väljare",
-   "sum": "Centerpartiet är det parti där störst andel väljare uppger att de röstade för att motverka andra partier. Nästan alla C-väljare som fick följdfrågan om vilka partier de ville motverka pekade i första hand ut Sverigedemokraterna. Det visar opublicerade siffror från Indikator Opinion som läckt till SVT från en annan källa.",
-   "url": "https://www.svt.se/nyheter/inrikes/sd-viktigaste-partiet-att-motverka-for-c-valjare",
    "src": "SVT Nyheter"
   },
   {
@@ -694,7 +697,13 @@
    "sum": "Månaderna efter valet har dominerats av en lång och komplicerad regeringsbildning – och därmed en intensiv mediebevakning.\n\nHur kommer det sig att vissa partier synts mer än andra i rutan? Och varför hänvisar SVT så ofta till anonyma källor? Hör Christofer Brask, ställföreträdande ansvarig utgivare SVT Nyheter & Samhälle, om politikbevakningen.",
    "url": "https://www.svt.se/nyheter/video/0de8d5cb53e18d94-utgivaren-fragan-om-politik-som-vi-staller-till-oss-sjalva-varje-dag",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Arbetsförmedlingen raderar 4 000 jobb – misstänkt AI-fusk",
+   "sum": "Ett nystartat rekryteringsbolag har annonserat över 4 000 tjänster på Platsbanken. Tusentals jobbsökande intervjuades av en AI-bot. Efter att SVT kontaktade Arbetsförmedlingen togs annonserna ned. – Det finns inget bakomliggande arbete, säger Hans Larsson, presschef på Arbetsförmedlingen.",
+   "url": "https://www.svt.se/nyheter/granskning/arbetsformedlingen-raderar-4-000-jobb-misstankt-ai-fusk",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-11-29T10:05+01:00"
+ "topUpdated": "2026-11-29T14:19+01:00"
 }
