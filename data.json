@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:19:08+01:00",
+ "updated": "2026-11-29T18:58:31+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -19,8 +19,8 @@
    "lg": "WHL",
    "dr": "2026 R2 #59",
    "s": "23 GP · 3 M · 12 A · 15 P · −5",
-   "l5": "0+5=5",
-   "l5p": 5,
+   "l5": "0+4=4",
+   "l5p": 4,
    "note": "Dallas högsta val 2026. Klar för Western Michigan (NCAA) från 2027-28."
   },
   {
@@ -363,15 +363,6 @@
  "next": [
   {
    "team": "prospect",
-   "who": "Wilde Larsen",
-   "club": "Linköping HC J20",
-   "t": "2026-11-29T15:00:00Z",
-   "opp": "Frölunda HC J20",
-   "s": "Frölunda",
-   "home": false
-  },
-  {
-   "team": "prospect",
    "who": "Sharkey",
    "club": "Northeastern",
    "t": "2026-11-29T19:00:00Z",
@@ -645,6 +636,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-06T15:30:00Z",
+   "opp": "Nybro Vikings IF",
+   "s": "Nybro Vikings",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-10T00:30:00Z",
    "opp": "Toronto Maple Leafs",
@@ -675,9 +675,9 @@
  ],
  "top": [
   {
-   "t": "Statsvetaren: C riskerar att spricka efter avgörandet",
-   "sum": "Centerpartiet är djupt splittrat inför söndagens avgörande om partiets hållning i regeringsfrågan. Motsättningarna riskerar att leda till en parlamentarisk kris och en partisprängning, menar statsvetaren Tommy Möller. – Det är en exceptionellt ovanlig situation, säger han.",
-   "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-c-riskerar-att-spricka-efter-avgorandet",
+   "t": "Centerpartiet säger ja till Ulf Kristersson (M)",
+   "sum": "Centerpartiets förtroenderåd har röstat ja till att ingå i en borgerlig regering med Ulf Kristersson (M) som statsminister. – Det är ett beslut som gör att Sverige äntligen kan få en regering, säger Elisabeth Thand Ringqvist (C) vid en pressträff.",
+   "url": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m",
    "src": "SVT Nyheter"
   },
   {
@@ -687,9 +687,9 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Efter C:s ”ödesmöte” – det här händer nu",
-   "sum": "Efter ett extrainsatt möte har Centerpartiets ledning beslutat att man vill rösta igenom Ulf Kristersson (M) till statsminister. Nu återstår de här stegen C måste ta om Sverige ska få en regering på måndag.",
-   "url": "https://www.svt.se/nyheter/inrikes/efter-cs-odesmote-det-har-hander-nu",
+   "t": "Statsvetaren: C riskerar att spricka efter avgörandet",
+   "sum": "Centerpartiet är djupt splittrat inför söndagens avgörande om partiets hållning i regeringsfrågan. Motsättningarna riskerar att leda till en parlamentarisk kris och en partisprängning, menar statsvetaren Tommy Möller. – Det är en exceptionellt ovanlig situation, säger han.",
+   "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-c-riskerar-att-spricka-efter-avgorandet",
    "src": "SVT Nyheter"
   },
   {
@@ -705,5 +705,5 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-11-29T14:19+01:00"
+ "topUpdated": "2026-11-29T18:58+01:00"
 }
