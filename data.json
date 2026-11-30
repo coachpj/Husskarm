@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:42:39+01:00",
+ "updated": "2026-11-30T14:39:32+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -199,6 +199,16 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-11-29-Schmidt-1023365",
+   "d": "2026-11-29",
+   "who": "Cameron Schmidt",
+   "kind": "out",
+   "title": "Schmidt inte med när Victoria föll 2–6 mot Seattle",
+   "game": "Victoria Royals 2–6 Seattle Thunderbirds",
+   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
+   "auto": true
+  },
   {
    "id": "2026-11-29-Vaněček-1023364",
    "d": "2026-11-29",
@@ -657,15 +667,9 @@
  ],
  "top": [
   {
-   "t": "Nu röstar riksdagen efter C:s vägval: ”Chock”",
-   "sum": "Det tog 78 dagar efter valet. Två misslyckade statsministeromröstningar. Ett splittrat förtroenderåd med knapp majoritet – och extraförlängda sonderingsuppdrag. Nu kan Sverige vara på väg att få en ny statsminister. – Centerpartiet befinner sig i chock, säger SVT:s politikreporter Kristoffer Törnmalm i Morgonstudion.",
-   "url": "https://www.svt.se/nyheter/inrikes/nu-rostar-riksdagen-efter-cs-vagval-chock",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "I dag kan Ulf Kristersson bli vald till statsminister – vad undrar du?",
-   "sum": "Ulf Kristersson (M) kan i dag väljas till statsminister på nytt. Vad undrar du inför omröstningen? Ställ dina frågor till SVT:s Karolina Skoglund, Tomas Nordenskiöld och inrikespolitiske kommentatorn Elisabeth Marmorstein. Frågorna besvaras klockan 10.00 i SVT:s sändning ”Publikens frågor” och i efterföljande chatt.",
-   "url": "https://www.svt.se/nyheter/inrikes/i-dag-kan-ulf-kristersson-bli-vald-till-statsminister-vad-undrar-du",
+   "t": "Riksdagen röstar om Ulf Kristersson – så sänder SVT",
+   "sum": "I dag röstar riksdagen om talmannens förslag att utse Moderaternas partiledare Ulf Kristersson till statsminister. Här är alla sändningstider i SVT Play.",
+   "url": "https://www.svt.se/nyheter/inrikes/riksdagen-rostar-om-ulf-kristersson-sa-sander-svt",
    "src": "SVT Nyheter"
   },
   {
@@ -675,17 +679,23 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analys: ”Frågan är hur stryktålig Kristersson är”",
-   "sum": "Efter Centerpartiets beslut är manegen krattad för en borgerlig fyrpartiregering. Borgerliga politiker drömmer om Alliansens återkomst. Men mycket är annorlunda den här gången. Kristerssons nya regering blir svag och riskerar nederlag i riksdagen. Frågan blir snarare hur stryktålig Kristersson är.",
-   "url": "https://www.svt.se/nyheter/inrikes/fragan-ar-hur-stryktalig-kristersson-ar",
+   "t": "Kristersson (M) vald till statsminister – presenterar ”Samarbetsregeringen”",
+   "sum": "Under måndagen röstades Ulf Kristersson (M) igenom som statsminister i riksdagen. Han kommer bilda ”Samarbetsregeringen” tillsammans med C, KD och L. Det meddelade partierna på en gemensam pressträff innan omröstningen. – Vi vill skicka en signal att vi är vana vid att samarbeta mellan varandra, säger Kristersson på pressträffen.",
+   "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Gula varningar för ishalka: ”Svårbedömt”",
-   "sum": "SMHI har utfärdat gula varningar för plötslig ishalka i flera delar av landet inför natten mot tisdag.",
-   "url": "https://www.svt.se/nyheter/inrikes/gula-varningar-for-ishalka-svarbedomt",
+   "t": "Här är centerpartisterna som kan knipa ministerposter",
+   "sum": "Centerpartiets besked om att rösta ja till Ulf Kristersson som statsminister har blottat en djup splittring i partiet. Samtidigt väntas partiet få flera tunga ministerposter i en ny regering. Hur påverkar den interna turbulensen vilka som får ta plats i regeringen? – Jag tror det blir väldigt svårt för Elisabeth Thand Ringqvist, säger politikreporter Kristoffer Törnmalm i Morgonstudion.",
+   "url": "https://www.svt.se/nyheter/inrikes/har-ar-centerpartisterna-som-kan-knipa-ministerposter",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Här är Ulf Kristerssons stökiga väg till makten",
+   "sum": "Dagarna efter valet var det få som trodde att Sveriges statsminister de kommande fyra åren skulle heta Ulf Kristersson. Men så blev det.\n\nNär M-ledaren nu återigen intar statsministerposten gör han det med en omtumlande tid bakom sig.",
+   "url": "https://www.svt.se/nyheter/video/67c0a4b82e638e38-vem-ar-ulf-kristersson",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-11-30T10:42+01:00"
+ "topUpdated": "2026-11-30T14:39+01:00"
 }
