@@ -611,7 +611,7 @@ def ahl_result_doc(g, team_id):
 # ---------------------------------------------------------------- DAGENS STÖRSTA NYHETER (SVT)
 # En nyhet per händelse: rubriker som delar två eller fler "tunga" ord räknas som samma sak.
 SVT_META = re.compile(r"^(senaste nytt|just nu|live|direkt|minut för minut|tipsa)\b|så sänder svt|se hela|sändningstider", re.I)
-SVT_STOP = set("och att det som för med till på av den har inte ett en om är vid efter så nu här kan blir ska vill från sina sitt sin över under efter mellan också hela inför detta efter".split())
+SVT_STOP = set("och att det som för med till på av den har inte ett en om är vid efter så nu här kan blir ska vill från sina sitt sin över under efter mellan också hela inför detta efter säger enligt måndagen tisdagen onsdagen torsdagen fredagen lördagen söndagen samtidigt därför eftersom mycket flera några många andra första innan redan kommer kunde skulle måste ville blev fått gjort sedan just".split())
 def topic_words(title):
     return {w for w in re.findall(r"[a-zåäöéü]{4,}", title.lower()) if w not in SVT_STOP}
 
@@ -697,8 +697,9 @@ def mix_top(svt, omni, n=5):
     for i in range(max(len(svt), len(omni))):
         for src in (svt, omni):
             if i < len(src) and len(out) < n:
-                w = topic_words(src[i]["t"])
-                if any(len(w & prev) >= 2 for prev in taken):
+                # ordstammar (6 tecken) ur rubrik+ingress: "regeringen"/"regeringsfrågan" räknas som samma ord
+                w = {x[:6] for x in topic_words(src[i]["t"] + " " + src[i].get("sum", ""))}
+                if any(len(w & prev) >= 2 for prev in taken):   # samma händelse som en redan vald nyhet
                     continue
                 taken.append(w)
                 out.append(src[i])
@@ -816,9 +817,9 @@ def main():
 
     # dagens största nyheter
     try:
-        svt = svt_top()
+        svt = svt_top(8)
         try:
-            omni = omni_top()
+            omni = omni_top(8)
         except Exception as e:
             log(f"FEL Omni: {e}")
             omni = []

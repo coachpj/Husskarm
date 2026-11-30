@@ -1347,7 +1347,7 @@
     if (el("topShort")) el("topShort").innerHTML = STOP.length ? topRows(window.innerHeight > 900 ? 5 : 4, window.innerHeight > 900) : empty;
   }
   function newsDetail() {
-    var s = '<h2>Nyheter</h2><p class="muted small">De största nyheterna just nu enligt SVT:s förstasida' + (STOPAT ? ' · hämtade ' + esc(STOPAT.substr(11, 5)) : '') + '. Uppdateras fem gånger per dygn.</p>';
+    var s = '<h2>Nyheter</h2><p class="muted small">De största nyheterna just nu från SVT och Omni' + (STOPAT ? ' · hämtade ' + esc(STOPAT.substr(11, 5)) : '') + '. Uppdateras fem gånger per dygn.</p>';
     for (var i = 0; i < STOP.length; i++)
       s += '<div class="row"><div class="what">' + esc(STOP[i].t) + '<div class="sub">' + esc(STOP[i].sum || "") + '</div></div></div>';
     return s;
