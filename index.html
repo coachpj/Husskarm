@@ -1615,7 +1615,7 @@
   // ---------- Mina dagar (Google-kalendern via Apps Script) ----------
   // Ingen kalenderdata finns i den här filen. En skärm visar rutan först när den har nyckeln:
   // öppna sidan en gång med ?k=NYCKEL i adressen (sparas sedan på enheten).
-  var MD_URL = ""; // adressen till Apps Script-webbappen (slutar på /exec)
+  var MD_URL = "https://script.google.com/macros/s/AKfycbwh2eHmxx3RNVnHdW-xnr8VLSZQ7KcgfnRZ_J4g-HxcPkO_MTd5BWpbDzNDV2pDRkad/exec"; // adressen till Apps Script-webbappen (slutar på /exec)
   var MD = null, MD_ERR = "";
   function mdKey() {
     var m = /[?&]k=([A-Za-z0-9]+)/.exec(location.search);
