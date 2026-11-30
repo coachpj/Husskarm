@@ -202,6 +202,14 @@
   .nxdense .nxs { font-size: 13px; padding: 2px 0; }
   #viewTv .nxdense .nxs { font-size: 12px; padding: 1px 0; line-height: 1.25; }
   #viewTv .nxdense .nxhead { margin: 1px 0; }
+  .kr { display: -webkit-flex; display: flex; padding: 3px 0; border-top: 1px solid #2a3039; font-size: 15px; }
+  .nxhead + .kr { border-top: 0; }
+  .kr .kw { width: 56px; color: #a9b0bb; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .kr .kt { -webkit-flex: 1; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kr .kl { color: #8a93a0; font-size: 13px; }
+  .kr.none .kt { color: #6f7884; }
+  #viewTv .kr { font-size: 16px; padding: 4px 0; }
+  #viewTv .kr .kw { width: 62px; }
   .nxhead { font-size: 12px; color: #8a93a0; letter-spacing: 1px; text-transform: uppercase; margin: 4px 0 2px; -webkit-column-span: all; column-span: all; }
   .tn { font-size: 15px; line-height: 1.3; padding: 5px 0; border-top: 1px solid #2a3039; }
   .tn:first-child { border-top: 0; }
@@ -297,6 +305,10 @@
       <div class="label">Natten · Stars &amp; prospects <span class="pill" id="prosDate">17 nov</span></div><div class="more">›</div>
       <div id="gamesShort"></div>
     </div>
+    <div class="tile" id="mdTile" data-open="md" style="display:none">
+      <div class="label">Mina dagar</div><div class="more">›</div>
+      <div id="mdShort"></div>
+    </div>
     <div class="tile" data-open="news">
       <div class="label">Nyheter · största just nu</div><div class="more">›</div>
       <div id="topShort"></div>
@@ -331,6 +343,7 @@
     <div class="tile tvw2"><div class="label">Natten · Stars &amp; prospects <span class="pill" id="tvDate"></span></div><div id="tvGames"></div></div>
     <div class="tile tvw1"><div class="label">Kommande matcher · svensk tid</div><div id="tvNext"></div></div>
     <div class="tile tvw1"><div class="label">Hetast · poäng senaste 5</div><div id="tvPros"></div></div>
+    <div class="tile tvw1" id="tvMdTile" style="display:none"><div class="label">Mina dagar</div><div id="tvMd"></div></div>
    </div>
    <div class="tvfoot" id="tvFoot"></div>
   </div>
@@ -1599,8 +1612,71 @@
     }
   };
 
+  // ---------- Mina dagar (Google-kalendern via Apps Script) ----------
+  // Ingen kalenderdata finns i den här filen. En skärm visar rutan först när den har nyckeln:
+  // öppna sidan en gång med ?k=NYCKEL i adressen (sparas sedan på enheten).
+  var MD_URL = ""; // adressen till Apps Script-webbappen (slutar på /exec)
+  var MD = null, MD_ERR = "";
+  function mdKey() {
+    var m = /[?&]k=([A-Za-z0-9]+)/.exec(location.search);
+    if (m) { try { localStorage.setItem("kal-nyckel", m[1]); } catch (e) {} return m[1]; }
+    try { return localStorage.getItem("kal-nyckel") || ""; } catch (e) { return ""; }
+  }
+  function mdOn() { return !!(MD_URL && mdKey()); }
+  function loadMd() {
+    if (!mdOn()) return;
+    var cb = "mdCb" + RD.now(), sc = document.createElement("script"), done = false;
+    window[cb] = function (j) {
+      done = true; window[cb] = undefined; if (sc.parentNode) sc.parentNode.removeChild(sc);
+      if (j && j.ok) { MD = j.ev || []; MD_ERR = ""; } else MD_ERR = (j && j.fel === "nyckel") ? "Fel nyckel" : "Kunde inte hämta kalendern";
+      renderMd();
+    };
+    sc.onerror = function () { if (!done) { MD_ERR = "Kunde inte hämta kalendern"; renderMd(); } };
+    sc.src = MD_URL + "?k=" + encodeURIComponent(mdKey()) + "&callback=" + cb + "&t=" + RD.now();
+    document.body.appendChild(sc);
+  }
+  function mdDays(n) {
+    var today = dayStart(SE()), now = SE(), out = [], i, j, k;
+    for (i = 0; i < n; i++) { var a = new Date(today.getTime()); a.setDate(a.getDate() + i); var b = new Date(a.getTime()); b.setDate(b.getDate() + 1); out.push([a, b, []]); }
+    for (k = 0; k < (MD || []).length; k++) {
+      var e = MD[k], s = parseLocal(e.s), en = parseLocal(e.e);
+      if (!e.h && en < now) continue; // redan passerat
+      for (j = 0; j < out.length; j++) if (s < out[j][1] && en > out[j][0]) out[j][2].push({ e: e, s: s, first: s >= out[j][0] });
+    }
+    for (j = 0; j < out.length; j++) out[j][2].sort(function (x, y) { return ((x.e.h ? 0 : 1) - (y.e.h ? 0 : 1)) || (x.s - y.s); });
+    return out;
+  }
+  function mdRow(o, place) {
+    var e = o.e, w = e.h ? "heldag" : o.first ? hm(o.s) : "forts.";
+    return '<div class="kr"><span class="kw">' + w + '</span><span class="kt">' + (e.r ? "🏒 " : "") + esc(e.t) +
+      (place && e.l ? ' <span class="kl">· ' + esc(e.l) + '</span>' : '') + '</span></div>';
+  }
+  function mdList(nDays, maxLines, place) {
+    if (!MD) return '<div class="muted small">' + (MD_ERR || "Hämtar…") + '</div>';
+    var days = mdDays(nDays), s = "", used = 0, i, j;
+    for (i = 0; i < days.length && used < maxLines; i++) {
+      var it = days[i][2];
+      s += '<div class="nxhead">' + dayName(days[i][0]) + '</div>'; used++;
+      if (!it.length) { s += '<div class="kr none"><span class="kt">Inget inplanerat</span></div>'; used++; continue; }
+      for (j = 0; j < it.length && used < maxLines; j++) { s += mdRow(it[j], place); used++; }
+    }
+    if (MD_ERR) s += '<div class="muted small">' + MD_ERR + '</div>';
+    return s;
+  }
+  function renderMd() {
+    var on = mdOn();
+    el("mdTile").style.display = on ? "" : "none"; el("tvMdTile").style.display = on ? "" : "none";
+    if (!on) return;
+    el("mdShort").innerHTML = mdList(3, 8, false);
+    el("tvMd").innerHTML = mdList(3, 12, false);
+  }
+  function mdDetail() {
+    return '<h2>Mina dagar</h2><p class="muted small">Från Google-kalendern och RinkNet (🏒). Bara titel, tid och plats visas.</p>' + mdList(7, 60, true);
+  }
+  VIEWS.md = mdDetail;
+
   // ---------- Start ----------
-  function refreshAll() { loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v25"; setTimeout(fitHem, 50); }
+  function refreshAll() { renderMd(); loadMd(); loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v26"; setTimeout(fitHem, 50); }
   renderRecipes(); renderTimers(); renderToday(); route();
   refreshAll();
   setInterval(refreshAll, 15 * 60 * 1000);
