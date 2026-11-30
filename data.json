@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:38:47+01:00",
+ "updated": "2026-11-30T22:41:30+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -673,18 +673,6 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgift om C-krav skrattas bort: ”Hur vet TV4 det?”",
-   "sum": "Statsminister Ulf Kristersson (M) och C-ledaren Elisabeth Thand Ringqvist bjuder inte på några ledtrådar om hur ministerposterna ska fördelas i den nya regeringen.",
-   "url": "https://omni.se/uppgift-om-c-krav-skrattas-bort-hur-vet-tv4-det/a/4E1Bxa",
-   "src": "Omni"
-  },
-  {
-   "t": "Ulf Kristersson vald till statsminister – det här händer nu",
-   "sum": "På måndagen röstade 127 ledamöter fram Ulf Kristersson (M) till statsminister. SD lade ned sin röst och tryckte gult, tillsammans med ett antal centerpartister. Nu står det klart att den nya regeringen består av M, KD, L och C.",
-   "url": "https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "M-källa: Vi kan behöva ”trolla lite med knäna”",
    "sum": "Centerpartiet kräver posterna som näringsminister, landsbygdsminister och klimatminister, uppger M-källor för TV4 Nyheterna.",
    "url": "https://omni.se/m-kalla-vi-kan-behova-trolla-lite-med-knana/a/mMBPRL",
@@ -695,7 +683,19 @@
    "sum": "Israels övergångsregering har sagt ja till att låta en internationell fredsstyrka gå in i Gaza. Beskedet kommer efter press från USA, men styrkans uppdrag är begränsat jämfört med förslaget som har godkänts av FN:s säkerhetsråd.",
    "url": "https://www.svt.se/nyheter/utrikes/israel-godkanner-begransad-internationell-fredsstyrka-i-gaza",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Efter attacker: Nu stängs estniska gränsen mot Ryssland",
+   "sum": "Den första december stänger Estland sin gräns mot Ryssland. Beslutet följer en misstänkt rysk attack mot en estnisk drönartillverkare. Nu anklagar Ryssland esterna för att provocera fram ett krig. – Ryssland har arrangerat flera olika sorters dåd i Europa, menar utrikesminister Margus Tsahkna.",
+   "url": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Analyser: C-revolten är en toppnotering i vankelmod",
+   "sum": "Många C-ledamöter överrumplades av partiets plötsliga u-sväng i relationen till Sverigedemokraterna, skriver DN:s Tomas Ramberg i en analys.",
+   "url": "https://omni.se/analyser-c-revolten-ar-en-toppnotering-i-vankelmod/a/kMRwmL",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-11-30T22:38+01:00"
+ "topUpdated": "2026-11-30T22:41+01:00"
 }
