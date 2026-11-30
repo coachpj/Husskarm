@@ -624,7 +624,7 @@ def svt_top(n=5):
         if h.startswith("https://www.svt.se"):
             h = h[len("https://www.svt.se"):]
         m = re.match(r"^/nyheter/([a-z-]+)/[a-z0-9-]{8,}$", h)
-        if not m or m.group(1) in ("lokalt", "om", "amnesord", "svtforum", "granskning-om"):
+        if not m or m.group(1) in ("lokalt", "om", "amnesord", "svtforum", "granskning-om", "video"):
             continue
         if h in seen:
             continue
