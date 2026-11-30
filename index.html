@@ -1656,6 +1656,8 @@
     var days = mdDays(nDays), s = "", used = 0, i, j;
     for (i = 0; i < days.length && used < maxLines; i++) {
       var it = days[i][2];
+      if (!it.length && i > 0) continue; // tomma dagar hoppas över (utom idag) så rutan fylls med det som händer
+      if (used + 2 > maxLines) break;      // ingen dagsrubrik utan minst en rad under
       s += '<div class="nxhead">' + dayName(days[i][0]) + '</div>'; used++;
       if (!it.length) { s += '<div class="kr none"><span class="kt">Inget inplanerat</span></div>'; used++; continue; }
       for (j = 0; j < it.length && used < maxLines; j++) { s += mdRow(it[j], place); used++; }
@@ -1667,8 +1669,8 @@
     var on = mdOn();
     el("mdTile").style.display = on ? "" : "none"; el("tvMdTile").style.display = on ? "" : "none";
     if (!on) return;
-    el("mdShort").innerHTML = mdList(3, 8, false);
-    el("tvMd").innerHTML = mdList(3, 12, false);
+    el("mdShort").innerHTML = mdList(7, 9, false);
+    el("tvMd").innerHTML = mdList(7, 12, false);
   }
   function mdDetail() {
     return '<h2>Mina dagar</h2><p class="muted small">Från Google-kalendern och RinkNet (🏒). Bara titel, tid och plats visas.</p>' + mdList(7, 60, true);
@@ -1676,7 +1678,7 @@
   VIEWS.md = mdDetail;
 
   // ---------- Start ----------
-  function refreshAll() { renderMd(); loadMd(); loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v26"; setTimeout(fitHem, 50); }
+  function refreshAll() { renderMd(); loadMd(); loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v27"; setTimeout(fitHem, 50); }
   renderRecipes(); renderTimers(); renderToday(); route();
   refreshAll();
   setInterval(refreshAll, 15 * 60 * 1000);
