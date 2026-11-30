@@ -629,13 +629,15 @@ def svt_top(n=5):
         if h in seen:
             continue
         seen.add(h)
-        links.append(h)
-        if len(links) >= n + 15:
+        links.append((h, m.group(1)))
+        if len(links) >= n + 25:
             break
-    out, taken = [], []
-    for h in links:
+    out, taken, per_sec = [], [], {}
+    for h, sec in links:
         if len(out) >= n:
             break
+        if per_sec.get(sec, 0) >= 2:       # högst två per avdelning (inrikes, utrikes, …) så det blir variation
+            continue
         try:
             art = BeautifulSoup(get("https://www.svt.se" + h).text, "html.parser")
             def meta(prop):
@@ -650,6 +652,7 @@ def svt_top(n=5):
             if any(len(w & prev) >= 2 for prev in taken):   # samma händelse som en redan vald nyhet
                 continue
             taken.append(w)
+            per_sec[sec] = per_sec.get(sec, 0) + 1
             out.append({"t": title, "sum": meta("og:description"), "url": "https://www.svt.se" + h, "src": "SVT Nyheter"})
         except Exception as e:
             log(f"SVT-artikel {h}: {e}")
