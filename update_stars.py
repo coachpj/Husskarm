@@ -610,7 +610,7 @@ def ahl_result_doc(g, team_id):
 
 # ---------------------------------------------------------------- DAGENS STÖRSTA NYHETER (SVT)
 # En nyhet per händelse: rubriker som delar två eller fler "tunga" ord räknas som samma sak.
-SVT_META = re.compile(r"^(senaste nytt|just nu|live|direkt|minut för minut)\b|så sänder svt|se hela|sändningstider", re.I)
+SVT_META = re.compile(r"^(senaste nytt|just nu|live|direkt|minut för minut|tipsa)\b|så sänder svt|se hela|sändningstider", re.I)
 SVT_STOP = set("och att det som för med till på av den har inte ett en om är vid efter så nu här kan blir ska vill från sina sitt sin över under efter mellan också hela inför detta efter".split())
 def topic_words(title):
     return {w for w in re.findall(r"[a-zåäöéü]{4,}", title.lower()) if w not in SVT_STOP}
