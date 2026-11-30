@@ -137,6 +137,11 @@
   .it-word { font-size: 36px; font-weight: 300; line-height: 1.1; }
   .it-sv { font-size: 18px; color: #a9b0bb; margin-top: 4px; }
   .it-ex { font-size: 15px; margin-top: 8px; font-style: italic; color: #cfd5dd; }
+  .it-tr { font-size: 13px; margin-top: 3px; color: #8a93a0; }
+  #viewTv .it-word { font-size: 30px; }
+  #viewTv .it-sv { font-size: 16px; }
+  #viewTv .tn { font-size: 14px; padding: 4px 0; }
+  html.tv *:focus { outline: none !important; }
   .speak { display: inline-block; background: #2a313b; color: #eef0f3; border: 0; border-radius: 12px; padding: 10px 14px; font-size: 16px; margin-top: 12px; cursor: pointer; }
   /* Radar (minimal Leaflet-CSS, eftersom externa stylesheets inte får laddas) */
   #radar { height: 300px; border-radius: 14px; margin-top: 4px; }
@@ -320,6 +325,7 @@
     <div class="tile tvw2"><div class="label">Väder · Tornesund</div><div id="tvWxNow"></div><div class="wx-hours" id="tvWxHours"></div></div>
     <div class="tile tvw1"><div class="label">Veckan</div><div id="tvWeek" class="week"></div><div id="tvDay" class="daylight"></div></div>
     <div class="tile tvw1"><div class="label">Dagens italienska</div><div id="tvIt"></div></div>
+    <div class="tile tvw1"><div class="label">Nyheter · största just nu</div><div id="tvNews"></div></div>
    </div>
    <div class="tvrow" style="height:336px">
     <div class="tile tvw2"><div class="label">Natten · Stars &amp; prospects <span class="pill" id="tvDate"></span></div><div id="tvGames"></div></div>
@@ -884,7 +890,7 @@
   function itWord(offset) { var n = dayOfYear(SE()) + (offset || 0); return IT[((n % IT.length) + IT.length) % IT.length]; }
   function renderIt() {
     var w = itWord(0);
-    el("itShort").innerHTML = '<div class="it-word">' + esc(w[0]) + '</div><div class="it-sv">' + esc(w[1]) + '</div><div class="it-ex">' + esc(w[2]) + '</div>';
+    el("itShort").innerHTML = '<div class="it-word">' + esc(w[0]) + '</div><div class="it-sv">' + esc(w[1]) + '</div><div class="it-ex">' + esc(w[2]) + '</div><div class="it-tr">' + esc(w[3]) + '</div>';
   }
   function itDetail() {
     var w = itWord(0), s = '<h2>Dagens italienska</h2>';
@@ -1564,6 +1570,10 @@
     var m = [["wxNow","tvWxNow"],["wxHours","tvWxHours"],["weekShort","tvWeek"],["gamesShort","tvGames"],["dayLight","tvDay"],["itShort","tvIt"],["prosDate","tvDate"]];
     for (var i = 0; i < m.length; i++) el(m[i][1]).innerHTML = el(m[i][0]).innerHTML;
     renderTvPros();
+    var tn = el("tvNews");
+    tn.innerHTML = STOP.length ? topRows(6, false) : '<div class="muted small">Nyheterna hämtas vid nästa uppdatering.</div>';
+    var box = tn.parentNode, rows = tn.querySelectorAll(".tn");
+    for (var r = rows.length - 1; r > 0 && box.scrollHeight > box.clientHeight + 1; r--) tn.removeChild(rows[r]);
     el("tvFoot").innerHTML = el("foot").innerHTML + " · " + TVSIZE;
     // flytta innehållet några pixlar då och då så att inget bränns in
     var t = Math.floor(RD.now() / 300000) % 4, dx = [0, 2, 2, 0][t], dy = [0, 0, 2, 2][t];
@@ -1590,7 +1600,7 @@
   };
 
   // ---------- Start ----------
-  function refreshAll() { loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v24"; setTimeout(fitHem, 50); }
+  function refreshAll() { loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v25"; setTimeout(fitHem, 50); }
   renderRecipes(); renderTimers(); renderToday(); route();
   refreshAll();
   setInterval(refreshAll, 15 * 60 * 1000);
