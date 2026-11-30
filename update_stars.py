@@ -609,6 +609,12 @@ def ahl_result_doc(g, team_id):
             "sc": fmt_scorers(sc), "note": ""}
 
 # ---------------------------------------------------------------- DAGENS STÖRSTA NYHETER (SVT)
+# En nyhet per händelse: rubriker som delar två eller fler "tunga" ord räknas som samma sak.
+SVT_META = re.compile(r"^(senaste nytt|just nu|live|direkt|minut för minut)\b|så sänder svt|se hela|sändningstider", re.I)
+SVT_STOP = set("och att det som för med till på av den har inte ett en om är vid efter så nu här kan blir ska vill från sina sitt sin över under efter mellan också hela inför detta efter".split())
+def topic_words(title):
+    return {w for w in re.findall(r"[a-zåäöéü]{4,}", title.lower()) if w not in SVT_STOP}
+
 def svt_top(n=5):
     html = get("https://www.svt.se/").text
     soup = BeautifulSoup(html, "html.parser")
@@ -624,9 +630,9 @@ def svt_top(n=5):
             continue
         seen.add(h)
         links.append(h)
-        if len(links) >= n + 4:
+        if len(links) >= n + 15:
             break
-    out = []
+    out, taken = [], []
     for h in links:
         if len(out) >= n:
             break
@@ -638,6 +644,12 @@ def svt_top(n=5):
             title = re.sub(r"\s*\|\s*SVT Nyheter\s*$", "", meta("og:title"))
             if not title or (meta("og:type") and meta("og:type") != "article"):
                 continue
+            if SVT_META.search(title):          # sändningstider, "senaste nytt"-sidor m.m.
+                continue
+            w = topic_words(title)
+            if any(len(w & prev) >= 2 for prev in taken):   # samma händelse som en redan vald nyhet
+                continue
+            taken.append(w)
             out.append({"t": title, "sum": meta("og:description"), "url": "https://www.svt.se" + h, "src": "SVT Nyheter"})
         except Exception as e:
             log(f"SVT-artikel {h}: {e}")
