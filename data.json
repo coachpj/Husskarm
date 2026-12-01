@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:02:57+01:00",
+ "updated": "2026-12-01T23:55:35+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -516,21 +516,21 @@
   },
   {
    "team": "prospect",
-   "who": "Samuelsson",
-   "club": "Lake Superior State",
-   "t": "2026-12-05T23:07:00Z",
-   "opp": "Ferris State University",
-   "s": "Ferris State",
-   "home": false
-  },
-  {
-   "team": "prospect",
    "who": "Fegaras",
    "club": "Cornell",
    "t": "2026-12-06T00:00:00Z",
    "opp": "RIT",
    "s": "RIT",
    "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Samuelsson",
+   "club": "Lake Superior State",
+   "t": "2026-12-06T00:07:00Z",
+   "opp": "Ferris State University",
+   "s": "Ferris State",
+   "home": false
   },
   {
    "team": "prospect",
@@ -676,15 +676,15 @@
  ],
  "top": [
   {
-   "t": "Chuck Schumer ny majoritetsledare i senaten",
-   "sum": "Demokraten Chuck Schumer har valts till Demokraternas nya majoritetsledare i den amerikanska senaten, skriver flera nyhetsbyråer.",
-   "url": "https://www.svt.se/nyheter/utrikes/chuck-schumer-ny-majoritetsledare-i-senaten",
+   "t": "Ekonomen om Nvidia: ”Tech bros har tagit Trump som gisslan”",
+   "sum": "Donald Trump påstår att han låg bakom att Jensen Huang fick återta positionen som Nvidias vd. Under Trumps styre har tech-bolagen fått ett historiskt stort inflytande över politiken, anser ekonomen Klas Eklund. – Det verkar som att ”tech bros” nästan har tagit Trump som gisslan. I väldigt hög grad är det de som styr näringspolitiken i USA, säger Eklund i Aktuellt.",
+   "url": "https://www.svt.se/nyheter/utrikes/ekonomen-om-nvidia-tech-bros-har-tagit-trump-som-gisslan",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Hur bra koll har du på nyhetsveckan?",
-   "sum": "Guld på kyrkogårdar, ett historiskt telefonsamtal och kodade budskap. Hur bra koll har du på inrikesnyheterna?",
-   "url": "https://omni.se/hur-bra-koll-har-du-pa-nyhetsveckan/a/Lon3rJ",
+   "t": "Ådahl vägrar SD-samtal när budgeten står på spel",
+   "sum": "Centerpartiets Martin Ådahl tänker ”inte under några som helst omständigheter” samarbeta eller förhandla med Sverigedemokraterna, säger han till TV4 Nyheterna.",
+   "url": "https://omni.se/adahl-vagrar-sd-samtal-nar-budgeten-star-pa-spel/a/Xo8oym",
    "src": "Omni"
   },
   {
@@ -694,17 +694,17 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Mats Knutson: Här är vinnarna – och förlorarna",
-   "sum": "Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister. Men klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.",
-   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-har-ar-vinnarna-och-forlorarna",
-   "src": "SVT Nyheter"
+   "t": "Därför är Ebba Buschs roll regeringspusslets svåraste bit",
+   "sum": "När Ulf Kristersson bildar sin andra regering får han sällskap av Centerpartiet. Ett till parti stökar till ministerpusslet.",
+   "url": "https://omni.se/darfor-ar-ebba-buschs-roll-regeringspusslets-svaraste-bit/a/vkArKp",
+   "src": "Omni"
   },
   {
-   "t": "Analys: Allt talar för att det blir en livstidsdom",
-   "sum": "Vilma Andersson kommer sannolikt dömas till livstids fängelse för mord, skriver Expressen-kommentatorn Fredrik Sjöshult. Dna:t på brottsplatsen i Rönninge och på hammaren som användes är de starkaste bevisen, och det finns mycket mer än så, skriver han.",
-   "url": "https://omni.se/analys-allt-talar-for-att-det-blir-en-livstidsdom/a/KLyL27",
+   "t": "Suhonen totalsågar partiet: ”Sjunker ihop som sufflé”",
+   "sum": "S-debattören Daniel Suhonen underkänner partiets valrörelse och förhandlingarna som följde efter valdagen. I en intervju med Aftonbladet frågar han sig hur ett parti kan tappa nära tio procentenheter i opinionen på ett års tid, och säger att problemen fanns där långt innan de rödgröna förhandlingarna kraschade.",
+   "url": "https://omni.se/suhonen-totalsagar-partiet-sjunker-ihop-som-suffle/a/wded95",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-01T20:02+01:00"
+ "topUpdated": "2026-12-01T23:55+01:00"
 }
