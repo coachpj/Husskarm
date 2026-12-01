@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:24:02+01:00",
+ "updated": "2026-12-01T20:02:57+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -637,6 +637,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-08T16:30:00Z",
+   "opp": "Sport",
+   "s": "Sport",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-10T00:30:00Z",
    "opp": "Toronto Maple Leafs",
@@ -667,35 +676,35 @@
  ],
  "top": [
   {
-   "t": "Åklagaren och polisen om mordåtalet i Rönninge",
-   "sum": "I dag väcktes åtal efter mordet på en 25-årig kvinna i Rönninge i Salems kommun under julhelgen förra året. Bevisningen mot den misstänkte Vilma Andersson är omfattande, enligt åklagaren Markus Hankkio. – Vi har noggrant och tålmodigt arbetat med målet att gå till botten med vad som hänt och varför, säger utredningsledaren Lukas Molander på en pressträff.",
-   "url": "https://www.svt.se/nyheter/inrikes/aklagaren-och-polisen-om-mordatalet-i-ronninge",
+   "t": "Chuck Schumer ny majoritetsledare i senaten",
+   "sum": "Demokraten Chuck Schumer har valts till Demokraternas nya majoritetsledare i den amerikanska senaten, skriver flera nyhetsbyråer.",
+   "url": "https://www.svt.se/nyheter/utrikes/chuck-schumer-ny-majoritetsledare-i-senaten",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Tågstopp på flera sträckor efter elfel",
-   "sum": "Ett elfel på Arlanda-Märsta-Uppsala-sträckan, strax norr om Stockholm, påverkar flera avgångar i det svenska tågnätet under tisdagen. Flera tåg som passerar Stockholm och Uppsala påverkas genom inställda avgångar och omdragen trafik. Det påverkar både fjärrtåg- och pendeltrafiken, men enligt trafikverket ska tåg kunna börja rulla redan i eftermiddag.",
-   "url": "https://www.svt.se/nyheter/inrikes/tagstopp-pa-flera-strackor-trafikverket-ingen-chans-det-har-dygnet",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Analys: ”Kan använda Xi Jinping för att framföra sina villkor till Washington”",
-   "sum": "Nordkoreas diktator Kim Jong-Un har anlänt till Peking, på inbjudan av Kina. Och tajmingen är intressant, eftersom besöket sker bara veckor innan Kinas Xi Jingping väntas träffa Donald Trump.",
-   "url": "https://www.svt.se/nyheter/utrikes/kan-anvanda-xi-jinping-for-att-framfora-sina-villkor-till-washington",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Könsbytare i fängelsen – därför kan de hamna bland kvinnor",
-   "sum": "De har mördat och efteråt har de bytt juridiskt kön och placerats bland kvinnor. Omni går igenom fyra fall och vad frågan egentligen handlar om.",
-   "url": "https://omni.se/konsbytare-i-fangelsen-darfor-kan-de-hamna-bland-kvinnor/a/58q4kb",
+   "t": "Hur bra koll har du på nyhetsveckan?",
+   "sum": "Guld på kyrkogårdar, ett historiskt telefonsamtal och kodade budskap. Hur bra koll har du på inrikesnyheterna?",
+   "url": "https://omni.se/hur-bra-koll-har-du-pa-nyhetsveckan/a/Lon3rJ",
    "src": "Omni"
   },
   {
-   "t": "Nya cyberhoten – företag saknar beredskap mot AI",
-   "sum": "AI förändrar snabbt många verksamheter och skapar även nya cyberrisker. I en ny undersökning från PwC uppgav 50 procent av de företag som deltog att attacker mot AI-system är det cyberhot som de är sämst förberedda för att hantera.",
-   "url": "https://omni.se/nya-cyberhoten-foretag-saknar-beredskap-mot-ai/a/Grkbnm",
+   "t": "Utrikesminister Maria Malmer Stenergard  (M) lämnar politiken",
+   "sum": "Maria Malmer Stenergard lämnar politiken, meddelar hon i en intervju med Svenska Dagbladet. ”Det har varit mitt livs ära att få tjäna mitt land”, skriver Malmer Stenergard själv på sociala medier.",
+   "url": "https://www.svt.se/nyheter/inrikes/utrikesminister-maria-malmer-stenergard-m-lamnar-politiken",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Mats Knutson: Här är vinnarna – och förlorarna",
+   "sum": "Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister. Men klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.",
+   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-har-ar-vinnarna-och-forlorarna",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Analys: Allt talar för att det blir en livstidsdom",
+   "sum": "Vilma Andersson kommer sannolikt dömas till livstids fängelse för mord, skriver Expressen-kommentatorn Fredrik Sjöshult. Dna:t på brottsplatsen i Rönninge och på hammaren som användes är de starkaste bevisen, och det finns mycket mer än så, skriver han.",
+   "url": "https://omni.se/analys-allt-talar-for-att-det-blir-en-livstidsdom/a/KLyL27",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-01T15:24+01:00"
+ "topUpdated": "2026-12-01T20:02+01:00"
 }
