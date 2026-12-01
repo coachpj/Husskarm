@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:33:21+01:00",
+ "updated": "2026-12-01T11:50:06+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -673,10 +673,16 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Skola i Malmö håller stängt efter hot",
-   "sum": "En skola i Malmö håller stängt på tisdagen efter hot, meddelar skolan i interna informationskanaler, enligt P4 Malmöhus.",
-   "url": "https://omni.se/skola-i-malmo-haller-stangt-efter-hot/a/4E13bo",
+   "t": "Vilma Andersson hade block med mordanteckningar",
+   "sum": "Polisen hittade ett anteckningsblock i Vilma Anderssons bostad som ska ha använts under förberedelserna av mordet i Rönninge under julen 2025, rapporterar Aftonbladet.",
+   "url": "https://omni.se/vilma-andersson-hade-block-med-mordanteckningar/a/vkArM4",
    "src": "Omni"
+  },
+  {
+   "t": "Israel godkänner begränsad internationell fredsstyrka i Gaza",
+   "sum": "Israels övergångsregering har sagt ja till att låta en internationell fredsstyrka gå in i Gaza. Beskedet kommer efter press från USA, men styrkans uppdrag är begränsat jämfört med förslaget som har godkänts av FN:s säkerhetsråd.",
+   "url": "https://www.svt.se/nyheter/utrikes/israel-godkanner-begransad-internationell-fredsstyrka-i-gaza",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Efter attacker: Nu stängs estniska gränsen mot Ryssland",
@@ -685,17 +691,11 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nvidia-vd möter politiker bakom stängda dörrar – uppgifter om Kina väcker frågor",
-   "sum": "Nvidias vd Jensen Huang ska frågas ut av amerikanska lagstiftare i kongressen under tisdagen, i skuggan av allvarliga säkerhetsfrågor kopplade till otrohetsaffärer, spionage eller brott mot exportrestriktioner. – Känslig information kan ha läckt, säger USA-korrespondent Carl Fridh Kleberg.",
-   "url": "https://www.svt.se/nyheter/utrikes/nvidias-vd-jensen-huang-ska-fragas-ut-i-senaten",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ulf Kristersson: Städuppgifterna klara – nu fokuserar vi på hoppet",
-   "sum": "Ulf Kristersson (M) tror att den kommande mandatperioden blir annorlunda jämfört med den gångna.",
-   "url": "https://omni.se/ulf-kristersson-staduppgifterna-klara-nu-fokuserar-vi-pa-hoppet/a/Xo8Mlm",
+   "t": "Åkesson och Mohamsson åt linser och Reubenmackor",
+   "sum": "SD-ledaren Jimmie Åkesson och L-ledaren Simona Mohamsson firade att regeringsbildningen gått i hamn genom att äta middag på en restaurang tillsammans, skriver Expressen.",
+   "url": "https://omni.se/akesson-och-mohamsson-at-linser-och-reubenmackor/a/4E1366",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-01T08:33+01:00"
+ "topUpdated": "2026-12-01T11:50+01:00"
 }
