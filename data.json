@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:50:06+01:00",
+ "updated": "2026-12-01T15:24:02+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -491,7 +491,7 @@
    "team": "prospect",
    "who": "Wilde Larsen",
    "club": "Linköping HC J20",
-   "t": "2026-12-05T14:00:00Z",
+   "t": "2026-12-05T13:30:00Z",
    "opp": "BIK Karlskoga J20",
    "s": "Karlskoga",
    "home": true
@@ -667,35 +667,35 @@
  ],
  "top": [
   {
-   "t": "Mats Knutson: Här är vinnarna – och förlorarna",
-   "sum": "Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister. Men klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.",
-   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-har-ar-vinnarna-och-forlorarna",
+   "t": "Åklagaren och polisen om mordåtalet i Rönninge",
+   "sum": "I dag väcktes åtal efter mordet på en 25-årig kvinna i Rönninge i Salems kommun under julhelgen förra året. Bevisningen mot den misstänkte Vilma Andersson är omfattande, enligt åklagaren Markus Hankkio. – Vi har noggrant och tålmodigt arbetat med målet att gå till botten med vad som hänt och varför, säger utredningsledaren Lukas Molander på en pressträff.",
+   "url": "https://www.svt.se/nyheter/inrikes/aklagaren-och-polisen-om-mordatalet-i-ronninge",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Vilma Andersson hade block med mordanteckningar",
-   "sum": "Polisen hittade ett anteckningsblock i Vilma Anderssons bostad som ska ha använts under förberedelserna av mordet i Rönninge under julen 2025, rapporterar Aftonbladet.",
-   "url": "https://omni.se/vilma-andersson-hade-block-med-mordanteckningar/a/vkArM4",
+   "t": "Tågstopp på flera sträckor efter elfel",
+   "sum": "Ett elfel på Arlanda-Märsta-Uppsala-sträckan, strax norr om Stockholm, påverkar flera avgångar i det svenska tågnätet under tisdagen. Flera tåg som passerar Stockholm och Uppsala påverkas genom inställda avgångar och omdragen trafik. Det påverkar både fjärrtåg- och pendeltrafiken, men enligt trafikverket ska tåg kunna börja rulla redan i eftermiddag.",
+   "url": "https://www.svt.se/nyheter/inrikes/tagstopp-pa-flera-strackor-trafikverket-ingen-chans-det-har-dygnet",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Analys: ”Kan använda Xi Jinping för att framföra sina villkor till Washington”",
+   "sum": "Nordkoreas diktator Kim Jong-Un har anlänt till Peking, på inbjudan av Kina. Och tajmingen är intressant, eftersom besöket sker bara veckor innan Kinas Xi Jingping väntas träffa Donald Trump.",
+   "url": "https://www.svt.se/nyheter/utrikes/kan-anvanda-xi-jinping-for-att-framfora-sina-villkor-till-washington",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Könsbytare i fängelsen – därför kan de hamna bland kvinnor",
+   "sum": "De har mördat och efteråt har de bytt juridiskt kön och placerats bland kvinnor. Omni går igenom fyra fall och vad frågan egentligen handlar om.",
+   "url": "https://omni.se/konsbytare-i-fangelsen-darfor-kan-de-hamna-bland-kvinnor/a/58q4kb",
    "src": "Omni"
   },
   {
-   "t": "Israel godkänner begränsad internationell fredsstyrka i Gaza",
-   "sum": "Israels övergångsregering har sagt ja till att låta en internationell fredsstyrka gå in i Gaza. Beskedet kommer efter press från USA, men styrkans uppdrag är begränsat jämfört med förslaget som har godkänts av FN:s säkerhetsråd.",
-   "url": "https://www.svt.se/nyheter/utrikes/israel-godkanner-begransad-internationell-fredsstyrka-i-gaza",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Efter attacker: Nu stängs estniska gränsen mot Ryssland",
-   "sum": "Den första december stänger Estland sin gräns mot Ryssland. Beslutet följer en misstänkt rysk attack mot en estnisk drönartillverkare. Nu anklagar Ryssland esterna för att provocera fram ett krig. – Ryssland har arrangerat flera olika sorters dåd i Europa, menar utrikesminister Margus Tsahkna.",
-   "url": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Åkesson och Mohamsson åt linser och Reubenmackor",
-   "sum": "SD-ledaren Jimmie Åkesson och L-ledaren Simona Mohamsson firade att regeringsbildningen gått i hamn genom att äta middag på en restaurang tillsammans, skriver Expressen.",
-   "url": "https://omni.se/akesson-och-mohamsson-at-linser-och-reubenmackor/a/4E1366",
+   "t": "Nya cyberhoten – företag saknar beredskap mot AI",
+   "sum": "AI förändrar snabbt många verksamheter och skapar även nya cyberrisker. I en ny undersökning från PwC uppgav 50 procent av de företag som deltog att attacker mot AI-system är det cyberhot som de är sämst förberedda för att hantera.",
+   "url": "https://omni.se/nya-cyberhoten-foretag-saknar-beredskap-mot-ai/a/Grkbnm",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-01T11:50+01:00"
+ "topUpdated": "2026-12-01T15:24+01:00"
 }
