@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:27:29+01:00",
+ "updated": "2026-12-02T20:08:28+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -585,6 +585,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-09T16:30:00Z",
+   "opp": "Jukurit",
+   "s": "Jukurit",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-09T18:00:00Z",
+   "opp": "Västerås IK",
+   "s": "Västerås",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-10T00:30:00Z",
    "opp": "Toronto Maple Leafs",
@@ -622,9 +640,9 @@
  ],
  "top": [
   {
-   "t": "Två barn och polisman döda i skjutning i New Jersey",
-   "sum": "Två barn och en polis har dött efter att en man öppnat eld mot en bostad i New Jersey i USA, rapporterar AP. Gärningsmannen sköts senare till döds av polis.",
-   "url": "https://www.svt.se/nyheter/utrikes/tva-barn-och-polisman-doda-i-skjutning-i-new-jersey",
+   "t": "Två graders global uppvärmning för första månaden någonsin",
+   "sum": "Jordens medeltemperatur låg i november på 2 grader över förindustriella nivåer för första gången någonsin, enligt klimattjänsten Copernicus. Människors utsläpp av växthusgaser i kombination med en intensiv El Niño-period tros ligga bakom ökningen, enligt New Scientist.",
+   "url": "https://www.svt.se/nyheter/inrikes/tva-graders-global-uppvarmning-for-forsta-manaden-nagonsin",
    "src": "SVT Nyheter"
   },
   {
@@ -634,23 +652,23 @@
    "src": "Omni"
   },
   {
-   "t": "Rubio varnar för att kriget kan sprida sig: ”Mycket allvarligt”",
-   "sum": "USA:s utrikesminister Marco Rubio varnar för att kriget i Ukraina riskerar att sprida sig till andra länder. – Det är mycket alarmerande och måste tas itu med, säger han på en gemensam pressträff med Natos generalsekreterare Mark Rutte.",
-   "url": "https://www.svt.se/nyheter/utrikes/rubio-varnar-for-att-kriget-kan-sprida-sig-mycket-allvarligt",
+   "t": "Kongressen godkänner släpp av fler Epsteinfiler",
+   "sum": "USA:s kongress har klubbat en ny lag som möjliggör offentliggörandet av fler dokument ur utredningen om den avlidne sexualförbrytaren Jeffrey Epstein.",
+   "url": "https://www.svt.se/nyheter/utrikes/kongressen-godkanner-slapp-av-fler-epsteinfiler",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Tyska ambassaden skadad i rysk drönarattack i Kyjiv",
-   "sum": "Den tyska ambassaden i Kyjiv har skadats i en rysk drönarattack på onsdagen, rapporterar AFP. En av drönarna landade nära ambassaden och flera fönster krossades av tryckvågen, uppger ögonvittnen för Die Welt. Ambassadpersonalen är oskadd, skriver tyska WDR:s korrespondent Vassili Golod på X.",
-   "url": "https://omni.se/eldsvada-i-centrala-kyjiv-efter-rysk-dronarattack/a/j3BKWw",
+   "t": "Värmekamera fångade gripandet av Vilma Andersson",
+   "sum": "På en bild från polisens värmekamera syns Vilma Andersson bara ögonblicket innan han greps, rapporterar Expressen. Polisen hade då redan följt Vilma Andersson i timmar under dagen den 27 december. I polisens pm framgår det att de hade span på honom när han var på jobbet, handlade och sedan kom hem.",
+   "url": "https://omni.se/varmekamera-fangade-nar-polisen-grep-vilma-andersson/a/r8gml0",
    "src": "Omni"
   },
   {
-   "t": "Förlorade 50 000 efter flygbolagets konkurs",
-   "sum": "Influencern Oliver Kastell, 23, är en av många svenskar som gått miste om sin semesterresa och stora belopp efter att norska flygbolaget Norse gick i konkurs. – Man ska tänka på att man sannolikt inte kommer få hela summan tillbaka, eftersom skälet till att de går i konkurs är att de inte har pengar, säger Maja Lindstrand, jurist på Konsumentverket.",
-   "url": "https://www.svt.se/nyheter/inrikes/forlorade-50-000-efter-flygbolagets-konkurs",
+   "t": "Två barn och polisman döda i skjutning i New Jersey",
+   "sum": "Två barn och en polis har dött efter att en man öppnat eld mot en bostad i New Jersey i USA, rapporterar AP. Gärningsmannen sköts senare till döds av polis.",
+   "url": "https://www.svt.se/nyheter/utrikes/tva-barn-och-polisman-doda-i-skjutning-i-new-jersey",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-02T17:27+01:00"
+ "topUpdated": "2026-12-02T20:08+01:00"
 }
