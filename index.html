@@ -890,7 +890,13 @@
     var a = hotPros(); for (i = 0; i < a.length; i++) s += prosRow(a[i], true);
     return s;
   }
+  var DATA_AT = "";
+  function setFoot() {
+    // Skärmens egen uppdatering + när matcher/nyheter senast hämtades (kan skilja flera timmar)
+    el("foot").innerHTML = "Skärm " + hm(SE()) + (DATA_AT ? " · matcher &amp; nyheter " + DATA_AT : "") + " · v28";
+  }
   function applyData(d) {
+    if (d.updated) { var dd = d.updated.substr(0, 10), today = SE(); DATA_AT = (dd === (today.getFullYear() + "-" + ("0" + (today.getMonth() + 1)).slice(-2) + "-" + ("0" + today.getDate()).slice(-2)) ? "" : dShort(dd) + " ") + d.updated.substr(11, 5); setFoot(); }
     if (d.prospects && d.prospects.length) PROS = d.prospects;
     SGAMES = d.games || []; SNEWS = d.news || []; SNEXT = d.next || []; STOP = d.top || []; STOPAT = d.topUpdated || ""; renderNext(); renderNews(); setTimeout(syncTv, 0);
     if (d.updated) PROS_DATE = dShort(d.updated.substr(0, 10));
@@ -1678,7 +1684,7 @@
   VIEWS.md = mdDetail;
 
   // ---------- Start ----------
-  function refreshAll() { renderMd(); loadMd(); loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); el("foot").innerHTML = "Uppdaterad " + hm(SE()) + " · v27"; setTimeout(fitHem, 50); }
+  function refreshAll() { renderMd(); loadMd(); loadWeather(); loadPrices(); renderGames(); loadStars(); renderNext(); renderDaylight(); renderFocus(); renderIt(); renderStoic(); renderNews(); renderToday(); setFoot(); setTimeout(fitHem, 50); }
   renderRecipes(); renderTimers(); renderToday(); route();
   refreshAll();
   setInterval(refreshAll, 15 * 60 * 1000);
