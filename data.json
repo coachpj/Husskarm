@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:55:35+01:00",
+ "updated": "2026-12-02T08:24:37+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -150,6 +150,25 @@
  ],
  "games": [
   {
+   "team": "dallas",
+   "d": "2026-12-01",
+   "title": "Dallas Stars 4–2 Seattle Kraken",
+   "res": "W",
+   "sc": [
+    "Wyatt Johnston 3 (EN)",
+    "Jamie Benn"
+   ],
+   "note": "J. Oettinger 14 räddningar"
+  },
+  {
+   "team": "texas",
+   "d": "2026-12-01",
+   "title": "Texas Stars 0–1 Milwaukee Admirals",
+   "res": "L",
+   "sc": [],
+   "note": ""
+  },
+  {
    "team": "texas",
    "d": "2026-11-29",
    "title": "Texas Stars 1–4 Chicago Wolves",
@@ -172,30 +191,6 @@
     "Tyler Seguin (EN)"
    ],
    "note": "J. Oettinger 35 räddningar"
-  },
-  {
-   "team": "dallas",
-   "d": "2026-11-27",
-   "title": "Dallas Stars 3–5 St. Louis Blues",
-   "res": "L",
-   "sc": [
-    "Roope Hintz (PP)",
-    "Jason Robertson 2 (PP)"
-   ],
-   "note": "C. DeSmith 15 räddningar"
-  },
-  {
-   "team": "texas",
-   "d": "2026-11-27",
-   "title": "Texas Stars 6–3 Rockford IceHogs",
-   "res": "W",
-   "sc": [
-    "Dylan Hryckowian",
-    "Matthew Seminoff 3 (PP)",
-    "Charlie Paquette",
-    "Jack Anderson"
-   ],
-   "note": ""
   }
  ],
  "news": [
@@ -288,83 +283,9 @@
    "game": "Cornell 3–2 Maine",
    "sum": "+1 i plus/minus, 1 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-11-27-Schmidt-1023353",
-   "d": "2026-11-27",
-   "who": "Cameron Schmidt",
-   "kind": "out",
-   "title": "Schmidt inte med när Victoria vann 3–2 efter förlängning mot Seattle",
-   "game": "Victoria Royals 3–2 Seattle Thunderbirds",
-   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-27-Joki-2701487",
-   "d": "2026-11-27",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK vann 4–3 mot SaiPa",
-   "game": "HIFK 4–3 SaiPa",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-27-Brown-29246",
-   "d": "2026-11-27",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 1+0, matchvinnare när London vann 4–3 efter förlängning mot Niagara",
-   "game": "London Knights 4–3 Niagara IceDogs",
-   "sum": "0 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-27-Gorzynski-1023349",
-   "d": "2026-11-27",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 0+1 när Prince Albert vann 3–0 mot Swift Current",
-   "game": "Prince Albert Raiders 3–0 Swift Current Broncos",
-   "sum": "0 i plus/minus, 2 skott, 2 utvisningsminuter.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-27-Vaněček-1023351",
-   "d": "2026-11-27",
-   "who": "Jakub Vaněček",
-   "kind": "news",
-   "title": "Vaněček poänglös när Tri-City föll 1–4 mot Penticton",
-   "game": "Tri-City Americans 1–4 Penticton Vees",
-   "sum": "0 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-27-Cherepanov-1023350",
-   "d": "2026-11-27",
-   "who": "Mikhail Cherepanov",
-   "kind": "news",
-   "title": "Cherepanov poänglös när Kamloops vann 2–1 efter förlängning mot Prince George",
-   "game": "Prince George Cougars 1–2 Kamloops Blazers",
-   "sum": "−1 i plus/minus, 1 skott, 2 utvisningsminuter.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "texas",
-   "t": "2026-12-02T01:00:00Z",
-   "opp": "Milwaukee Admirals",
-   "s": "Milwaukee",
-   "home": false
-  },
-  {
-   "team": "dallas",
-   "t": "2026-12-02T02:40:00Z",
-   "opp": "Seattle Kraken",
-   "s": "Seattle",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Goos",
@@ -646,6 +567,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2026-12-08T23:30:00Z",
+   "opp": "Windsor Spitfires",
+   "s": "Windsor",
+   "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Fegaras",
+   "club": "Cornell",
+   "t": "2026-12-09T00:00:00Z",
+   "opp": "Holy Cross",
+   "s": "Holy Cross",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-10T00:30:00Z",
    "opp": "Toronto Maple Leafs",
@@ -672,20 +611,21 @@
    "opp": "Grand Rapids Griffins",
    "s": "Grand Rapids",
    "home": true
+  },
+  {
+   "team": "dallas",
+   "t": "2026-12-16T02:30:00Z",
+   "opp": "Washington Capitals",
+   "s": "Washington",
+   "home": true
   }
  ],
  "top": [
   {
-   "t": "Ekonomen om Nvidia: ”Tech bros har tagit Trump som gisslan”",
-   "sum": "Donald Trump påstår att han låg bakom att Jensen Huang fick återta positionen som Nvidias vd. Under Trumps styre har tech-bolagen fått ett historiskt stort inflytande över politiken, anser ekonomen Klas Eklund. – Det verkar som att ”tech bros” nästan har tagit Trump som gisslan. I väldigt hög grad är det de som styr näringspolitiken i USA, säger Eklund i Aktuellt.",
-   "url": "https://www.svt.se/nyheter/utrikes/ekonomen-om-nvidia-tech-bros-har-tagit-trump-som-gisslan",
+   "t": "De kan bli nya C-ministrar i den borgerliga regeringen",
+   "sum": "På fredag får Sverige en ny regering. Här är C-politikerna som kan ta plats vid sidan av Elisabeth Thand Ringqvist som centerpartistiska ministrar.",
+   "url": "https://www.svt.se/nyheter/inrikes/de-kan-bli-nya-c-ministrar-i-den-borgerliga-regeringen",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ådahl vägrar SD-samtal när budgeten står på spel",
-   "sum": "Centerpartiets Martin Ådahl tänker ”inte under några som helst omständigheter” samarbeta eller förhandla med Sverigedemokraterna, säger han till TV4 Nyheterna.",
-   "url": "https://omni.se/adahl-vagrar-sd-samtal-nar-budgeten-star-pa-spel/a/Xo8oym",
-   "src": "Omni"
   },
   {
    "t": "Utrikesminister Maria Malmer Stenergard  (M) lämnar politiken",
@@ -694,17 +634,23 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Därför är Ebba Buschs roll regeringspusslets svåraste bit",
-   "sum": "När Ulf Kristersson bildar sin andra regering får han sällskap av Centerpartiet. Ett till parti stökar till ministerpusslet.",
-   "url": "https://omni.se/darfor-ar-ebba-buschs-roll-regeringspusslets-svaraste-bit/a/vkArKp",
-   "src": "Omni"
+   "t": "Warren Buffett är död – blev 96 år",
+   "sum": "Warren Edward Buffett, amerikansk investerare och tidigare vd för Berkshire Hathaway, har avlidit, rapporterar CNBC. Han blev 96 år.",
+   "url": "https://www.svt.se/nyheter/utrikes/warren-buffett-ar-dod",
+   "src": "SVT Nyheter"
   },
   {
-   "t": "Suhonen totalsågar partiet: ”Sjunker ihop som sufflé”",
-   "sum": "S-debattören Daniel Suhonen underkänner partiets valrörelse och förhandlingarna som följde efter valdagen. I en intervju med Aftonbladet frågar han sig hur ett parti kan tappa nära tio procentenheter i opinionen på ett års tid, och säger att problemen fanns där långt innan de rödgröna förhandlingarna kraschade.",
-   "url": "https://omni.se/suhonen-totalsagar-partiet-sjunker-ihop-som-suffle/a/wded95",
+   "t": "Natos utrikesministrar möts i Bryssel",
+   "sum": "Under onsdagen möts Natos 32 utrikesministrar i Bryssel. En utmaning är växande opinioner i flera länder mot fortsatt stöd till Ukraina. – Det är en uthållighetskamp, hur länge orkar man hålla samman och stötta Ukraina? säger SVT:s utrikesreporter Regina Svedberg Ågren.",
+   "url": "https://www.svt.se/nyheter/utrikes/natos-utrikesministrar-mots-i-bryssel",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Vänsterpartiet hoppade av medverkan i SVT-dokumentär",
+   "sum": "Under hösten har SVT följt regeringsbildningen i en dokumentär. Men i förra veckan drog sig en av höstens huvudpersoner, Ida Gabrielsson (V), plötsligt ur, enligt Expressen.",
+   "url": "https://omni.se/vansterpartiet-hoppade-av-medverkan-i-svt-dokumentar/a/Ebpby3",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-01T23:55+01:00"
+ "topUpdated": "2026-12-02T08:24+01:00"
 }
