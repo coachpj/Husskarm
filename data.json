@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:08:28+01:00",
+ "updated": "2026-12-02T22:13:59+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -117,16 +117,16 @@
    "team": "BIK Karlskoga",
    "lg": "HockeyAllsvenskan",
    "dr": "2025 R5 #158",
-   "s": "10 GP · 5-5 · 3.09 GAA · .882",
+   "s": "11 GP · 5-6 · 3.08 GAA · .883",
    "l5": "",
    "l5p": -1,
    "note": "Utlånad från Färjestad hela säsongen. Startade sju matcher när Olof Lindbom var skadad. Lindbom kom tillbaka 30 okt, men Goos stod när BIK slog serieledande AIK 3–2 efter förlängning 13 nov. JVM-guld 2026 som tredjemålvakt.",
    "raw": {
-    "gpi": 10,
-    "svs": 224,
-    "ga": 30,
+    "gpi": 11,
+    "svs": 250,
+    "ga": 33,
     "w": 5,
-    "l": 5
+    "l": 6
    }
   },
   {
@@ -194,6 +194,16 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-02-Goos-KalmarHC",
+   "d": "2026-12-02",
+   "who": "Måns Goos",
+   "kind": "news",
+   "title": "Goos stod när Karlskoga föll 0–4 mot Kalmar",
+   "game": "Kalmar HC 4–0 BIK Karlskoga",
+   "sum": "26 räddningar, 3 insläppta mål.",
+   "auto": true
+  },
   {
    "id": "2026-11-29-Schmidt-1023365",
    "d": "2026-11-29",
@@ -286,15 +296,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-02T18:00:00Z",
-   "opp": "Kalmar HC",
-   "s": "Kalmar",
-   "home": false
-  },
   {
    "team": "dallas",
    "t": "2026-12-04T03:00:00Z",
