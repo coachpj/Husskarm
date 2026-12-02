@@ -2,7 +2,7 @@ name: Stars-data
 
 on:
   schedule:
-    - cron: "17 5,8,12,17,21 * * *"
+    - cron: "17 4-22 * * *"   # varje timme 05–23 svensk tid (GitHub kan försena körningar 1–2 h)
   workflow_dispatch:
 
 permissions:
