@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:58:09+01:00",
+ "updated": "2026-12-03T07:29:28+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -232,66 +232,6 @@
    "title": "Sharkey poänglös när Northeastern spelade 2–2 mot Dartmouth",
    "game": "Dartmouth 2–2 Northeastern",
    "sum": "0 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-Joki-2701489",
-   "d": "2026-11-28",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK föll 1–3 mot Ilves",
-   "game": "Ilves 3–1 HIFK",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-Gorzynski-1023357",
-   "d": "2026-11-28",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 0+1 när Prince Albert vann 4–0 mot Moose Jaw",
-   "game": "Moose Jaw Warriors 0–4 Prince Albert Raiders",
-   "sum": "0 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-Wilde Larsen-HV",
-   "d": "2026-11-28",
-   "who": "Anton Emil Wilde Larsen",
-   "kind": "news",
-   "title": "Wilde Larsen stod när Linköping föll 3–4 efter förlängning mot HV 71",
-   "game": "HV 71 4–3 Linköping HC",
-   "sum": "19 räddningar, 3 insläppta mål.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-Brown-29253",
-   "d": "2026-11-28",
-   "who": "Ryan Brown",
-   "kind": "news",
-   "title": "Brown poänglös när London föll 2–5 mot Kitchener",
-   "game": "London Knights 2–5 Kitchener Rangers",
-   "sum": "0 i plus/minus, 1 skott, 2 utvisningsminuter.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-Cherepanov-1023355",
-   "d": "2026-11-28",
-   "who": "Mikhail Cherepanov",
-   "kind": "news",
-   "title": "Cherepanov poänglös när Kamloops vann 5–2 mot Regina",
-   "game": "Kamloops Blazers 5–2 Regina Pats",
-   "sum": "0 i plus/minus, 4 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-Fegaras-Maine",
-   "d": "2026-11-28",
-   "who": "George Fegaras",
-   "kind": "news",
-   "title": "Fegaras poänglös när Cornell vann 3–2 mot Maine",
-   "game": "Cornell 3–2 Maine",
-   "sum": "+1 i plus/minus, 1 skott.",
    "auto": true
   }
  ],
@@ -611,6 +551,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2026-12-10T01:00:00Z",
+   "opp": "Lethbridge Hurricanes",
+   "s": "Lethbridge",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2026-12-12T01:00:00Z",
    "opp": "Grand Rapids Griffins",
@@ -641,15 +590,15 @@
  ],
  "top": [
   {
-   "t": "Domstol ger nytt grönt ljus för arkebusering av Fort Hood-skytten",
-   "sum": "Avrättningen av Fort Hood-skytten Nidal Malik Hasan stoppades i sista stund. Nu river en amerikansk appellationsdomstol upp beslutet. Därmed kan den planerade arkebuseringen av den dömde mannen som dödade 13 personer 2009 genomföras.",
-   "url": "https://www.svt.se/nyheter/utrikes/domstol-ger-nytt-gront-ljus-for-arkebusering-av-fort-hood-skytten",
+   "t": "3 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/utrikes/3-december-nattens-nyheter-pafh3q",
    "src": "SVT Nyheter"
   },
   {
-   "t": "SVT: Ministerposterna i Kristerssons nya regering är klara",
-   "sum": "Den nya regeringen är överens om hur ministerposterna ska fördelas, enligt SVT. Resultatet är dock än så länge hemligt.",
-   "url": "https://omni.se/svt-ministerposterna-i-kristerssons-nya-regering-ar-klara/a/R19o7r",
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Socialdemokraterna, Vänsterpartiet och Miljöpartiet presenterar en gemensam budget i en debattartikel på Aftonbladet. I den föreslås bland annat höjning av barnbidraget, bredare stöd för köp och leasing av elbilar samt slopande av karensavdraget.",
+   "url": "https://omni.se/copy-viktigaste-nyheterna-pa-tre-minuter/a/KLyGl6",
    "src": "Omni"
   },
   {
@@ -659,17 +608,17 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgift: Ebba Busch kan bli ny utrikesminister",
-   "sum": "Maria Malmer Stenergard (M) sa upp sig från jobbet som utrikesminister för att ge plats åt KD-ledaren Ebba Busch, erfar Dagens industri. Enligt tidningens uppgifter ska Malmer Stenergard ha blivit erbjuden ett jobb som EU-minister, men tackat nej.",
-   "url": "https://omni.se/uppgift-ebba-busch-kan-bli-ny-utrikesminister/a/3B9RBe",
-   "src": "Omni"
+   "t": "Ulf Kristersson vald till statsminister – det här händer nu",
+   "sum": "På måndagen röstade 127 ledamöter fram Ulf Kristersson (M) till statsminister. SD lade ned sin röst och tryckte gult, tillsammans med ett antal centerpartister. Nu står det klart att den nya regeringen består av M, KD, L och C.",
+   "url": "https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu",
+   "src": "SVT Nyheter"
   },
   {
-   "t": "Källor: M-ledningen vill hålla C och SD nöjda med fika",
-   "sum": "För att hålla sig på god fot med både C och SD – och för att i förlängningen undvika extraval – uppmanar M-ledningen sina partiföreträdare att dricka kaffe med politiker från C och SD. Det uppger M-källor för TV4 Nyheterna.",
-   "url": "https://omni.se/kallor-m-ledning-uppmuntrar-fikastunder-c-och-sd-for-att-ducka-extraval/a/GPaBzB",
-   "src": "Omni"
+   "t": "Anhängare möter Machado: ”Hon är vår framtida president”",
+   "sum": "Oppositionen i Venezuela vädrar morgonluft. Hundratals personer trängs runt ett tegelhus i en fattig förstad utanför Caracas. När Nobelpristagaren María Corina Machado kommer möts hon av jubel. – Jag är här för att se Machado. Hon kommer att bli vår nästa president, säger Consuelo.",
+   "url": "https://www.svt.se/nyheter/utrikes/anhangare-moter-machado-hon-ar-var-framtida-president",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-02T23:58+01:00"
+ "topUpdated": "2026-12-03T07:29+01:00"
 }
