@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:29:28+01:00",
+ "updated": "2026-12-03T10:52:03+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -590,27 +590,21 @@
  ],
  "top": [
   {
-   "t": "3 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/utrikes/3-december-nattens-nyheter-pafh3q",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "Socialdemokraterna, Vänsterpartiet och Miljöpartiet presenterar en gemensam budget i en debattartikel på Aftonbladet. I den föreslås bland annat höjning av barnbidraget, bredare stöd för köp och leasing av elbilar samt slopande av karensavdraget.",
-   "url": "https://omni.se/copy-viktigaste-nyheterna-pa-tre-minuter/a/KLyGl6",
-   "src": "Omni"
-  },
-  {
-   "t": "Experten om regeringens första prövning: ”Den stora stötestenen”",
-   "sum": "Det kommer bli tufft för den nya regeringen att få igenom sin politik, menar statsvetare Jenny Madestam. Den första prövningen sker redan nästa vecka med budgetomröstningen: – Den är avgörande för regeringens överlevnad.",
-   "url": "https://www.svt.se/nyheter/inrikes/experten-om-regeringens-forsta-provning-den-stora-stotestenen",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "Ulf Kristersson vald till statsminister – det här händer nu",
    "sum": "På måndagen röstade 127 ledamöter fram Ulf Kristersson (M) till statsminister. SD lade ned sin röst och tryckte gult, tillsammans med ett antal centerpartister. Nu står det klart att den nya regeringen består av M, KD, L och C.",
    "url": "https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Sverigedemokraterna säger nej till regeringen – röstar på övergångsbudgeten",
+   "sum": "Om Sverigedemokraternas eget budgetförslag faller kommer de att rösta på övergångsbudgeten, snarare än på regeringens eller de rödgrönas budget. Det skriver partiets ekonomisk-politiska talesperson Henrik Vinge på Expressens debattsida.",
+   "url": "https://omni.se/sd-rostar-pa-overgangsbudgeten-om-egna-faller/a/JnJpoR",
+   "src": "Omni"
+  },
+  {
+   "t": "Chatt: Hur hanterar du din och dina barns skärmtid?",
+   "sum": "Nästan varannan förälder skäms över sina barns skärmanvändning och hälften av hushållen har infört särskilda regler, visar en ny rapport från Internetstiftelsen. Hur hanterar du själv skärmtid? Dela med dig av dina tankar och erfarenheter i chatten nedan.",
+   "url": "https://www.svt.se/nyheter/inrikes/chatt-hur-hanterar-du-din-och-dina-barns-skarmtid",
    "src": "SVT Nyheter"
   },
   {
@@ -618,7 +612,13 @@
    "sum": "Oppositionen i Venezuela vädrar morgonluft. Hundratals personer trängs runt ett tegelhus i en fattig förstad utanför Caracas. När Nobelpristagaren María Corina Machado kommer möts hon av jubel. – Jag är här för att se Machado. Hon kommer att bli vår nästa president, säger Consuelo.",
    "url": "https://www.svt.se/nyheter/utrikes/anhangare-moter-machado-hon-ar-var-framtida-president",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Domstol ger nytt grönt ljus för arkebusering av Fort Hood-skytten",
+   "sum": "Avrättningen av Fort Hood-skytten Nidal Malik Hasan stoppades i sista stund. Nu river en amerikansk appellationsdomstol upp beslutet. Därmed kan den planerade arkebuseringen av den dömde mannen som dödade 13 personer 2009 genomföras.",
+   "url": "https://www.svt.se/nyheter/utrikes/domstol-ger-nytt-gront-ljus-for-arkebusering-av-fort-hood-skytten",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-03T07:29+01:00"
+ "topUpdated": "2026-12-03T10:52+01:00"
 }
