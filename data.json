@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:21:18+01:00",
+ "updated": "2026-12-04T12:08:01+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -558,28 +558,28 @@
  ],
  "top": [
   {
-   "t": "Nödläge på kärnanläggning i Ryssland",
-   "sum": "En nödsituation uppstod på kärnaläggningen i Sarov i Ryssland på torsdagskvällen, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
+   "t": "Ebba Busch (KD) blir ny utrikesminister",
+   "sum": "Ebba Busch blir Sveriges nya utrikesminister. Det meddelar statsminister Ulf Kristersson (M). – Jag är tacksam, hedrad och redo att axla rollen, säger hon på presskonferensen.",
+   "url": "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Nya klimatministerns kalender ligger öppen på nätet",
+   "sum": "Den nya klimatministern Emma Ytterells (C) privata Google-kalender ligger öppen för allmän beskådan på internet, rapporterar Dagens Nyheter.",
+   "url": "https://omni.se/nya-klimatministerns-kalender-ligger-oppen-pa-natet/a/yzRKeA",
+   "src": "Omni"
+  },
+  {
+   "t": "Nödläge på rysk kärnvapenanläggning – fem döda",
+   "sum": "Fem personer har omkommit sedan ”en nödsituation med allvarliga konsekvenser” uppstått på en kärnvapenanläggning i ryska Nizjnij Novgorod på torsdagskvällen. Det uppger statliga medier, bland andra Tass. Det ska dock inte föreligga någon fara för allmänheten eller miljön.",
    "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Kristersson: ”82 dagar sedan valet – vi är redo att jobba”",
-   "sum": "Ulf Kristerssons nya regering består av totalt 25 ministrar, varav åtta aldrig tidigare suttit i regering. Kombinationen av erfarenhet och ny energi är en av regeringens styrkor, menar statsminister.",
-   "url": "https://omni.se/82-dagar-sedan-valet-vi-ar-redo-att-jobba/a/7PK4Jw",
+   "t": "Ministrarnas gamla synder: Cannabis, falsk-leg, fortkörning och p-böter",
+   "sum": "I traditionsenlig ordning får de nya ministrarna chans att gräva fram sina skelett i garderoben efter regeringsbildningen. Nike Örbrink (KD), Sveriges nya barn- och idrottsminister, bekänner för TV4 att hon hade falsk-leg när hon var på skidresa som 17-åring.",
+   "url": "https://omni.se/ministrarnas-gamla-synder-cannabis-falsk-leg-och-fortkorning/a/Qrm34J",
    "src": "Omni"
-  },
-  {
-   "t": "De lagar årets Nobelmat",
-   "sum": "Arv och innovation blir temat på årets Nobelfest. Michelinkocken Jacob Holmström och Frida Bäcke kommer att stå för det som serveras.",
-   "url": "https://www.svt.se/nyheter/inrikes/de-lagar-arets-nobelmat",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Här är nya utrikesministerns största utmaningar",
-   "sum": "Sveriges nya utrikesminister Ebba Busch (KD) har flera utmaningar framför sig att hantera. SVT:s utrikesreporter Regina Svedberg-Ågren listar de tre viktigaste.",
-   "url": "https://www.svt.se/nyheter/utrikes/har-ar-nya-utrikesministerns-storsta-utmaningar",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Inflationen steg i november",
@@ -588,5 +588,5 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-04T10:21+01:00"
+ "topUpdated": "2026-12-04T12:08+01:00"
 }
