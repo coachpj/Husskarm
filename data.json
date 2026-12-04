@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:22:42+01:00",
+ "updated": "2026-12-04T08:33:28+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -151,6 +151,18 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-03",
+   "title": "Dallas Stars 3–4 Seattle Kraken",
+   "res": "L",
+   "sc": [
+    "Mikko Rantanen",
+    "Arttu Hyry",
+    "Jason Robertson"
+   ],
+   "note": "C. DeSmith 6 räddningar, J. Oettinger 5 räddningar"
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-01",
    "title": "Dallas Stars 4–2 Seattle Kraken",
    "res": "W",
@@ -177,20 +189,6 @@
     "Matthew Seminoff"
    ],
    "note": ""
-  },
-  {
-   "team": "dallas",
-   "d": "2026-11-28",
-   "title": "Dallas Stars 7–4 Utah Mammoth",
-   "res": "W",
-   "sc": [
-    "Jamie Benn",
-    "Miro Heiskanen",
-    "Mikko Rantanen 2 (PP)",
-    "Jason Robertson 2",
-    "Tyler Seguin (EN)"
-   ],
-   "note": "J. Oettinger 35 räddningar"
   }
  ],
  "news": [
@@ -206,13 +204,6 @@
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-04T03:00:00Z",
-   "opp": "Seattle Kraken",
-   "s": "Seattle",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -567,15 +558,21 @@
  ],
  "top": [
   {
-   "t": "4 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/utrikes/4-december-nattens-nyheter-9j1f4w",
+   "t": "Inflationen steg i november",
+   "sum": "Inflationen enligt KPIF steg till 1,9 procent i november, enligt preliminära siffror från SCB. I oktober låg KPIF på 1,1 procent. Förändringen ligger i linje med analytikernas förväntningar. – Det är den dyra elräkningen som är boven, säger SVT:s ekonomikommentator Alexander Norén.",
+   "url": "https://www.svt.se/nyheter/ekonomi/inflationen-i-november",
    "src": "SVT Nyheter"
   },
   {
-   "t": "I dag presenterar Kristersson sin nya regering",
-   "sum": "I dag presenterar Ulf Kristersson ministrarna i sin nya regering. Bland annat väntas nya ministrar på posterna som utrikesminister och näringsminister.",
-   "url": "https://omni.se/i-dag-presenterar-kristersson-sin-nya-regering/a/8P6jyw",
+   "t": "Nödläge på kärnanläggning i Ryssland",
+   "sum": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
+   "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Efter dagar av spekulationer är det dags för Ulf Kristersson att presentera sina statsråd. Bland annat väntas C-ledaren Elisabeth Thand Ringqvist få en tung portfölj.",
+   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/g3WR2J",
    "src": "Omni"
   },
   {
@@ -585,17 +582,11 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Sverigealliansen.se och Blågrönt.se bland tio domäner köpta av M och KD",
-   "sum": "Moderaterna och Kristdemokraterna köpte sammanlagt tio domännamn med namn på en ny högerregering tidigt i november, rapporterar Ekot.",
-   "url": "https://omni.se/sverigealliansen-se-och-blagront-se-bland-tio-domaner-kopta-av-m-och-kd/a/dJljnq",
-   "src": "Omni"
-  },
-  {
    "t": "Strandhäll: ”Allvarlig situation för S – lyckades inte”",
    "sum": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan. Men hon vill inte att Magdalena Andersson ska lämna som partiledare. – Just nu tror jag inte att det gagnar någon att vi står ledarlösa.",
    "url": "https://www.svt.se/nyheter/inrikes/strandhall-allvarlig-situation-for-s-lyckades-inte",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-04T06:22+01:00"
+ "topUpdated": "2026-12-04T08:33+01:00"
 }
