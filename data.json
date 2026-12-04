@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:33:28+01:00",
+ "updated": "2026-12-04T10:21:18+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -558,35 +558,35 @@
  ],
  "top": [
   {
-   "t": "Inflationen steg i november",
-   "sum": "Inflationen enligt KPIF steg till 1,9 procent i november, enligt preliminära siffror från SCB. I oktober låg KPIF på 1,1 procent. Förändringen ligger i linje med analytikernas förväntningar. – Det är den dyra elräkningen som är boven, säger SVT:s ekonomikommentator Alexander Norén.",
-   "url": "https://www.svt.se/nyheter/ekonomi/inflationen-i-november",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "Nödläge på kärnanläggning i Ryssland",
-   "sum": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
+   "sum": "En nödsituation uppstod på kärnaläggningen i Sarov i Ryssland på torsdagskvällen, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
    "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "Efter dagar av spekulationer är det dags för Ulf Kristersson att presentera sina statsråd. Bland annat väntas C-ledaren Elisabeth Thand Ringqvist få en tung portfölj.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/g3WR2J",
+   "t": "Kristersson: ”82 dagar sedan valet – vi är redo att jobba”",
+   "sum": "Ulf Kristerssons nya regering består av totalt 25 ministrar, varav åtta aldrig tidigare suttit i regering. Kombinationen av erfarenhet och ny energi är en av regeringens styrkor, menar statsminister.",
+   "url": "https://omni.se/82-dagar-sedan-valet-vi-ar-redo-att-jobba/a/7PK4Jw",
    "src": "Omni"
   },
   {
+   "t": "De lagar årets Nobelmat",
+   "sum": "Arv och innovation blir temat på årets Nobelfest. Michelinkocken Jacob Holmström och Frida Bäcke kommer att stå för det som serveras.",
+   "url": "https://www.svt.se/nyheter/inrikes/de-lagar-arets-nobelmat",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Här är nya utrikesministerns största utmaningar",
-   "sum": "Sveriges nya utrikesminister har flera utmaningar framför sig att hantera. SVT:s utrikesreporter Regina Svedberg-Ågren listar de tre viktigaste.",
+   "sum": "Sveriges nya utrikesminister Ebba Busch (KD) har flera utmaningar framför sig att hantera. SVT:s utrikesreporter Regina Svedberg-Ågren listar de tre viktigaste.",
    "url": "https://www.svt.se/nyheter/utrikes/har-ar-nya-utrikesministerns-storsta-utmaningar",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Strandhäll: ”Allvarlig situation för S – lyckades inte”",
-   "sum": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan. Men hon vill inte att Magdalena Andersson ska lämna som partiledare. – Just nu tror jag inte att det gagnar någon att vi står ledarlösa.",
-   "url": "https://www.svt.se/nyheter/inrikes/strandhall-allvarlig-situation-for-s-lyckades-inte",
+   "t": "Inflationen steg i november",
+   "sum": "Inflationen enligt KPIF steg till 1,9 procent i november, enligt preliminära siffror från SCB. I oktober låg KPIF på 1,1 procent. Förändringen ligger i linje med analytikernas förväntningar. – Det är den dyra elräkningen som är boven, säger SVT:s ekonomikommentator Alexander Norén.",
+   "url": "https://www.svt.se/nyheter/ekonomi/inflationen-i-november",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-04T08:33+01:00"
+ "topUpdated": "2026-12-04T10:21+01:00"
 }
