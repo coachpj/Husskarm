@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:58:46+01:00",
+ "updated": "2026-12-05T00:01:58+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -30,8 +30,8 @@
    "lg": "OHL",
    "dr": "2026 R5 #155",
    "s": "22 GP · 7 M · 21 A · 28 P · +8",
-   "l5": "2+0=2",
-   "l5p": 2,
+   "l5": "1+0=1",
+   "l5p": 1,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -565,10 +565,16 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nya klimatministern: Inga illusioner om SD-samarbete",
-   "sum": "Sveriges nya klimat- och miljöminister Emma Ytterell (C) tror att det blir svårt att få till ett samarbete med Sverigedemokraterna i klimatfrågor.",
-   "url": "https://omni.se/nya-klimatministern-inga-illusioner-om-sd-samarbete/a/LonLQV",
+   "t": "Busch: ”Djupt utmanande” agerande från Trump",
+   "sum": "Sveriges nya utrikesminister Ebba Busch (KD) gjorde i kväll sitt första offentliga framträdande sedan hon fick sitt nya jobb under fredagen. I SVT:s ”Aktuellt” slog hon bland annat fast att Ukraina är den nya regeringens främsta utrikespolitiska prioritering.",
+   "url": "https://omni.se/just-nu-utrikesminister-busch-lovar-ukrainastod/a/GPaK69",
    "src": "Omni"
+  },
+  {
+   "t": "Nyheten om gripna svenskar skakar Mallorca: ”Otäckt”",
+   "sum": "Unga svenska kvinnor lockades till Palma med löften om lyxliv. Istället pressades de att producera sexuellt material på nätet. De två svenska män som greps i Spanien tidigare i veckan kan vara ett steg närmare att utlämnas. I går häktades männen av spansk domstol.",
+   "url": "https://www.svt.se/nyheter/utrikes/nyheten-om-gripna-svenskar-skakar-mallorca-otackt",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Tidigare Trump-rådgivaren John Bolton döms",
@@ -577,17 +583,11 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Busch: ”Djupt utmanande” agerande från Trump",
-   "sum": "Sveriges nya utrikesminister Ebba Busch (KD) gjorde i kväll sitt första offentliga framträdande sedan hon fick sitt nya jobb under fredagen. I SVT:s ”Aktuellt” slog hon bland annat fast att Ukraina är den nya regeringens främsta utrikespolitiska prioritering.",
-   "url": "https://omni.se/just-nu-utrikesminister-busch-lovar-ukrainastod/a/GPaK69",
+   "t": "Nya klimatministern: Inga illusioner om SD-samarbete",
+   "sum": "Sveriges nya klimat- och miljöminister Emma Ytterell (C) tror att det blir svårt att få till ett samarbete med Sverigedemokraterna i klimatfrågor.",
+   "url": "https://omni.se/nya-klimatministern-inga-illusioner-om-sd-samarbete/a/LonLQV",
    "src": "Omni"
-  },
-  {
-   "t": "Nödläge på rysk kärnvapenanläggning – fem döda",
-   "sum": "Fem personer har omkommit sedan ”en nödsituation med allvarliga konsekvenser” uppstått på en kärnvapenanläggning i ryska Nizjnij Novgorod på torsdagskvällen. Det uppger statliga medier, bland andra Tass. Det ska dock inte föreligga någon fara för allmänheten eller miljön.",
-   "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-04T22:58+01:00"
+ "topUpdated": "2026-12-05T00:01+01:00"
 }
