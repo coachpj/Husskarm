@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:16:14+01:00",
+ "updated": "2026-12-04T21:18:18+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -193,6 +193,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-04-Joki-2701508",
+   "d": "2026-12-04",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK vann 4–0 mot KooKoo",
+   "game": "HIFK 4–0 KooKoo",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2026-12-02-Goos-KalmarHC",
    "d": "2026-12-02",
    "who": "Måns Goos",
@@ -204,24 +214,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-12-04T17:30:00Z",
-   "opp": "KooKoo",
-   "s": "KooKoo",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-04T18:00:00Z",
-   "opp": "MoDo Hockey",
-   "s": "MoDo",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -573,29 +565,29 @@
    "src": "SVT Nyheter"
   },
   {
+   "t": "Sveriges nya utrikesminister lovar fortsatt Ukrainastöd",
+   "sum": "Sveriges främsta utrikespolitiska prioritering kommer fortsatt att vara Ukraina. Det säger nya utrikesministern Ebba Busch (KD) när hon gästar SVT:s ”Aktuellt”.",
+   "url": "https://omni.se/just-nu-utrikesminister-busch-lovar-ukrainastod/a/GPaK69",
+   "src": "Omni"
+  },
+  {
+   "t": "De nya ministrarnas skelett i garderoben: Cannabis och kolkraftverk",
+   "sum": "Fortkörning, cannabis och en klimatminister som ”syndat” på ett kolkraftverk. Sveriges har fått åtta nya ministrar – här är några av statsrådens skelett i garderoben. – Den utan synd kastar första stenen, säger Nike Örbrink (KD).",
+   "url": "https://www.svt.se/nyheter/inrikes/de-nya-ministrarnas-skelett-i-garderoben-cannabis-och-kolkraftverk",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Analys: En ljuvlig dag för Kristersson – men snart börjar svåra prövningar",
    "sum": "Fredagen blev en glädjens dag för Ulf Kristersson. Men det gäller för M-ledaren att passa på att njuta, det kan svänga snabbt i politiken. Det menar Aftonbladets Oisín Cantwell.",
    "url": "https://omni.se/analys-en-ljuvlig-dag-for-kristersson-men-snart-borjar-svara-provningar/a/wdeXgo",
    "src": "Omni"
   },
   {
-   "t": "Åtta skadade i skjutning i USA",
-   "sum": "Åtta personer, varav fyra poliser och minst ett barn har skadats i en skjutning i Montgomery i Texas, USA, rapporterar lokala medier. Gärningsmannen har skjutits ihjäl av polis.",
-   "url": "https://www.svt.se/nyheter/utrikes/atta-skadade-i-skjutning-i-usa",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "Nya regeringens storlek får kritik: ”Blir fjantigt”",
    "sum": "Den nya svenska regeringen bestående av 25 ministrar är på gränsen till för stor. Det säger idéchefen Adam Danieli och statsvetaren Andreas Johansson Heinö på marknadsliberala tankesmedjan Timbro till Expressen.",
    "url": "https://omni.se/nya-regeringens-storlek-far-kritik-blir-fjantigt/a/oMABpm",
    "src": "Omni"
-  },
-  {
-   "t": "De nya ministrarnas skelett i garderoben: cannabis och kolkraftverk",
-   "sum": "Fortkörning, cannabis och en klimatminister som ”syndat” på ett kolkraftverk. Sveriges har fått åtta nya ministrar – här är några av statsrådens skelett i garderoben. – Den utan synd kastar första stenen, säger Nike Örbrink (KD).",
-   "url": "https://www.svt.se/nyheter/inrikes/de-nya-ministrarnas-skelett-i-garderoben-cannabis-och-kolkraftverk",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-04T20:16+01:00"
+ "topUpdated": "2026-12-04T21:18+01:00"
 }
