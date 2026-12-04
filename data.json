@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:54:58+01:00",
+ "updated": "2026-12-04T06:22:42+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -202,36 +202,6 @@
    "title": "Goos stod när Karlskoga föll 0–4 mot Kalmar",
    "game": "Kalmar HC 4–0 BIK Karlskoga",
    "sum": "26 räddningar, 3 insläppta mål.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-29-Schmidt-1023365",
-   "d": "2026-11-29",
-   "who": "Cameron Schmidt",
-   "kind": "out",
-   "title": "Schmidt inte med när Victoria föll 2–6 mot Seattle",
-   "game": "Victoria Royals 2–6 Seattle Thunderbirds",
-   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-29-Vaněček-1023364",
-   "d": "2026-11-29",
-   "who": "Jakub Vaněček",
-   "kind": "news",
-   "title": "Vaněček poänglös när Tri-City föll 1–3 mot Portland",
-   "game": "Tri-City Americans 1–3 Portland Winterhawks",
-   "sum": "−1 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-11-29-Sharkey-Dartmouth",
-   "d": "2026-11-29",
-   "who": "Dawson Sharkey",
-   "kind": "news",
-   "title": "Sharkey poänglös när Northeastern spelade 2–2 mot Dartmouth",
-   "game": "Dartmouth 2–2 Northeastern",
-   "sum": "0 i plus/minus, 1 skott.",
    "auto": true
   }
  ],
@@ -586,33 +556,46 @@
    "opp": "Washington Capitals",
    "s": "Washington",
    "home": true
+  },
+  {
+   "team": "dallas",
+   "t": "2026-12-18T01:00:00Z",
+   "opp": "Edmonton Oilers",
+   "s": "Edmonton",
+   "home": false
   }
  ],
  "top": [
   {
-   "t": "Kyjiv fortsatt under massiv rysk attack",
-   "sum": "Ukrainas huvudstad är inne på andra dygnet av kraftiga ryska luftangrepp med jetdrivna drönare och kryssningsrobotar. Attackerna mot bland annat ett två shoppingcentrum har krävt flera civila dödsoffer, enligt landets president.",
-   "url": "https://www.svt.se/nyheter/utrikes/kyjiv-fortsatt-under-massiv-rysk-attack",
+   "t": "4 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/utrikes/4-december-nattens-nyheter-9j1f4w",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: SD skapar inte kaos men de pressar regeringen",
-   "sum": "Sverigedemokraternas budgetdrag gör att regeringen lär bli tvungen att rösta på övergångsbudgeten. Det säger Andreas Johansson Heinö, statsvetare och förläggare på Timbro, till Expressen.",
-   "url": "https://omni.se/expert-sd-skapar-inte-kaos-de-pressar-regeringen/a/bkneQg",
+   "t": "I dag presenterar Kristersson sin nya regering",
+   "sum": "I dag presenterar Ulf Kristersson ministrarna i sin nya regering. Bland annat väntas nya ministrar på posterna som utrikesminister och näringsminister.",
+   "url": "https://omni.se/i-dag-presenterar-kristersson-sin-nya-regering/a/8P6jyw",
    "src": "Omni"
   },
   {
-   "t": "Misstänkt människohandel  i villan – grannarna vittnar om hot",
-   "sum": "Genom hot och våld ska kvinnor ha tvingats göra sexfilmer från en villa i Spanien. Grannar till huset på Mallorca berättar för SVT om en hotfull stämning – och på torsdagen beslutade en spansk specialdomstol att en av de misstänkta ska föras till häkte på ön.",
-   "url": "https://www.svt.se/nyheter/utrikes/misstankt-manniskohandel-i-villan-grannarna-vittnar-om-hot",
+   "t": "Här är nya utrikesministerns största utmaningar",
+   "sum": "Sveriges nya utrikesminister har flera utmaningar framför sig att hantera. SVT:s utrikesreporter Regina Svedberg-Ågren listar de tre viktigaste.",
+   "url": "https://www.svt.se/nyheter/utrikes/har-ar-nya-utrikesministerns-storsta-utmaningar",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Därför är Ebba Buschs roll regeringspusslets svåraste bit",
-   "sum": "När Ulf Kristersson bildar sin andra regering får han sällskap av Centerpartiet. Ett till parti stökar till ministerpusslet.",
-   "url": "https://omni.se/darfor-ar-ebba-buschs-roll-regeringspusslets-svaraste-bit/a/vkArKp",
+   "t": "Sverigealliansen.se och Blågrönt.se bland tio domäner köpta av M och KD",
+   "sum": "Moderaterna och Kristdemokraterna köpte sammanlagt tio domännamn med namn på en ny högerregering tidigt i november, rapporterar Ekot.",
+   "url": "https://omni.se/sverigealliansen-se-och-blagront-se-bland-tio-domaner-kopta-av-m-och-kd/a/dJljnq",
    "src": "Omni"
+  },
+  {
+   "t": "Strandhäll: ”Allvarlig situation för S – lyckades inte”",
+   "sum": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan. Men hon vill inte att Magdalena Andersson ska lämna som partiledare. – Just nu tror jag inte att det gagnar någon att vi står ledarlösa.",
+   "url": "https://www.svt.se/nyheter/inrikes/strandhall-allvarlig-situation-for-s-lyckades-inte",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-04T00:54+01:00"
+ "topUpdated": "2026-12-04T06:22+01:00"
 }
