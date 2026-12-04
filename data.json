@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:13:45+01:00",
+ "updated": "2026-12-04T19:09:54+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -521,6 +521,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-11T18:00:00Z",
+   "opp": "Almtuna IS",
+   "s": "Almtuna",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2026-12-12T01:00:00Z",
    "opp": "Grand Rapids Griffins",
@@ -558,6 +567,12 @@
  ],
  "top": [
   {
+   "t": "Åtta skadade i skjutning i USA",
+   "sum": "Åtta personer, varav fyra poliser och minst ett barn har skadats i en skjutning i Montgomery i Texas, USA, rapporterar lokala medier. Gärningsmannen har skjutits ihjäl av polis.",
+   "url": "https://www.svt.se/nyheter/utrikes/atta-skadade-i-skjutning-i-usa",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Analys: Utmaningen: ”Hålla Åkesson på gott humör utan att C imploderar”",
    "sum": "Med regeringsförklaring, konselj på slottet och glada miner från nya ministrar kan fredagen mycket väl ha varit Ulf Kristerssons lyckligaste dag under hela mandatperioden. Redan nästa vecka börjar minoritetsregerandets svåra prövningar. En rad svåra utmaningar väntar Ulf Kristersson.",
    "url": "https://www.svt.se/nyheter/inrikes/utmaningen-halla-akesson-pa-gott-humor-utan-att-c-imploderar",
@@ -568,12 +583,6 @@
    "sum": "Romina Pourmokhtari (L) ser fram emot arbetet som ny integrations- och jämställdhetsminister, säger hon till SvD. Den tidigare klimat- och miljöministern säger att Liberalernas integrationspolitik var något som lockade henne att gå med i partiet för 14 år sedan.",
    "url": "https://omni.se/pourmokhtari-om-nya-rollen-ska-hitta-nya-sprakfragan/a/yzRbLe",
    "src": "Omni"
-  },
-  {
-   "t": "Nödläge på rysk kärnvapenanläggning – fem döda",
-   "sum": "Fem personer har omkommit sedan ”en nödsituation med allvarliga konsekvenser” uppstått på en kärnvapenanläggning i ryska Nizjnij Novgorod på torsdagskvällen. Det uppger statliga medier, bland andra Tass. Det ska dock inte föreligga någon fara för allmänheten eller miljön.",
-   "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Inflationen steg i november",
@@ -588,5 +597,5 @@
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-04T18:13+01:00"
+ "topUpdated": "2026-12-04T19:09+01:00"
 }
