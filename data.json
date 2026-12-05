@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:56:36+01:00",
+ "updated": "2026-12-05T22:54:35+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -8,8 +8,8 @@
    "lg": "WHL",
    "dr": "2025 R3",
    "s": "19 GP · 14 M · 16 A · 30 P · −3",
-   "l5": "1+6=7",
-   "l5p": 7,
+   "l5": "1+5=6",
+   "l5p": 6,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -655,10 +655,16 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Svantesson: Nya regeringen är överens om budgeten",
-   "sum": "Finansminister Elisabeth Svantesson (M) säger att den nya regeringen är överens om budgeten, rapporterar Aftonbladet.",
-   "url": "https://omni.se/svantesson-regeringen-overens-om-budget/a/yzRJ4E",
+   "t": "SD:s frågetecken kring nya budgetbeskedet: ”Möjligt att det är samma som i går”",
+   "sum": "Det är oklart hur Sverigedemokraterna ställer sig till de tillägg i övergångsbudgeten som samarbetsregeringen M, C, L och KD enades om under lördagskvällen.",
+   "url": "https://omni.se/sd-s-fragetecken-kring-nya-budgetbeskedet-mojligt-att-det-ar-samma-som-igar/a/ARlB7r",
    "src": "Omni"
+  },
+  {
+   "t": "Regeringen överens om budget",
+   "sum": "Regeringen har kommit överens om en budget, enligt Elisabeth Svantesson (M).",
+   "url": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Statsvetaren om S: ”Frustration kan välla fram”",
@@ -667,19 +673,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Inte konstigt att C står utanför budgetavtal",
-   "sum": "Visst är det unikt att Centerpartiet står utanför de gamla Tidöpartiernas budgetuppgörelse, men givet omständigheterna är det förståeligt. Det säger Andreas Johansson Heinö, statsvetare och förläggare på den marknadsliberala tankesmedjan Timbro till Expressen.",
-   "url": "https://omni.se/expert-inte-konstigt-att-c-star-utanfor-budgetavtal/a/KLykKo",
-   "src": "Omni"
-  },
-  {
    "t": "Fattiga områden i Mumbai mest utsatta när havet stiger",
    "sum": "Havet stiger längs Mumbais kust och under monsunen når vattnet allt längre in i staden. För 16-åriga Nicole Falcon är klimatförändringarna redan en del av vardagen. – Vattnet kommer in i vårt hus och för med sig skräp, berättar hon i SVT:s serien om El Niño.",
    "url": "https://www.svt.se/nyheter/utrikes/havsvatten-tar-sig-in-i-hem-i-mumbai-risken-okar-med-el-nino",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-05T21:56+01:00",
+ "topUpdated": "2026-12-05T22:54+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -689,20 +689,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 28,
+     "gp": 29,
      "g": 4,
      "a": 8,
      "p": 12,
-     "pm": 11
+     "pm": 10
     }
    ],
    "last": {
-    "d": "2026-12-03",
+    "d": "2026-12-05",
     "lg": "NHL",
     "g": 0,
     "a": 0,
     "pm": -1,
-    "vs": "förlust 0–4 mot Colorado"
+    "vs": "förlust 3–6 mot Boston"
    }
   },
   {
@@ -754,12 +754,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-04",
+    "d": "2026-12-05",
     "lg": "AHL",
-    "g": 1,
+    "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 2–3 mot Toronto"
+    "vs": "förlust 0–0 mot Hamilton"
    }
   },
   {
