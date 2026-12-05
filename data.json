@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:00:16+01:00",
+ "updated": "2026-12-05T21:01:48+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "24 GP · 10 M · 10 A · 20 P · +3",
-   "l5": "1+5=6",
-   "l5p": 6,
+   "l5": "1+3=4",
+   "l5p": 4,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -649,37 +649,37 @@
  ],
  "top": [
   {
+   "t": "Uppmärksammad avrättning i Texas genomförd",
+   "sum": "Den dömde massmördaren Nidal Hasan har avrättats genom arkebusering, uppger nyhetsbyrån AP.",
+   "url": "https://www.svt.se/nyheter/utrikes/uppmarksammad-avrattning-i-texas-genomford",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Svantesson: Regeringen är överens om ny budget",
+   "sum": "Finansminister Elisabeth Svantesson (M) säger att den nya regeringen är överens om en ny budget, rapporterar Aftonbladet.",
+   "url": "https://omni.se/svantesson-regeringen-overens-om-budget/a/yzRJ4E",
+   "src": "Omni"
+  },
+  {
    "t": "Statsvetaren om S: ”Frustration kan välla fram”",
    "sum": "Socialdemokraterna såg sig som segrare och firade med tårta. Men på fredagen presenterade Ulf Kristersson sin regering. – Det kan finnas en frustration och intern kritik över var partiet har tagit vägen, säger statsvetaren Jonas Hinnfors.",
    "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-om-s-frustration-kan-valla-fram",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Bitcoin faller ytterligare – tappat hälften på en månad",
-   "sum": "Priset på en bitcoin föll under 41 000 dollar under lördagens handel, enligt CNBC. Kryptovalutans värde har därmed halverats på en månad.",
-   "url": "https://omni.se/bitcoin-faller-ytterligare-tappat-halften-pa-en-manad/a/kMRxaX",
+   "t": "Expert: Inte konstigt att C står utanför budgetavtal",
+   "sum": "Visst är det unikt att Centerpartiet står utanför de gamla Tidöpartiernas budgetuppgörelse, men givet omständigheterna är det förståeligt. Det säger Andreas Johansson Heinö, statsvetare och förläggare på den marknadsliberala tankesmedjan Timbro till Expressen.",
+   "url": "https://omni.se/expert-inte-konstigt-att-c-star-utanfor-budgetavtal/a/KLykKo",
    "src": "Omni"
   },
   {
-   "t": "Rödgröna partierna nekar till samtal om budget med C",
-   "sum": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
-   "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Krönikor: Falk hjälte – men det här håller inte",
-   "sum": "Sverige är klart för sommarens fotbolls-VM i Brasilien trots en svag insats i lördagens kvalretur mot Skottland. Sverige vann den första matchen med 2–0 och förlorade på lördagen med 0–1.",
-   "url": "https://omni.se/kronikor-falk-hjalte-men-det-har-haller-inte/a/g3WKX9",
-   "src": "Omni"
-  },
-  {
-   "t": "De håller Gazas telefoner vid liv",
-   "sum": "I krigets Gaza har mobiltelefonen blivit viktigare för att klara vardagen. Eftersom gränsen är stängd råder en akut brist på telefoner och reservdelar.",
-   "url": "https://www.svt.se/nyheter/utrikes/de-haller-gazas-telefoner-vid-liv",
+   "t": "Fattiga områden i Mumbai mest utsatta när havet stiger",
+   "sum": "Havet stiger längs Mumbais kust och under monsunen når vattnet allt längre in i staden. För 16-åriga Nicole Falcon är klimatförändringarna redan en del av vardagen. – Vattnet kommer in i vårt hus och för med sig skräp, berättar hon i SVT:s serien om El Niño.",
+   "url": "https://www.svt.se/nyheter/utrikes/havsvatten-tar-sig-in-i-hem-i-mumbai-risken-okar-med-el-nino",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-05T20:00+01:00",
+ "topUpdated": "2026-12-05T21:01+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
