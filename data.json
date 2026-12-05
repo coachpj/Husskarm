@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:00:46+01:00",
+ "updated": "2026-12-05T11:02:06+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -646,15 +646,9 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "Donald Trump utser Michael Waltz till ny pressekreterare för Vita huset.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/wdeXwL",
-   "src": "Omni"
-  },
-  {
-   "t": "Centern: Förhandlingarna fortsätter i helgen",
-   "sum": "Centerpartiet deltar i budgetförhandlingar under helgen, uppger C-ledaren Elisabeth Thand Ringqvist.",
-   "url": "https://omni.se/centern-forhandlingarnar-fortsatter-i-helgen/a/KLykpe",
+   "t": "S slår tillbaka mot C:s budgetbesked: ”Är teater”",
+   "sum": "Elisabeth Thand Ringqvist (C) säger i TV4:s ”Nyhetsmorgon” att budgetförhandlingar pågår med alla oppositionspartier under helgen.",
+   "url": "https://omni.se/s-slar-tillbaka-om-budgeten-det-ar-teater/a/nLAnyQ",
    "src": "Omni"
   },
   {
@@ -664,11 +658,17 @@
    "src": "SVT Nyheter"
   },
   {
+   "t": "Trump har utsett en ny presstalesperson – Michael Waltz får jobbet",
+   "sum": "Vita husets förre presstalesperson fick jobba mindre än en vecka på posten. Nu har Donald Trump utsett en ny.",
+   "url": "https://www.svt.se/nyheter/utrikes/trump-har-utsett-en-ny-presstalesperson",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Julfriden är egentligen en vriden arm – detta betyder SD:s nya budgetbesked",
    "sum": "Sverigedemokraterna har lämnat den andra delen i sitt ”startpaket” till den nya borgerliga fyrpartiregeringen. Men vad som låter som en julklapp handlar i själva verket om tvång.",
    "url": "https://omni.se/julfriden-ar-egentligen-en-vriden-arm-detta-betyder-sd-s-nya-budgetbesked/a/8P6XGQ",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-05T10:00+01:00"
+ "topUpdated": "2026-12-05T11:02+01:00"
 }
