@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:02:06+01:00",
+ "updated": "2026-12-05T12:02:10+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -640,16 +640,16 @@
  ],
  "top": [
   {
-   "t": "Nya vågmästarna: Så mycket makt får SD nu",
-   "sum": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.",
-   "url": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu",
+   "t": "Rödgröna partierna nekar till samtal om budget med C",
+   "sum": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det förnekas nu av S, V och MP. – Pågår någon förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
+   "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
    "src": "SVT Nyheter"
   },
   {
-   "t": "S slår tillbaka mot C:s budgetbesked: ”Är teater”",
-   "sum": "Elisabeth Thand Ringqvist (C) säger i TV4:s ”Nyhetsmorgon” att budgetförhandlingar pågår med alla oppositionspartier under helgen.",
-   "url": "https://omni.se/s-slar-tillbaka-om-budgeten-det-ar-teater/a/nLAnyQ",
-   "src": "Omni"
+   "t": "Analys: ”Novembers globala värmerekord chockar – men nya data kan ge hopp”",
+   "sum": "Rekordtemperaturen i november chockerade forskarna. Samtidigt finns nu nya siffror på vad boomen för sol- och vindkraft och elbilar faktiskt har gjort för att bromsa klimatförändringarna.",
+   "url": "https://www.svt.se/nyheter/utrikes/analys-novembers-globala-varmerekord-chockar-men-nya-data-kan-ge-hopp",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Nyheten om gripna svenskar skakar Mallorca: ”Otäckt”",
@@ -658,17 +658,17 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Trump har utsett en ny presstalesperson – Michael Waltz får jobbet",
-   "sum": "Vita husets förre presstalesperson fick jobba mindre än en vecka på posten. Nu har Donald Trump utsett en ny.",
-   "url": "https://www.svt.se/nyheter/utrikes/trump-har-utsett-en-ny-presstalesperson",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "Julfriden är egentligen en vriden arm – detta betyder SD:s nya budgetbesked",
    "sum": "Sverigedemokraterna har lämnat den andra delen i sitt ”startpaket” till den nya borgerliga fyrpartiregeringen. Men vad som låter som en julklapp handlar i själva verket om tvång.",
    "url": "https://omni.se/julfriden-ar-egentligen-en-vriden-arm-detta-betyder-sd-s-nya-budgetbesked/a/8P6XGQ",
    "src": "Omni"
+  },
+  {
+   "t": "Ledare: Kul val – men var det nödvändigt?",
+   "sum": "I går fick Sverige en ny regering.",
+   "url": "https://omni.se/ledare-kul-val-men-var-det-nodvandigt/a/4E1G3a",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-05T11:02+01:00"
+ "topUpdated": "2026-12-05T12:02+01:00"
 }
