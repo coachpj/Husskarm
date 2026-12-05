@@ -773,7 +773,18 @@ def ahl_team_id(city):
 def ahl_pid(team_id, name):
     sid = ht_season("ahl")
     d = ht("ahl", feed="modulekit", view="roster", team_id=team_id, season_id=sid)["SiteKit"]
-    roster = d.get("Roster") or []
+    roster = []
+    def flat(x):
+        if isinstance(x, dict):
+            if "player_id" in x or "last_name" in x:
+                roster.append(x)
+            else:
+                for v in x.values():
+                    flat(v)
+        elif isinstance(x, list):
+            for v in x:
+                flat(v)
+    flat(d.get("Roster") or [])
     last = fold(name.split()[-1])
     for r in roster:
         full = fold(f"{r.get('first_name', '')}{r.get('last_name', '')}") or fold(r.get("name", ""))
@@ -848,6 +859,9 @@ def tett_shl(t, prev):
                  "p": i(col("TP")), "pm": i(col("+/-")) if "+/-" in header else 0}
             break
     if not s:
+        n_rows = sum(1 for _ in table_rows(soup))
+        links = sorted({a.get("href") for a in soup.find_all("a") if a.get("href") and "Statistic" in a.get("href")})[:40]
+        log(f"SHL-debug: {n_rows} rader; länkar {links}")
         raise ValueError(f"{last_name} saknas i SHL:s poängliga")
     last = (prev or {}).get("last")
     praw = next((r for r in (prev or {}).get("rows", []) if r.get("lg") == "SHL"), None)
