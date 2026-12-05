@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:23:19+01:00",
+ "updated": "2026-12-05T16:55:09+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -304,15 +304,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Wilde Larsen",
-   "club": "Linköping HC J20",
-   "t": "2026-12-05T13:30:00Z",
-   "opp": "BIK Karlskoga J20",
-   "s": "Karlskoga",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Kuhta",
@@ -646,16 +637,10 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Inte konstigt att C står utanför budgetavtal",
-   "sum": "Visst är det unikt att Centerpartiet står utanför de gamla Tidöpartiernas budgetuppgörelse, men givet omständigheterna är det förståeligt. Det säger Andreas Johansson Heinö, statsvetare och förläggare på den marknadsliberala tankesmedjan Timbro till Expressen.",
-   "url": "https://omni.se/expert-inte-konstigt-att-c-star-utanfor-budgetavtal/a/KLykKo",
+   "t": "Även SD slår tillbaka mot C: ”Pågår inga förhandlingar”",
+   "sum": "Sverigedemokraterna säger också emot Centerledaren Elisabeth Thand Ringqvist, som under lördagsmorgonen påstod att det pågår budgetförhandlingar ”med alla oppositionspartier” i helgen.",
+   "url": "https://omni.se/aven-sd-slar-tillbaka-mot-c-ledaren-inga-forhandlingar/a/EbpEM3",
    "src": "Omni"
-  },
-  {
-   "t": "Rödgröna partierna nekar till samtal om budget med C",
-   "sum": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
-   "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Analys: ”Novembers globala värmerekord chockar – men nya data kan ge hopp”",
@@ -668,9 +653,15 @@
    "sum": "I dag, onsdag, träffas ett hundratal världsledare på FN:s årliga klimatmöte, COP31, för att diskutera åtgärder mot klimatkrisen. Samtidigt fortsätter kritiken mot att besluten är för lama och att utsläppen inte minskar trots decennier av konferenser. Så vad har klimatmötena egentligen åstadkommit och hur skulle världens klimat se ut utan dem?",
    "url": "https://www.svt.se/nyheter/utrikes/flipp-eller-flopp-har-cop-motena-gjort-nagon-nytta-for-klimatet",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Idrottsministern: Felaktig bild om svensk supporterkultur",
+   "sum": "Idrottsminister Nike Örbrink (KD) tar med sig sina erfarenheter av att gå på fotbollsmatcher och vara en hängiven supporter in i sitt regeringsarbete. Det säger hon i en intervju i ”P1 Morgon”.",
+   "url": "https://omni.se/idrottsministern-felaktig-bild-om-svensk-supporterkultur/a/8P6zWx",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-05T16:23+01:00",
+ "topUpdated": "2026-12-05T16:55+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
