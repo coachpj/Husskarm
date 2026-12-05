@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:21:12+01:00",
+ "updated": "2026-12-05T16:23:19+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -670,7 +670,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-05T16:21+01:00",
+ "topUpdated": "2026-12-05T16:23+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -693,7 +693,7 @@
     "g": 0,
     "a": 0,
     "pm": -1,
-    "vs": "mot COL"
+    "vs": "förlust 0–4 mot Colorado"
    }
   },
   {
@@ -726,7 +726,7 @@
     "g": 1,
     "a": 1,
     "pm": 1,
-    "vs": "mot SEA"
+    "vs": "vinst 7–4 mot Seattle"
    }
   },
   {
@@ -762,9 +762,9 @@
      "lg": "SHL",
      "team": "Malmö",
      "gp": 20,
-     "g": 8,
+     "g": 7,
      "a": 2,
-     "p": 10,
+     "p": 9,
      "pm": null
     }
    ],
@@ -776,7 +776,7 @@
     "pm": null,
     "vs": "förlust 1–2 mot Djurgårdens"
    },
-   "cache": {
+   "c2": {
     "1109942": [
      "2026-09-19",
      1,
@@ -888,7 +888,7 @@
     "1110067": [
      "2026-11-24",
      1,
-     1,
+     0,
      0
     ],
     "1110075": [
