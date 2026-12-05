@@ -734,7 +734,7 @@ def nhl_player_id(t):
         log(f"Tett på: NHL-sökning {t['n']}: {e}")
     return t.get("nhl")
 
-NHL_ABBR = {}
+NHL_AHL = {}
 
 def tett_nhl(t, pid):
     land = get_json(f"https://api-web.nhle.com/v1/player/{pid}/landing")
@@ -746,6 +746,10 @@ def tett_nhl(t, pid):
         if str(r.get("season")) == NHL_SEASON and r.get("gameTypeId") == 2 and r.get("leagueAbbrev") == "NHL":
             rows.append({"lg": "NHL", "team": (r.get("teamName") or {}).get("default", ""), "gp": i(r.get("gamesPlayed")),
                          "g": i(r.get("goals")), "a": i(r.get("assists")), "p": i(r.get("points")), "pm": i(r.get("plusMinus"))})
+    NHL_AHL[t["n"]] = [{"lg": "AHL", "team": (r.get("teamName") or {}).get("default", ""), "gp": i(r.get("gamesPlayed")),
+                        "g": i(r.get("goals")), "a": i(r.get("assists")), "p": i(r.get("points")), "pm": i(r.get("plusMinus"))}
+                       for r in land.get("seasonTotals", [])
+                       if str(r.get("season")) == NHL_SEASON and r.get("gameTypeId") == 2 and r.get("leagueAbbrev") == "AHL"]
     last = None
     if rows and rows[0]["gp"]:
         gl = get_json(f"https://api-web.nhle.com/v1/player/{pid}/game-log/{NHL_SEASON}/2").get("gameLog", [])
@@ -790,11 +794,13 @@ def ahl_pid(team_id, name):
         full = fold(f"{r.get('first_name', '')}{r.get('last_name', '')}") or fold(r.get("name", ""))
         if last and last in full:
             return int(r.get("player_id") or r.get("id"))
-    raise ValueError(f"{name} saknas i AHL-truppen ({len(roster)} spelare)")
+    return None
 
 def tett_ahl(t):
     tid = ahl_team_id(t["ahl"])
     pid = ahl_pid(tid, t["n"])
+    if not pid:
+        return None, None
     sid = ht_season("ahl")
     d = ht("ahl", feed="modulekit", view="player", category="seasonstats", player_id=pid)["SiteKit"]["Player"]
     row = [r for r in d.get("regular", []) if str(r.get("season_id")) == str(sid)]
@@ -842,52 +848,86 @@ def shl_series():
             return sid
     raise ValueError("hittade inte SHL-serien på stats.swehockey.se")
 
+def shl_games(sid, team):
+    """Lagets spelade matcher: [(datum, game_id, hemma, borta, hs, as)]."""
+    html = get(f"https://stats.swehockey.se/ScheduleAndResults/Schedule/{sid}").text
+    soup = BeautifulSoup(html, "html.parser")
+    out, cur = [], None
+    for tr, cells in table_rows(soup):
+        joined = " | ".join(cells)
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", joined)
+        if m:
+            cur = m.group(1)
+        if team not in joined or not cur:
+            continue
+        a = tr.find("a", href=re.compile(r"/Game/Events/\d+"))
+        res = next((c for c in cells if re.match(r"^\d+ - \d+$", c)), None)
+        game = next((c for c in cells if " - " in c and team in c), None)
+        if not a or not res or not game:
+            continue
+        gid = re.search(r"/Game/Events/(\d+)", a["href"]).group(1)
+        h, aw = [x.strip() for x in game.split(" - ", 1)]
+        hs, as_ = [int(x) for x in res.split(" - ")]
+        out.append((cur, gid, h, aw, hs, as_))
+    return out
+
+def shl_player_game(gid, last_name):
+    """(spelade, mål, assist) för spelaren i en match, ur matchens händelser och laguppställning."""
+    ev = get(f"https://stats.swehockey.se/Game/Events/{gid}").text
+    lu = get(f"https://stats.swehockey.se/Game/LineUps/{gid}").text
+    played = last_name in BeautifulSoup(lu, "html.parser").get_text(" ")
+    g = a = 0
+    for tr, cells in table_rows(BeautifulSoup(ev, "html.parser")):
+        txt = " | ".join(cells)
+        if last_name not in txt or not re.search(r"\b\d+ ?- ?\d+\b", txt):
+            continue
+        # målrad: "… | 2 - 1 | PP1 | 13. Vesterheim, Petter | 22. X, Y 45. Z, W | …"
+        names = re.findall(r"\d+\.\s*([^,|]+),", txt)
+        if len(LOG) < 400:
+            log(f"SHL-rad {gid}: {txt[:200]} -> {names[:3]}")
+        if names and last_name in names[0]:
+            g += 1; played = True
+        elif any(last_name in n for n in names[1:3]):
+            a += 1; played = True
+    return played, g, a
+
 def tett_shl(t, prev):
     sid = shl_series()
-    html = get(f"https://stats.swehockey.se/Players/Statistics/ScoringLeaders/{sid}").text
-    soup = BeautifulSoup(html, "html.parser")
-    header, s = None, None
     last_name = t["n"].split()[-1]
-    for tr, cells in table_rows(soup):
-        if "GP" in cells and "TP" in cells:
-            header = cells
+    cache = dict((prev or {}).get("cache") or {})
+    games = shl_games(sid, t["shl"])
+    new = 0
+    for d, gid, h, aw, hs, as_ in games:
+        if gid in cache:
             continue
-        if header and any(last_name in c for c in cells):
-            off = len(cells) - len(header)
-            col = lambda k: cells[header.index(k) + off]
-            s = {"lg": "SHL", "team": t["shl"], "gp": i(col("GP")), "g": i(col("G")), "a": i(col("A")),
-                 "p": i(col("TP")), "pm": i(col("+/-")) if "+/-" in header else 0}
-            break
-    if not s:
-        n_rows = sum(1 for _ in table_rows(soup))
-        links = sorted({a.get("href") for a in soup.find_all("a") if a.get("href") and "Statistic" in a.get("href")})[:40]
-        log(f"SHL-debug: {n_rows} rader; länkar {links}")
-        raise ValueError(f"{last_name} saknas i SHL:s poängliga")
-    last = (prev or {}).get("last")
-    praw = next((r for r in (prev or {}).get("rows", []) if r.get("lg") == "SHL"), None)
-    if praw and s["gp"] == praw["gp"] + 1:
         try:
-            swe_upcoming(sid, t["shl"], 0)
-        except Exception:
-            pass
-        played = [g for g in SWE_PLAYED.get((sid, t["shl"]), []) if g["t"] < NOW]
-        vs = ""
-        d = NOW.astimezone(STHLM).date().isoformat()
-        if played:
-            g = max(played, key=lambda g: g["t"])
-            home = t["shl"] in g["h"]
-            ms, os_ = (g["hs"], g["as"]) if home else (g["as"], g["hs"])
-            vs = f"{'vinst' if ms > os_ else 'förlust'} {ms}–{os_} mot {swe_short(g['a'] if home else g['h'])}"
-            d = g["t"].date().isoformat()
-        last = {"d": d, "lg": "SHL", "g": s["g"] - praw["g"], "a": s["a"] - praw["a"], "pm": s["pm"] - praw.get("pm", 0), "vs": vs}
-    return [s], last
+            pl, g, a = shl_player_game(gid, last_name)
+            cache[gid] = [d, 1 if pl else 0, g, a]
+            new += 1
+        except Exception as e:
+            log(f"SHL-match {gid}: {e}")
+    s = {"lg": "SHL", "team": t["shl"], "gp": 0, "g": 0, "a": 0, "p": 0, "pm": None}
+    for v in cache.values():
+        s["gp"] += v[1]; s["g"] += v[2]; s["a"] += v[3]
+    s["p"] = s["g"] + s["a"]
+    last = None
+    mine = [x for x in games if cache.get(x[1], [0, 0])[1]]
+    if mine:
+        d, gid, h, aw, hs, as_ = max(mine, key=lambda x: x[0])
+        home = t["shl"] in h
+        ms, os_ = (hs, as_) if home else (as_, hs)
+        c = cache[gid]
+        last = {"d": d, "lg": "SHL", "g": c[2], "a": c[3], "pm": None,
+                "vs": f"{'vinst' if ms > os_ else 'förlust'} {ms}–{os_} mot {swe_short(aw if home else h)}"}
+    log(f"Tett på SHL: {len(games)} Malmö-matcher, {new} nya hämtade")
+    return [s], last, cache
 
 def tett_all(data):
     old = {x["n"]: x for x in data.get("tett", [])}
     out = []
     for t in TETT:
         prev = old.get(t["n"])
-        rows, lasts, ok = [], [], True
+        rows, lasts, ok, shl_cache = [], [], True, None
         try:
             if t.get("nhl"):
                 try:
@@ -898,12 +938,14 @@ def tett_all(data):
             if t.get("ahl"):
                 try:
                     r, l = tett_ahl(t)
+                    if r is None:  # inte i AHL-truppen nu: ta AHL-raden från NHL:s spelarsida
+                        r = NHL_AHL.get(t["n"], [])
                     rows += r; lasts += [l] if l else []
                 except Exception as e:
                     log(f"FEL Tett på AHL {t['n']}: {e}"); ok = False
             if t.get("shl"):
                 try:
-                    r, l = tett_shl(t, prev)
+                    r, l, shl_cache = tett_shl(t, prev)
                     rows += r; lasts += [l] if l else []
                 except Exception as e:
                     log(f"FEL Tett på SHL {t['n']}: {e}"); ok = False
@@ -917,7 +959,10 @@ def tett_all(data):
                 lasts.append(prev["last"])
         rows = [r for r in rows if r["gp"] > 0] or rows[:1]
         last = max(lasts, key=lambda l: l.get("d") or "") if lasts else None
-        out.append({"n": t["n"], "who": t["who"], "org": t["org"], "rows": rows, "last": last})
+        e = {"n": t["n"], "who": t["who"], "org": t["org"], "rows": rows, "last": last}
+        if shl_cache is not None or (prev or {}).get("cache"):
+            e["cache"] = shl_cache if shl_cache is not None else prev["cache"]
+        out.append(e)
         log(f"OK Tett på {t['n']}: {[(r['lg'], r['gp'], r['g'], r['a']) for r in rows]} senast {last}")
     data["tett"] = out
 
