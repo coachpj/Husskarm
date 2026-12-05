@@ -756,7 +756,15 @@ def tett_nhl(t, pid):
         if gl:
             x = max(gl, key=lambda g: g.get("gameDate", ""))
             opp = x.get("opponentAbbrev", "")
-            vs = ("mot " if x.get("homeRoadFlag") == "H" else "@ ") + opp
+            vs = "mot " + opp
+            try:
+                b = get_json(f"https://api-web.nhle.com/v1/gamecenter/{x['gameId']}/boxscore")
+                me, op = (b["homeTeam"], b["awayTeam"]) if x.get("homeRoadFlag") == "H" else (b["awayTeam"], b["homeTeam"])
+                ms, os_ = i(me.get("score")), i(op.get("score"))
+                extra = {"OT": " efter förl.", "SO": " efter straffar"}.get((b.get("gameOutcome") or {}).get("lastPeriodType"), "")
+                vs = f"{'vinst' if ms > os_ else 'förlust'} {ms}–{os_}{extra} mot {(op.get('placeName') or {}).get('default') or opp}"
+            except Exception as e:
+                log(f"Tett på NHL-resultat {x.get('gameId')}: {e}")
             last = {"d": x.get("gameDate"), "lg": "NHL", "g": i(x.get("goals")), "a": i(x.get("assists")),
                     "pm": i(x.get("plusMinus")), "vs": vs}
     return rows, last
@@ -879,12 +887,11 @@ def shl_player_game(gid, last_name):
     g = a = 0
     for tr, cells in table_rows(BeautifulSoup(ev, "html.parser")):
         txt = " | ".join(cells)
-        if last_name not in txt or not re.search(r"\b\d+ ?- ?\d+\b", txt):
+        # bara riktiga mål (inte straffläggning): "2-1 (EQ)", "(PP1)", "(SH)", "(PS)" …
+        if last_name not in txt or not re.search(r"\b\d+-\d+ \((EQ|PP|SH|PS|EN|GWG)", txt):
             continue
         # målrad: "… | 2 - 1 | PP1 | 13. Vesterheim, Petter | 22. X, Y 45. Z, W | …"
         names = re.findall(r"\d+\.\s*([^,|]+),", txt)
-        if len(LOG) < 400:
-            log(f"SHL-rad {gid}: {txt[:200]} -> {names[:3]}")
         if names and last_name in names[0]:
             g += 1; played = True
         elif any(last_name in n for n in names[1:3]):
@@ -894,7 +901,7 @@ def shl_player_game(gid, last_name):
 def tett_shl(t, prev):
     sid = shl_series()
     last_name = t["n"].split()[-1]
-    cache = dict((prev or {}).get("cache") or {})
+    cache = dict((prev or {}).get("c2") or {})
     games = shl_games(sid, t["shl"])
     new = 0
     for d, gid, h, aw, hs, as_ in games:
@@ -960,8 +967,8 @@ def tett_all(data):
         rows = [r for r in rows if r["gp"] > 0] or rows[:1]
         last = max(lasts, key=lambda l: l.get("d") or "") if lasts else None
         e = {"n": t["n"], "who": t["who"], "org": t["org"], "rows": rows, "last": last}
-        if shl_cache is not None or (prev or {}).get("cache"):
-            e["cache"] = shl_cache if shl_cache is not None else prev["cache"]
+        if shl_cache is not None or (prev or {}).get("c2"):
+            e["c2"] = shl_cache if shl_cache is not None else prev["c2"]
         out.append(e)
         log(f"OK Tett på {t['n']}: {[(r['lg'], r['gp'], r['g'], r['a']) for r in rows]} senast {last}")
     data["tett"] = out
