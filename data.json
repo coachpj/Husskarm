@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:55:09+01:00",
+ "updated": "2026-12-05T17:57:53+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -19,8 +19,8 @@
    "lg": "WHL",
    "dr": "2026 R2 #59",
    "s": "25 GP · 3 M · 13 A · 16 P · −6",
-   "l5": "0+4=4",
-   "l5p": 4,
+   "l5": "0+2=2",
+   "l5p": 2,
    "note": "Dallas högsta val 2026. Klar för Western Michigan (NCAA) från 2027-28."
   },
   {
@@ -594,6 +594,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-12T16:00:00Z",
+   "opp": "Kärpät",
+   "s": "Kärpät",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-13T01:00:00Z",
    "opp": "St. Louis Blues",
@@ -637,31 +646,31 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Även SD slår tillbaka mot C: ”Pågår inga förhandlingar”",
-   "sum": "Sverigedemokraterna säger också emot Centerledaren Elisabeth Thand Ringqvist, som under lördagsmorgonen påstod att det pågår budgetförhandlingar ”med alla oppositionspartier” i helgen.",
-   "url": "https://omni.se/aven-sd-slar-tillbaka-mot-c-ledaren-inga-forhandlingar/a/EbpEM3",
+   "t": "Nathalie Björn: ”Det är helt sjukt – vilken jävla match”",
+   "sum": "Sveriges fotbollsdamer är klara för fotbolls-VM i Brasilien 2027 trots lördagens förlust mot Skottland i playoff.",
+   "url": "https://omni.se/nathalie-bjorn-det-ar-helt-sjukt-vilken-javla-match/a/ARlWoz",
    "src": "Omni"
+  },
+  {
+   "t": "Rödgröna partierna nekar till samtal om budget med C",
+   "sum": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
+   "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "De håller Gazas telefoner vid liv",
+   "sum": "I krigets Gaza har mobiltelefonen blivit viktigare för att klara vardagen. Eftersom gränsen är stängd råder en akut brist på telefoner och reservdelar.",
+   "url": "https://www.svt.se/nyheter/utrikes/de-haller-gazas-telefoner-vid-liv",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Analys: ”Novembers globala värmerekord chockar – men nya data kan ge hopp”",
    "sum": "Rekordtemperaturen i november chockerade forskarna. Samtidigt finns nu nya siffror på vad boomen för sol- och vindkraft och elbilar faktiskt har gjort för att bromsa klimatförändringarna.",
    "url": "https://www.svt.se/nyheter/utrikes/analys-novembers-globala-varmerekord-chockar-men-nya-data-kan-ge-hopp",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Flipp eller flopp – har COP-mötena gjort någon nytta för klimatet?",
-   "sum": "I dag, onsdag, träffas ett hundratal världsledare på FN:s årliga klimatmöte, COP31, för att diskutera åtgärder mot klimatkrisen. Samtidigt fortsätter kritiken mot att besluten är för lama och att utsläppen inte minskar trots decennier av konferenser. Så vad har klimatmötena egentligen åstadkommit och hur skulle världens klimat se ut utan dem?",
-   "url": "https://www.svt.se/nyheter/utrikes/flipp-eller-flopp-har-cop-motena-gjort-nagon-nytta-for-klimatet",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Idrottsministern: Felaktig bild om svensk supporterkultur",
-   "sum": "Idrottsminister Nike Örbrink (KD) tar med sig sina erfarenheter av att gå på fotbollsmatcher och vara en hängiven supporter in i sitt regeringsarbete. Det säger hon i en intervju i ”P1 Morgon”.",
-   "url": "https://omni.se/idrottsministern-felaktig-bild-om-svensk-supporterkultur/a/8P6zWx",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-05T16:55+01:00",
+ "topUpdated": "2026-12-05T17:57+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -890,6 +899,12 @@
     ],
     "1110084": [
      "2026-12-03",
+     0,
+     0,
+     0
+    ],
+    "1110091": [
+     "2026-12-05",
      0,
      0,
      0
