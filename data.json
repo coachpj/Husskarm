@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:01:48+01:00",
+ "updated": "2026-12-05T21:56:36+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -52,8 +52,8 @@
    "lg": "WHL",
    "dr": "2026 R7 #219",
    "s": "25 GP · 3 M · 9 A · 12 P · +9",
-   "l5": "0+4=4",
-   "l5p": 4,
+   "l5": "0+3=3",
+   "l5p": 3,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -655,8 +655,8 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Svantesson: Regeringen är överens om ny budget",
-   "sum": "Finansminister Elisabeth Svantesson (M) säger att den nya regeringen är överens om en ny budget, rapporterar Aftonbladet.",
+   "t": "Svantesson: Nya regeringen är överens om budgeten",
+   "sum": "Finansminister Elisabeth Svantesson (M) säger att den nya regeringen är överens om budgeten, rapporterar Aftonbladet.",
    "url": "https://omni.se/svantesson-regeringen-overens-om-budget/a/yzRJ4E",
    "src": "Omni"
   },
@@ -679,7 +679,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-05T21:01+01:00",
+ "topUpdated": "2026-12-05T21:56+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
