@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:57:53+01:00",
+ "updated": "2026-12-05T18:54:44+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -603,6 +603,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-12T17:00:00Z",
+   "opp": "Leksands IF",
+   "s": "Leksands",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-13T01:00:00Z",
    "opp": "St. Louis Blues",
@@ -646,9 +655,9 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nathalie Björn: ”Det är helt sjukt – vilken jävla match”",
-   "sum": "Sveriges fotbollsdamer är klara för fotbolls-VM i Brasilien 2027 trots lördagens förlust mot Skottland i playoff.",
-   "url": "https://omni.se/nathalie-bjorn-det-ar-helt-sjukt-vilken-javla-match/a/ARlWoz",
+   "t": "Sverige klart för VM efter ”skräckmatch” mot Skottland",
+   "sum": "Sverige förlorade lördagens avgörande kvalmöte mot Skottland i Stockholm med 0–1 men går ändå vinnande ur playoffomgången och har därmed kvalificerat sig för sommarens fotbolls-VM i Brasilien. Sverige vann den första matchen med 2–0.",
+   "url": "https://omni.se/just-nu-sverige-laddar-for-match-fotbolls-vm-nara/a/R19QpW",
    "src": "Omni"
   },
   {
@@ -670,7 +679,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-05T17:57+01:00",
+ "topUpdated": "2026-12-05T18:54+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
