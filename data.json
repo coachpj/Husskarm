@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:17:29+01:00",
+ "updated": "2026-12-05T16:17:39+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -640,9 +640,9 @@
  ],
  "top": [
   {
-   "t": "Analys: ”Novembers globala värmerekord chockar – men nya data kan ge hopp”",
-   "sum": "Rekordtemperaturen i november chockerade forskarna. Samtidigt finns nu nya siffror på vad boomen för sol- och vindkraft och elbilar faktiskt har gjort för att bromsa klimatförändringarna.",
-   "url": "https://www.svt.se/nyheter/utrikes/analys-novembers-globala-varmerekord-chockar-men-nya-data-kan-ge-hopp",
+   "t": "Statsvetaren om S: ”Frustration kan välla fram”",
+   "sum": "Socialdemokraterna såg sig som segrare och firade med tårta. Men på fredagen presenterade Ulf Kristersson sin regering. – Det kan finnas en frustration och intern kritik över var partiet har tagit vägen, säger statsvetaren Jonas Hinnfors.",
+   "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-om-s-frustration-kan-valla-fram",
    "src": "SVT Nyheter"
   },
   {
@@ -652,23 +652,104 @@
    "src": "Omni"
   },
   {
-   "t": "S slår tillbaka mot C:s budgetbesked: ”Är teater”",
-   "sum": "Elisabeth Thand Ringqvist (C) säger i TV4:s ”Nyhetsmorgon” att budgetförhandlingar pågår med alla oppositionspartier under helgen.",
-   "url": "https://omni.se/s-slar-tillbaka-om-budgeten-det-ar-teater/a/nLAnyQ",
-   "src": "Omni"
+   "t": "Rödgröna partierna nekar till samtal om budget med C",
+   "sum": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
+   "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Analys: ”Novembers globala värmerekord chockar – men nya data kan ge hopp”",
+   "sum": "Rekordtemperaturen i november chockerade forskarna. Samtidigt finns nu nya siffror på vad boomen för sol- och vindkraft och elbilar faktiskt har gjort för att bromsa klimatförändringarna.",
+   "url": "https://www.svt.se/nyheter/utrikes/analys-novembers-globala-varmerekord-chockar-men-nya-data-kan-ge-hopp",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Flipp eller flopp – har COP-mötena gjort någon nytta för klimatet?",
    "sum": "I dag, onsdag, träffas ett hundratal världsledare på FN:s årliga klimatmöte, COP31, för att diskutera åtgärder mot klimatkrisen. Samtidigt fortsätter kritiken mot att besluten är för lama och att utsläppen inte minskar trots decennier av konferenser. Så vad har klimatmötena egentligen åstadkommit och hur skulle världens klimat se ut utan dem?",
    "url": "https://www.svt.se/nyheter/utrikes/flipp-eller-flopp-har-cop-motena-gjort-nagon-nytta-for-klimatet",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Julfriden är egentligen en vriden arm – detta betyder SD:s nya budgetbesked",
-   "sum": "Sverigedemokraterna har lämnat den andra delen i sitt ”startpaket” till den nya borgerliga fyrpartiregeringen. Men vad som låter som en julklapp handlar i själva verket om tvång.",
-   "url": "https://omni.se/julfriden-ar-egentligen-en-vriden-arm-detta-betyder-sd-s-nya-budgetbesked/a/8P6XGQ",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-05T15:17+01:00"
+ "topUpdated": "2026-12-05T16:17+01:00",
+ "tett": [
+  {
+   "n": "Michael Brandsegg-Nygård",
+   "who": "Brandsegg-Nygård",
+   "org": "Detroit",
+   "rows": [
+    {
+     "lg": "NHL",
+     "team": "Detroit Red Wings",
+     "gp": 28,
+     "g": 4,
+     "a": 8,
+     "p": 12,
+     "pm": 11
+    }
+   ],
+   "last": {
+    "d": "2026-12-03",
+    "lg": "NHL",
+    "g": 0,
+    "a": 0,
+    "pm": -1,
+    "vs": "mot COL"
+   }
+  },
+  {
+   "n": "Stian Solberg",
+   "who": "Solberg",
+   "org": "Anaheim",
+   "rows": [
+    {
+     "lg": "NHL",
+     "team": "Anaheim Ducks",
+     "gp": 8,
+     "g": 4,
+     "a": 5,
+     "p": 9,
+     "pm": 4
+    }
+   ],
+   "last": {
+    "d": "2026-12-04",
+    "lg": "NHL",
+    "g": 1,
+    "a": 1,
+    "pm": 1,
+    "vs": "mot SEA"
+   }
+  },
+  {
+   "n": "Noah Steen",
+   "who": "Steen",
+   "org": "Tampa Bay",
+   "rows": [
+    {
+     "lg": "AHL",
+     "team": "Syracuse Crunch",
+     "gp": 17,
+     "g": 3,
+     "a": 0,
+     "p": 3,
+     "pm": -5
+    }
+   ],
+   "last": {
+    "d": "2026-12-04",
+    "lg": "AHL",
+    "g": 1,
+    "a": 0,
+    "pm": 0,
+    "vs": "förlust 2–3 mot Toronto"
+   }
+  },
+  {
+   "n": "Petter Vesterheim",
+   "who": "Vesterheim",
+   "org": "Malmö",
+   "rows": [],
+   "last": null
+  }
+ ]
 }
