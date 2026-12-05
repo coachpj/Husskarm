@@ -71,9 +71,9 @@
   .tt .l b { color: #cfd5dd; font-weight: 600; }
   #viewTv .tt .h { font-size: 14px; }
   #viewTv .tt { padding: 3px 0; }
-  #viewTv .tt .l, #viewTv .tt .h .n span { display: none; }
-  .tt .h .lst { display: none; color: #8a93a0; font-weight: 400; font-size: 12px; margin-left: 6px; }
-  #viewTv .tt .h .lst { display: inline; }
+  .tt .h .lst { display: none; }
+  #viewTv .tt .h { font-size: 15px; }
+  #viewTv .tt .l { font-size: 12.5px; }
   .tvfoot { text-align: right; font-size: 11px; color: #4f5863; margin-top: 2px; }
   #viewTv .g .who { font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
   #viewTv .g { padding: 3px 0; }
@@ -355,17 +355,14 @@
    <div class="tvrow" style="height:226px">
     <div class="tile tvw2"><div class="label">Väder · Tornesund</div><div id="tvWxNow"></div><div class="wx-hours" id="tvWxHours"></div></div>
     <div class="tile tvw1"><div class="label">Veckan</div><div id="tvWeek" class="week"></div><div id="tvDay" class="daylight"></div></div>
-    <div class="tile tvw1"><div class="label">Dagens italienska</div><div id="tvIt"></div></div>
-    <div class="tile tvw1"><div class="label">Nyheter · största just nu</div><div id="tvNews"></div></div>
+    <div class="tile tvw1" style="-webkit-flex:0.8 1 0;flex:0.8 1 0"><div class="label">Dagens italienska</div><div id="tvIt"></div></div>
+    <div class="tile" style="-webkit-flex:1.7 1 0;flex:1.7 1 0"><div class="label">Tett på</div><div id="tvTett"></div></div>
    </div>
    <div class="tvrow" style="height:336px">
     <div class="tile tvw2"><div class="label">Natten · Stars &amp; prospects <span class="pill" id="tvDate"></span></div><div id="tvGames"></div></div>
     <div class="tile tvw1"><div class="label">Kommande matcher · svensk tid</div><div id="tvNext"></div></div>
     <div class="tile tvw1" id="tvProsTile"><div class="label">Hetast · poäng senaste 5</div><div id="tvPros"></div></div>
-    <div class="tvw1 tvstack" style="-webkit-flex:1.1 1 0;flex:1.1 1 0">
-     <div class="tile" id="tvMdTile" style="display:none"><div class="label">Mina dagar</div><div id="tvMd"></div></div>
-     <div class="tile" style="-webkit-flex:0 0 auto;flex:0 0 auto"><div class="label">Tett på</div><div id="tvTett"></div></div>
-    </div>
+    <div class="tile tvw1" id="tvMdTile" style="display:none"><div class="label">Mina dagar</div><div id="tvMd"></div></div>
    </div>
    <div class="tvfoot" id="tvFoot"></div>
   </div>
@@ -915,7 +912,7 @@
   var DATA_AT = "";
   function setFoot() {
     // Skärmens egen uppdatering + när matcher/nyheter senast hämtades (kan skilja flera timmar)
-    el("foot").innerHTML = "Skärm " + hm(SE()) + (DATA_AT ? " · matcher &amp; nyheter " + DATA_AT : "") + " · v26";
+    el("foot").innerHTML = "Skärm " + hm(SE()) + (DATA_AT ? " · matcher &amp; nyheter " + DATA_AT : "") + " · v27";
   }
   function applyData(d) {
     if (d.updated) { var dd = d.updated.substr(0, 10), today = SE(); DATA_AT = (dd === (today.getFullYear() + "-" + ("0" + (today.getMonth() + 1)).slice(-2) + "-" + ("0" + today.getDate()).slice(-2)) ? "" : dShort(dd) + " ") + d.updated.substr(11, 5); setFoot(); }
@@ -1613,10 +1610,6 @@
     renderTvPros();
     var pt = el("tvProsTile"), tps = el("tvPros").querySelectorAll(".tp");
     for (var q = tps.length - 1; q > 2 && pt.scrollHeight > pt.clientHeight + 1; q--) el("tvPros").removeChild(tps[q]);
-    var tn = el("tvNews");
-    tn.innerHTML = STOP.length ? topRows(6, false) : '<div class="muted small">Nyheterna hämtas vid nästa uppdatering.</div>';
-    var box = tn.parentNode, rows = tn.querySelectorAll(".tn");
-    for (var r = rows.length - 1; r > 0 && box.scrollHeight > box.clientHeight + 1; r--) tn.removeChild(rows[r]);
     el("tvFoot").innerHTML = el("foot").innerHTML + " · " + TVSIZE;
     // flytta innehållet några pixlar då och då så att inget bränns in
     var t = Math.floor(RD.now() / 300000) % 4, dx = [0, 2, 2, 0][t], dy = [0, 0, 2, 2][t];
