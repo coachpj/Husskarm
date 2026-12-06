@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:13:13+01:00",
+ "updated": "2026-12-06T07:06:37+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -160,6 +160,19 @@
    "note": ""
   },
   {
+   "team": "dallas",
+   "d": "2026-12-05",
+   "title": "Dallas Stars 5–2 Vancouver Canucks",
+   "res": "W",
+   "sc": [
+    "Miro Heiskanen",
+    "Roope Hintz",
+    "Mikko Rantanen 2",
+    "Justin Hryckowian (PP)"
+   ],
+   "note": "J. Oettinger 10 räddningar"
+  },
+  {
    "team": "texas",
    "d": "2026-12-04",
    "title": "Texas Stars 1–2 San Jose Barracuda",
@@ -180,17 +193,6 @@
     "Jason Robertson"
    ],
    "note": "C. DeSmith 6 räddningar, J. Oettinger 5 räddningar"
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-01",
-   "title": "Dallas Stars 4–2 Seattle Kraken",
-   "res": "W",
-   "sc": [
-    "Wyatt Johnston 3 (EN)",
-    "Jamie Benn"
-   ],
-   "note": "J. Oettinger 14 räddningar"
   }
  ],
  "news": [
@@ -376,13 +378,6 @@
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-06T03:00:00Z",
-   "opp": "Vancouver Canucks",
-   "s": "Vancouver",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Wilde Larsen",
@@ -719,37 +714,37 @@
  ],
  "top": [
   {
+   "t": "Surfare befaras död efter hajattack i Australien",
+   "sum": "En surfare bedöms ha dödats av en haj i östra Australien under söndagen.",
+   "url": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Expert: Överhängande risk för framtida budgetnederlag",
+   "sum": "Regeringen ser ut att klara onsdagens budgetomröstning, men risken för nya rysare är stor. Det säger Tommy Möller, professor i statsvetenskap vid Stockholms universitet, till TT.",
+   "url": "https://omni.se/expert-overhangande-risk-for-framtida-budgetnederlag/a/4E1lgo",
+   "src": "Omni"
+  },
+  {
    "t": "6 december: Nattens nyheter",
    "sum": "",
    "url": "https://www.svt.se/nyheter/inrikes/6-december-nattens-nyheter-tve9g7",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Misstänkt farligt föremål i Märsta – område avspärrat",
-   "sum": "Polisen har spärrat av ett område i Märsta norr om Stockholm sedan ett misstänkt farligt föremål hittats utomhus, skriver myndigheten på sin sajt. Larmet kom in strax före klockan 02 natten mot söndagen.",
-   "url": "https://omni.se/misstankt-farligt-foremal-i-marsta-omrade-avsparrat/a/0vKqqE",
+   "t": "Alla sa emot Thand Ringqvist – C vill inte förtydliga",
+   "sum": "C-ledaren Elisabeth Thand Ringqvists uttalande om att det pågår budgetförhandlingar med alla oppositionspartier i helgen förnekades av alla oppositionspartier. Först gick S, MP och V till angrepp mot Centern, och senare uppgav även SD att man inte kände till några nya förhandlingar.",
+   "url": "https://omni.se/alla-sa-emot-thand-ringqvist-c-vill-inte-fortydliga/a/wdekvM",
    "src": "Omni"
   },
   {
-   "t": "Efter dagen av motstridiga besked – regeringen överens om budget",
-   "sum": "Regeringen har kommit överens om en budget. Beskedet kommer efter en dag av motstridiga utspel, där C har sagt att regeringen förhandlat med ”alla oppositionspartier” – något dessa partier förnekar. Samtidigt är det oklart om det rör sig om en ny budget, eller om det är samma som SD gick med på under fredagen.",
-   "url": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Man död i villabrand – en misstänkt för mordbrand",
-   "sum": "En man i 70-årsåldern har omkommit i en villabrand i Östhammars kommun i Uppland, rapporterar Aftonbladet.",
-   "url": "https://omni.se/man-dod-i-villabrand-en-misstankt-for-mordbrand/a/4E1lG9",
+   "t": "SD:s frågetecken kring nya budgetbeskedet: ”Möjligt att det är samma som i går”",
+   "sum": "Det är oklart hur Sverigedemokraterna ställer sig till de tillägg i övergångsbudgeten som samarbetsregeringen M, C, L och KD enades om under lördagskvällen.",
+   "url": "https://omni.se/sd-s-fragetecken-kring-nya-budgetbeskedet-mojligt-att-det-ar-samma-som-igar/a/ARlB7r",
    "src": "Omni"
-  },
-  {
-   "t": "Fattiga områden i Mumbai mest utsatta när havet stiger",
-   "sum": "Havet stiger längs Mumbais kust och under monsunen når vattnet allt längre in i staden. För 16-åriga Nicole Falcon är klimatförändringarna redan en del av vardagen. – Vattnet kommer in i vårt hus och för med sig skräp, berättar hon i SVT:s serien om El Niño.",
-   "url": "https://www.svt.se/nyheter/utrikes/havsvatten-tar-sig-in-i-hem-i-mumbai-risken-okar-med-el-nino",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-06T06:13+01:00",
+ "topUpdated": "2026-12-06T07:06+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
