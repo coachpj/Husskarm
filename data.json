@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:06:37+01:00",
+ "updated": "2026-12-06T08:20:51+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -720,16 +720,10 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Överhängande risk för framtida budgetnederlag",
-   "sum": "Regeringen ser ut att klara onsdagens budgetomröstning, men risken för nya rysare är stor. Det säger Tommy Möller, professor i statsvetenskap vid Stockholms universitet, till TT.",
-   "url": "https://omni.se/expert-overhangande-risk-for-framtida-budgetnederlag/a/4E1lgo",
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Regeringen ser ut att klara onsdagens budgetomröstning, men risken för nya budgetrysare är stor. Det säger statsvetaren Tommy Möller till TT.",
+   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/8P6V1Q",
    "src": "Omni"
-  },
-  {
-   "t": "6 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/6-december-nattens-nyheter-tve9g7",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Alla sa emot Thand Ringqvist – C vill inte förtydliga",
@@ -738,13 +732,19 @@
    "src": "Omni"
   },
   {
+   "t": "Vlad skapar konst i Charkiv medan flyglarmen ljuder",
+   "sum": "När attackdrönarna flyger in över Charkiv i Ukraina söker Vlad skydd i korridoren. Han oroar sig för sina vänner vid fronten – och för att människor han älskar ska dö. – Det här kriget har pågått väldigt, väldigt länge, säger han.",
+   "url": "https://www.svt.se/nyheter/utrikes/vlad-skapar-konst-i-charkiv-medan-flyglarmen-ljuder",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "SD:s frågetecken kring nya budgetbeskedet: ”Möjligt att det är samma som i går”",
    "sum": "Det är oklart hur Sverigedemokraterna ställer sig till de tillägg i övergångsbudgeten som samarbetsregeringen M, C, L och KD enades om under lördagskvällen.",
    "url": "https://omni.se/sd-s-fragetecken-kring-nya-budgetbeskedet-mojligt-att-det-ar-samma-som-igar/a/ARlB7r",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-06T07:06+01:00",
+ "topUpdated": "2026-12-06T08:20+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
