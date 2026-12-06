@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:56:45+01:00",
+ "updated": "2026-12-06T22:56:10+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "24 GP · 9 M · 21 A · 30 P · +10",
-   "l5": "3+0=3",
-   "l5p": 3,
+   "s": "24 GP · 10 M · 21 A · 31 P · +11",
+   "l5": "4+0=4",
+   "l5p": 4,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -659,6 +659,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2026-12-13T21:00:00Z",
+   "opp": "Erie Otters",
+   "s": "Erie",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-16T02:30:00Z",
    "opp": "Washington Capitals",
@@ -696,15 +705,21 @@
  ],
  "top": [
   {
-   "t": "Analys: Därför har det varit förvirrat om budgeten",
-   "sum": "Efter en rad olika vändningar och märkliga uttalanden under helgen ser regeringen tyder allt på att regeringen får igenom sin budget på onsdag. Men med tanke på alla turer som varit ska man kanske inte ta gift på det.",
-   "url": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten",
+   "t": "Tung S-förening vill att Andersson avgår",
+   "sum": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
+   "url": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Person skjuten vid matbutik söder om Stockholm",
-   "sum": "En person har skjutits i anslutning till en matbutik i Jordbro söder om Stockholm, enligt uppgifter till Aftonbladet.",
-   "url": "https://omni.se/uppgifter-person-skjuten-vid-matbutik-soder-om-stockholm/a/yzR0qE",
+   "t": "C-beskedet om budgeten: Alla röstar ja på onsdag",
+   "sum": "Alla centerpartister kommer på onsdag att rösta ja till den budget som den nya samarbetsregeringen nu enats om. Det säger nye arbetsmarknadsministern Magnus Demervall (C) i SVT:s ”Agenda”.",
+   "url": "https://omni.se/nye-arbetsmarknadsministern-alla-i-c-rostar-for-budgeten/a/mMBEbq",
+   "src": "Omni"
+  },
+  {
+   "t": "C-ledaren: Borde ha varit tydligare i mitt uttalande",
+   "sum": "C-ledaren Elisabeth Thand Ringqvist säger nu att hon borde ha varit tydligare när hon uttalade sig om budgetprocessen under lördagen.",
+   "url": "https://omni.se/c-ledaren-borde-har-varit-tydligare-i-mitt-uttalande/a/6PzMQO",
    "src": "Omni"
   },
   {
@@ -714,19 +729,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
-   "sum": "En svensk man som arbetade vid Svenska kyrkan i New York stal över 38 miljoner från församlingen. Pengarna användes till personliga utgifter och ett misslyckat affärsprojekt, enligt åtalet. Mannen har nu dömts skyldig.",
-   "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "Snart ska finansutskottet säga sitt om budgeten",
    "sum": "De frågetecken som har funnits kring budgeten lär rätas ut under måndagen, då riksdagens finansutskott ska träffas.",
    "url": "https://omni.se/snart-ska-finansutskottet-saga-sitt-om-budgeten-dimmorna-skingras/a/0vKzgA",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-06T21:56+01:00",
+ "topUpdated": "2026-12-06T22:56+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
