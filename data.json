@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:07:33+01:00",
+ "updated": "2026-12-06T15:11:45+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -380,15 +380,6 @@
  "next": [
   {
    "team": "prospect",
-   "who": "Wilde Larsen",
-   "club": "Linköping HC J20",
-   "t": "2026-12-06T11:00:00Z",
-   "opp": "Färjestad BK J20",
-   "s": "Färjestad",
-   "home": true
-  },
-  {
-   "team": "prospect",
    "who": "Goos",
    "club": "BIK Karlskoga",
    "t": "2026-12-06T15:30:00Z",
@@ -744,7 +735,7 @@
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-06T14:07+01:00",
+ "topUpdated": "2026-12-06T15:11+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
