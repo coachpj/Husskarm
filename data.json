@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:59:53+01:00",
+ "updated": "2026-12-06T21:00:31+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "23 GP · 8 M · 21 A · 29 P · +9",
-   "l5": "2+0=2",
-   "l5p": 2,
+   "s": "24 GP · 9 M · 21 A · 30 P · +10",
+   "l5": "3+0=3",
+   "l5p": 3,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "25 GP · 12 M · 10 A · 22 P · +2",
-   "l5": "3+3=6",
-   "l5p": 6,
+   "l5": "3+2=5",
+   "l5p": 5,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -696,19 +696,25 @@
  ],
  "top": [
   {
+   "t": "Netanyahu förlorar makten – Eisenkot ska bilda regering",
+   "sum": "Gadi Eisenkot, partiledare för partiet Yashar, har meddelat den israeliska presidenten att han har samlat en koalition och kan bilda regering, uppger israeliska medier och AFP.",
+   "url": "https://www.svt.se/nyheter/utrikes/netanyahu-forlorar-makten-eisonkot-ska-bilda-regering",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Musikhjälpen samlade in drygt 71 miljoner kronor",
+   "sum": "Musikhjälpen i Linköping samlade in drygt 71 miljoner kronor – ska gå till psykisk hälsa i krig och kris.",
+   "url": "https://omni.se/musikhjalpen-samlade-in-drygt-71-miljoner-kronor/a/bknwxv",
+   "src": "Omni"
+  },
+  {
    "t": "Analys: Därför har det varit förvirrat om budgeten",
    "sum": "Efter en rad olika vändningar och märkliga uttalanden under helgen ser regeringen tyder allt på att regeringen får igenom sin budget på onsdag. Men med tanke på alla turer som varit ska man kanske inte ta gift på det.",
    "url": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Amerikanskt regeringsplan har landat i Moskva – inga möten inbokade",
-   "sum": "Ett amerikanskt regeringsplan flög under söndagen mellan Riga och Moskva, enligt flygdata som Reuters tagit del av. Det har inte aviserats några officiella besök under de kommande dagarna och nyhetsbyrån har inte kunnat bekräfta vilka som befunnit sig på planet.",
-   "url": "https://omni.se/amerikanskt-regeringsplan-har-landat-i-moskva-inga-moten-inbokade/a/4E1QJ9",
-   "src": "Omni"
-  },
-  {
-   "t": "Snart ska finansutskottet säga sitt om budgeten: ”Dimmorna skingras”",
+   "t": "Snart ska finansutskottet säga sitt om budgeten",
    "sum": "De frågetecken som har funnits kring budgeten lär rätas ut under måndagen, då riksdagens finansutskott ska träffas.",
    "url": "https://omni.se/snart-ska-finansutskottet-saga-sitt-om-budgeten-dimmorna-skingras/a/0vKzgA",
    "src": "Omni"
@@ -718,15 +724,9 @@
    "sum": "En svensk man som arbetade vid Svenska kyrkan i New York stal över 38 miljoner från församlingen. Pengarna användes till personliga utgifter och ett misslyckat affärsprojekt, enligt åtalet. Mannen har nu dömts skyldig.",
    "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Surfare död efter hajattack i Australien",
-   "sum": "En man ha dödats av en haj i östra Australien under söndagen. Polisen har identifierat kvarlevorna av en 22-årig surfare.",
-   "url": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-06T19:59+01:00",
+ "topUpdated": "2026-12-06T21:00+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
