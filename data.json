@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:56:27+01:00",
+ "updated": "2026-12-06T18:53:30+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -380,15 +380,6 @@
  "next": [
   {
    "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-06T15:30:00Z",
-   "opp": "Nybro Vikings IF",
-   "s": "Nybro Vikings",
-   "home": false
-  },
-  {
-   "team": "prospect",
    "who": "Brown",
    "club": "London Knights",
    "t": "2026-12-06T19:00:00Z",
@@ -711,12 +702,6 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Källor: Busch var hemma när man tog sig in i bostaden – Säkerhetspolisen inkopplad",
-   "sum": "En man tog sig in i nya utrikesministern Ebba Buschs (KD) hem utanför Uppsala under lördagskvällen, enligt uppgifter till SVT.",
-   "url": "https://omni.se/uppgifter-man-tog-sig-in-hos-ebba-busch/a/JnJwOX",
-   "src": "Omni"
-  },
-  {
    "t": "Utgivaren: Ta politikernas kritik med en stor nypa salt",
    "sum": "Hur hanterar SVT politiker som är kreativa med faktauppgifter i direktsända intervjuer? Och varför handlar så mycket av rapporteringen om ”spelet”? Christofer Brask, ställföreträdande ansvarig utgivare SVT Nyheter & Samhälle, svarar.",
    "url": "https://www.svt.se/nyheter/inrikes/utgivaren-ta-politikernas-kritik-med-en-stor-nypa-salt",
@@ -729,13 +714,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Nästa gång tar S V på större allvar – men det kostade en mandatperiod",
-   "sum": "Det går att argumentera för att Vänsterpartiets hårda ministerkrav var bra för partiet på lång sikt, även om utfallet den här gången blev en ny högerregering. Det menar TV4 Nyheternas Per Hermanrud.",
-   "url": "https://omni.se/analyser-nasta-gang-tar-s-v-pa-storre-allvar-men-det-kostade-en-mandatperiod/a/bknwne",
+   "t": "Surfare död efter hajattack i Australien",
+   "sum": "En man ha dödats av en haj i östra Australien under söndagen. Polisen har identifierat kvarlevorna av en 22-årig surfare.",
+   "url": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Julfriden är egentligen en vriden arm – detta betyder SD:s nya budgetbesked",
+   "sum": "Sverigedemokraterna har lämnat den andra delen i sitt ”startpaket” till den nya borgerliga fyrpartiregeringen. Men vad som låter som en julklapp handlar i själva verket om tvång.",
+   "url": "https://omni.se/julfriden-ar-egentligen-en-vriden-arm-detta-betyder-sd-s-nya-budgetbesked/a/8P6XGQ",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-06T17:56+01:00",
+ "topUpdated": "2026-12-06T18:53+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
