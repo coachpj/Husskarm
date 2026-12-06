@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:00:31+01:00",
+ "updated": "2026-12-06T21:56:45+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -696,21 +696,27 @@
  ],
  "top": [
   {
+   "t": "Analys: Därför har det varit förvirrat om budgeten",
+   "sum": "Efter en rad olika vändningar och märkliga uttalanden under helgen ser regeringen tyder allt på att regeringen får igenom sin budget på onsdag. Men med tanke på alla turer som varit ska man kanske inte ta gift på det.",
+   "url": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Uppgifter: Person skjuten vid matbutik söder om Stockholm",
+   "sum": "En person har skjutits i anslutning till en matbutik i Jordbro söder om Stockholm, enligt uppgifter till Aftonbladet.",
+   "url": "https://omni.se/uppgifter-person-skjuten-vid-matbutik-soder-om-stockholm/a/yzR0qE",
+   "src": "Omni"
+  },
+  {
    "t": "Netanyahu förlorar makten – Eisenkot ska bilda regering",
    "sum": "Gadi Eisenkot, partiledare för partiet Yashar, har meddelat den israeliska presidenten att han har samlat en koalition och kan bilda regering, uppger israeliska medier och AFP.",
    "url": "https://www.svt.se/nyheter/utrikes/netanyahu-forlorar-makten-eisonkot-ska-bilda-regering",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Musikhjälpen samlade in drygt 71 miljoner kronor",
-   "sum": "Musikhjälpen i Linköping samlade in drygt 71 miljoner kronor – ska gå till psykisk hälsa i krig och kris.",
-   "url": "https://omni.se/musikhjalpen-samlade-in-drygt-71-miljoner-kronor/a/bknwxv",
-   "src": "Omni"
-  },
-  {
-   "t": "Analys: Därför har det varit förvirrat om budgeten",
-   "sum": "Efter en rad olika vändningar och märkliga uttalanden under helgen ser regeringen tyder allt på att regeringen får igenom sin budget på onsdag. Men med tanke på alla turer som varit ska man kanske inte ta gift på det.",
-   "url": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten",
+   "t": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
+   "sum": "En svensk man som arbetade vid Svenska kyrkan i New York stal över 38 miljoner från församlingen. Pengarna användes till personliga utgifter och ett misslyckat affärsprojekt, enligt åtalet. Mannen har nu dömts skyldig.",
+   "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
    "src": "SVT Nyheter"
   },
   {
@@ -718,15 +724,9 @@
    "sum": "De frågetecken som har funnits kring budgeten lär rätas ut under måndagen, då riksdagens finansutskott ska träffas.",
    "url": "https://omni.se/snart-ska-finansutskottet-saga-sitt-om-budgeten-dimmorna-skingras/a/0vKzgA",
    "src": "Omni"
-  },
-  {
-   "t": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
-   "sum": "En svensk man som arbetade vid Svenska kyrkan i New York stal över 38 miljoner från församlingen. Pengarna användes till personliga utgifter och ett misslyckat affärsprojekt, enligt åtalet. Mannen har nu dömts skyldig.",
-   "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-06T21:00+01:00",
+ "topUpdated": "2026-12-06T21:56+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
