@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:53:30+01:00",
+ "updated": "2026-12-06T19:59:53+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -8,8 +8,8 @@
    "lg": "WHL",
    "dr": "2025 R3",
    "s": "20 GP · 14 M · 16 A · 30 P · −4",
-   "l5": "1+5=6",
-   "l5p": 6,
+   "l5": "1+3=4",
+   "l5p": 4,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -696,16 +696,22 @@
  ],
  "top": [
   {
-   "t": "Förvirringen: Oklart vilken budget som ligger på bordet",
-   "sum": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
-   "url": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
+   "t": "Analys: Därför har det varit förvirrat om budgeten",
+   "sum": "Efter en rad olika vändningar och märkliga uttalanden under helgen ser regeringen tyder allt på att regeringen får igenom sin budget på onsdag. Men med tanke på alla turer som varit ska man kanske inte ta gift på det.",
+   "url": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Utgivaren: Ta politikernas kritik med en stor nypa salt",
-   "sum": "Hur hanterar SVT politiker som är kreativa med faktauppgifter i direktsända intervjuer? Och varför handlar så mycket av rapporteringen om ”spelet”? Christofer Brask, ställföreträdande ansvarig utgivare SVT Nyheter & Samhälle, svarar.",
-   "url": "https://www.svt.se/nyheter/inrikes/utgivaren-ta-politikernas-kritik-med-en-stor-nypa-salt",
-   "src": "SVT Nyheter"
+   "t": "Amerikanskt regeringsplan har landat i Moskva – inga möten inbokade",
+   "sum": "Ett amerikanskt regeringsplan flög under söndagen mellan Riga och Moskva, enligt flygdata som Reuters tagit del av. Det har inte aviserats några officiella besök under de kommande dagarna och nyhetsbyrån har inte kunnat bekräfta vilka som befunnit sig på planet.",
+   "url": "https://omni.se/amerikanskt-regeringsplan-har-landat-i-moskva-inga-moten-inbokade/a/4E1QJ9",
+   "src": "Omni"
+  },
+  {
+   "t": "Snart ska finansutskottet säga sitt om budgeten: ”Dimmorna skingras”",
+   "sum": "De frågetecken som har funnits kring budgeten lär rätas ut under måndagen, då riksdagens finansutskott ska träffas.",
+   "url": "https://omni.se/snart-ska-finansutskottet-saga-sitt-om-budgeten-dimmorna-skingras/a/0vKzgA",
+   "src": "Omni"
   },
   {
    "t": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
@@ -718,15 +724,9 @@
    "sum": "En man ha dödats av en haj i östra Australien under söndagen. Polisen har identifierat kvarlevorna av en 22-årig surfare.",
    "url": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Julfriden är egentligen en vriden arm – detta betyder SD:s nya budgetbesked",
-   "sum": "Sverigedemokraterna har lämnat den andra delen i sitt ”startpaket” till den nya borgerliga fyrpartiregeringen. Men vad som låter som en julklapp handlar i själva verket om tvång.",
-   "url": "https://omni.se/julfriden-ar-egentligen-en-vriden-arm-detta-betyder-sd-s-nya-budgetbesked/a/8P6XGQ",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-06T18:53+01:00",
+ "topUpdated": "2026-12-06T19:59+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
