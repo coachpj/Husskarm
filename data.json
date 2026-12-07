@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:16:34+01:00",
+ "updated": "2026-12-07T17:25:38+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -18,7 +18,7 @@
    "team": "Tri-City Americans",
    "lg": "WHL",
    "dr": "2026 R2 #59",
-   "s": "27 GP · 5 M · 13 A · 18 P · −9",
+   "s": "27 GP · 5 M · 13 A · 18 P · −7",
    "l5": "2+1=3",
    "l5p": 3,
    "note": "Dallas högsta val 2026. Klar för Western Michigan (NCAA) från 2027-28."
@@ -233,7 +233,7 @@
    "kind": "news",
    "title": "Vaněček poänglös när Tri-City vann 6–3 mot Everett",
    "game": "Everett Silvertips 3–6 Tri-City Americans",
-   "sum": "−1 i plus/minus, 2 skott.",
+   "sum": "+1 i plus/minus, 2 skott.",
    "auto": true
   },
   {
@@ -707,7 +707,7 @@
  "top": [
   {
    "t": "Tre gripna misstänkta för terrorfinansiering",
-   "sum": "Tre personer har gripits misstänkta för finansiering av islamistisk terrorism, uppger Säkerhetspolisen, Säpo.",
+   "sum": "Tre personer har gripits misstänkta för finansiering av islamistisk terrorism, uppger Säkerhetspolisen, Säpo. Brotten ska ha begåtts i Syrien och Sverige.",
    "url": "https://www.svt.se/nyheter/inrikes/tre-gripna-misstankta-for-terrorfinansiering",
    "src": "SVT Nyheter"
   },
@@ -719,24 +719,24 @@
   },
   {
    "t": "Ebba Buschs första ord om intrånget: ”Mina barn är trygga”",
-   "sum": "En man tog sig under lördagskvällen in i utrikesminister Ebba Buschs (KD) bostad. Nu kommenterar hon för första gången intrånget. – Det är såklart väldigt tufft när det sker i det som ska vara ens trygga plats, säger hon på en pressträff.",
+   "sum": "En okänd man tog sig under lördagskvällen in i utrikesminister Ebba Buschs (KD) bostad. Nu kommenterar hon för första gången intrånget. – Det är såklart väldigt tufft när det sker i det som ska vara ens trygga plats, säger hon på en pressträff.",
    "url": "https://www.svt.se/nyheter/inrikes/ebba-buschs-forsta-ord-om-intranget-mina-barn-ar-trygga",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Jacobsson släpps från fängelse i väntan på dom",
-   "sum": "Johan Jacobsson, som dömts för medhjälp till dubbelmordet i Brattås 2005, släpps från häktet i väntan på hovrättens dom. Domen meddelas den 22 december, meddelar hovrätten i ett pressmeddelande.",
-   "url": "https://omni.se/45-aringen-slapps-fran-fangelse-i-vantan-pa-dom/a/ARlmJz",
+   "t": "GW sågar utredningen: ”Ännu ett magnifikt magplask”",
+   "sum": "45-årige Johan Jacobsson har släppts fri från häktet i väntan på hovrättens dom om Brattåsmorden 2005. I tingsrätten dömdes han till 14 års fängelse för medhjälp till dubbelmordet. Däremellan har nya uppgifter framkommit i form av dna-spår från en annan man.",
+   "url": "https://omni.se/gw-sagar-utredningen-annu-ett-magnifikt-magplask/a/6Pz0de",
    "src": "Omni"
   },
   {
-   "t": "Ekonomipristagaren: Därför kan AI göra dina bolån dyrare",
-   "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
-   "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
-   "src": "SVT Nyheter"
+   "t": "Ukrainas ÖB: Liten risk för rysk attack mot Europa",
+   "sum": "Risken för att Ryssland attackerar andra europeiska länder är liten. Det säger Ukrainas ÖB Mychajlo Drapatyj vid sin första presskonferens, sex månader efter att han tillträdde, enligt oberoende exilryska Meduza.",
+   "url": "https://omni.se/ukrainas-ob-liten-risk-for-rysk-attack-mot-europa/a/dJl8zo",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-07T16:16+01:00",
+ "topUpdated": "2026-12-07T17:25+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
