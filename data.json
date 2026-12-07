@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:45:33+01:00",
+ "updated": "2026-12-07T10:38:29+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -706,27 +706,15 @@
  ],
  "top": [
   {
-   "t": "7 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/7-december-nattens-nyheter-evqg33",
+   "t": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
+   "sum": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet. Till SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C. – Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna. Ådahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.",
+   "url": "https://www.svt.se/nyheter/inrikes/adahl-c-lamnar-uppdrag-kan-inte-samarbeta-med-sd",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "En pojke i 15-årsåldern har skjutits till döds i en matbutik i centrala Jordbro söder om Stockholm på söndagskvällen, skriver polisen på sin sajt. Anhöriga är underrättade.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/OyQ2gV",
-   "src": "Omni"
-  },
-  {
-   "t": "Tung S-förening vill att Andersson avgår",
-   "sum": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
-   "url": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ådahl: ”Inte fattat något sådant beslut”",
-   "sum": "I går sa arbetsmarknadsminister Magnus Demervall (C) att alla Centerpartiets ledamöter kommer att rösta ja till budgeten.",
-   "url": "https://omni.se/adahl-inte-fattat-nagot-sadant-beslut/a/1vBzel",
+   "t": "Analyser: ”Det är en ondska som framträder”",
+   "sum": "Rättegången mot Vilma Andersson, som misstänks för mordet i Rönninge, har inletts på måndagen.",
+   "url": "https://omni.se/analyser-det-ar-en-ondska-som-framtrader/a/6PzvRr",
    "src": "Omni"
   },
   {
@@ -734,9 +722,21 @@
    "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
    "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Pojke i övre tonåren gripen för Jordbromordet",
+   "sum": "En pojke i övre tonåren har gripits i samband med söndagens skjutning i Jordbro söder om Stockholm, där en pojke i 15-årsåldern dödades, skriver polisen på sin hemsida.",
+   "url": "https://omni.se/uppgifter-offret-jagades-en-gripen-efter-mordet/a/536Qj6",
+   "src": "Omni"
+  },
+  {
+   "t": "Nya varningslarmet som gynnar glesbygden: Viktigt”",
+   "sum": "I dag, måndag, testas nya varningslarmet SE-Alert hos alla som har mobiltäckning. Larmet har tidigare testats i Stockholmsområdet, men går nu ut över hela landet. – Det är ok för vi hör ju ingenting annars, säger Iréne Fjellborg Stoor, boende i Orusjohka/Årosjåkk utanför Kiruna.",
+   "url": "https://www.svt.se/nyheter/sapmi/nya-varningslarmet-som-gynnar-glesbygden",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-07T08:45+01:00",
+ "topUpdated": "2026-12-07T10:38+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
