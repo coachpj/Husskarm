@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:07:42+01:00",
+ "updated": "2026-12-08T13:13:04+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -706,10 +706,22 @@
  ],
  "top": [
   {
-   "t": "Fredspristagaren: ”Aldrig sett internationell rätt så hotad som nu”",
-   "sum": "Fredspristagaren och domaren Navanethem ”Navi” Pillay, 85, har vigt större delen av sitt liv åt internationell rätt. Hon har uttalat historiens första folkmordsdom vid Rwandatribunalen och tjänstgjort vid de internationella domstolarna i Haag. Förra året släppte hon en FN-rapport som slog fast att Israel begått folkmord i Gaza. Men aldrig tidigare har hon upplevt hoten mot henne själv, och folkrätten hon försvarar, vara så stora som nu.",
-   "url": "https://www.svt.se/nyheter/utrikes/fredspristagaren-aldrig-sett-internationell-ratt-sa-hotad-som-nu",
+   "t": "AFD tar makten i tyska Sachsen-Anhalt",
+   "sum": "För första gången sedan andra världskriget kommer ett högernationalistiskt parti att leda en tysk delstatsregering. Detta står klart efter att Ulrich Siegmund valts till ny delstatschef i tyska Sachsen-Anhalt.",
+   "url": "https://www.svt.se/nyheter/utrikes/afd-politiker-blir-ledare-i-tyska-sachsen-anhalt",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Partitoppen kan inte lova att alla C-ledamöter röstar ja",
+   "sum": "SD kommer att stödja regeringens budgetförslag. C-toppen Ulrika Liljeberg kan dock inte garantera att alla hennes partikollegor kommer att rösta ja. – Men jag är trygg med att det här kommer att gå igenom, säger hon.",
+   "url": "https://www.svt.se/nyheter/inrikes/partitoppen-kan-inte-lova-att-alla-c-ledamoter-rostar-ja",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Experten: ”Pedofilkartan” kan bryta mot lagen",
+   "sum": "Den ”pedofilkarta” som felaktigt pekar ut hundratals svenskar som skyldiga till våldtäkt mot barn kan vara olaglig, säger juristen Daniel Westman till TV4 Nyheterna.",
+   "url": "https://omni.se/experten-pedofilkartan-kan-bryta-mot-lagen/a/GPaAgQ",
+   "src": "Omni"
   },
   {
    "t": "Ådahl (C) slutar som ekonomiskpolitisk talesperson",
@@ -718,25 +730,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Kina säger sig stödja globalt regelverk för AI",
-   "sum": "Kina vill se ett globalt regelverk för att AI ska utvecklas och användas säkert. Det säger Mao Ning, talesperson för det kinesiska utrikesdepartementet, enligt AFP.",
-   "url": "https://omni.se/kina-stoder-globalt-regelverk-for-ai/a/lME56G",
-   "src": "Omni"
-  },
-  {
-   "t": "”Panik och förvirring” i USA efter AI-varningen",
-   "sum": "Den amerikanska säkerhetsmyndigheten NSA:s uppmaning till företag att snabbt uppdatera sin kryptering har vållat ”mycket panik och förvirring”. Det säger Dmitri Alperovitch, en av cybersäkerhetsföretaget Crowdstrikes grundare, till Financial Times.",
-   "url": "https://omni.se/panik-och-forvirring-i-usa-efter-ai-varningen/a/Brl1Jv",
-   "src": "Omni"
-  },
-  {
-   "t": "Minst 251 döda i USA:s krig mot ”knarkbåtar”",
-   "sum": "Minst 251 människor har dödats i amerikanska militära attacker mot påstådda ”knarkbåtar” i haven runt Sydamerika, enligt en sammanställning av CNN. Trumpadministrationen hävdar att offensiven begränsar inflödet av narkotika till USA, men effekten ifrågasätts av flera forskare.",
-   "url": "https://www.svt.se/nyheter/utrikes/minst-251-doda-i-usas-krig-mot-knarkbatar",
+   "t": "Fredspristagaren: ”Aldrig sett internationell rätt så hotad som nu”",
+   "sum": "Fredspristagaren och domaren Navanethem ”Navi” Pillay, 85, har vigt större delen av sitt liv åt internationell rätt. Hon har uttalat historiens första folkmordsdom vid Rwandatribunalen och tjänstgjort vid de internationella domstolarna i Haag. Förra året släppte hon en FN-rapport som slog fast att Israel begått folkmord i Gaza. Men aldrig tidigare har hon upplevt hoten mot henne själv, och folkrätten hon försvarar, vara så stora som nu.",
+   "url": "https://www.svt.se/nyheter/utrikes/fredspristagaren-aldrig-sett-internationell-ratt-sa-hotad-som-nu",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-08T12:07+01:00",
+ "topUpdated": "2026-12-08T13:13+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
