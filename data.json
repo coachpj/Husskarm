@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:16:06+01:00",
+ "updated": "2026-12-08T08:38:16+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -706,20 +706,8 @@
  ],
  "top": [
   {
-   "t": "8 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/8-december-nattens-nyheter-dd5pw8",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Kvinna livshotande skadad – misstänks ha anlagt brand i Nässjö",
-   "sum": "En kvinna har förts till sjukhus efter en brand i en lägenhet i Nässjö, rapporterar SVT Jönköping.",
-   "url": "https://omni.se/kvinna-livshotande-skadad-misstanks-ha-anlagt-brand-i-nassjo/a/0vKxAE",
-   "src": "Omni"
-  },
-  {
    "t": "Fredspristagaren: ”Aldrig sett internationell rätt så hotad som nu”",
-   "sum": "Fredspristagaren och domaren Navanethem ”Navi” Pillay, 85, har vigt större delen av sitt liv åt internationell rätt. Hon har uttalat historiens första folkmordsdom vid Rwandatribunalen och tjänstgjort vid de internationella domstolarna i Haag. Förra året släppte hon en FN-rapport som slog fast att Israel begått folkmord i Gaza. Men aldrig tidigare har hon upplevt hoten mot henne själv, och den regelbaserade världsordning hon försvarar, vara så stora som nu.",
+   "sum": "Fredspristagaren och domaren Navanethem ”Navi” Pillay, 85, har vigt större delen av sitt liv åt internationell rätt. Hon har uttalat historiens första folkmordsdom vid Rwandatribunalen och tjänstgjort vid de internationella domstolarna i Haag. Förra året släppte hon en FN-rapport som slog fast att Israel begått folkmord i Gaza. Men aldrig tidigare har hon upplevt hoten mot henne själv, och folkrätten hon försvarar, vara så stora som nu.",
    "url": "https://www.svt.se/nyheter/utrikes/fredspristagaren-aldrig-sett-internationell-ratt-sa-hotad-som-nu",
    "src": "SVT Nyheter"
   },
@@ -734,9 +722,21 @@
    "sum": "C-toppen Martin Ådahl slutar som ekonomiskpolitisk talesperson och lämnar finansutskottet. – Det är tydligt, med det här nya upplägget, att man i rollen som jag har haft måste kunna samarbeta och förhandla med SD. Och det kan inte jag, säger han i Aktuellt. Nu tänker han vara kvar i partiet och representera dess SD-kritiker.",
    "url": "https://www.svt.se/nyheter/inrikes/adahl-c-slutar-som-ekonomiskpolitisk-talesperson",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Förvirring om budgeten – C lägger locket på",
+   "sum": "Efter motstridiga besked om vilka C-ledamöter som kommer att stödja övergångsbudgeten har partiet nu lagt locket på, rapporterar Aftonbladet.",
+   "url": "https://omni.se/forvirring-om-budgeten-c-lagger-locket-pa/a/3B9O50",
+   "src": "Omni"
+  },
+  {
+   "t": "Minst 251 döda i USA:s krig mot ”knarkbåtar”",
+   "sum": "Minst 251 människor har dödats i amerikanska militära attacker mot påstådda ”knarkbåtar” i haven runt Sydamerika, enligt en sammanställning av CNN. Trumpadministrationen hävdar att offensiven begränsar inflödet av narkotika till USA, men effekten ifrågasätts av flera forskare.",
+   "url": "https://www.svt.se/nyheter/utrikes/minst-251-doda-i-usas-krig-mot-knarkbatar",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-08T07:16+01:00",
+ "topUpdated": "2026-12-08T08:38+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
