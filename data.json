@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:49:51+01:00",
+ "updated": "2026-12-09T18:40:56+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "26 GP · 13 M · 11 A · 24 P · +3",
-   "l5": "4+3=7",
-   "l5p": 7,
+   "l5": "4+2=6",
+   "l5p": 6,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -572,6 +572,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-16T16:30:00Z",
+   "opp": "Pelicans",
+   "s": "Pelicans",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-18T01:00:00Z",
    "opp": "Edmonton Oilers",
@@ -622,9 +631,9 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Har du koll på utrikesnyheterna?",
-   "sum": "Vad har hänt i tysk politik? Och vem plockade fram pingisracket tillsammans med Storbritanniens premiärminister?",
-   "url": "https://omni.se/har-du-koll-pa-utrikesnyheterna/a/xJ3BRp",
+   "t": "S-förenings avgångskrav avfärdas: ”Sitter kvar”",
+   "sum": "Socialdemokraternas partiledare Magdalena Andersson har inga planer på att avgå. Det säger hon till TT efter att S-föreningen Reformisterna i helgen riktat avgångskrav mot hela partiledningen.",
+   "url": "https://omni.se/s-forenings-avgangskrav-avfardas-sitter-kvar/a/dJlA5q",
    "src": "Omni"
   },
   {
@@ -634,19 +643,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Riksdagen röstar ja till regeringens budget",
-   "sum": "Riksdagen röstar ja till regeringens övergångsbudget.",
-   "url": "https://omni.se/strax-riksdagen-rostar-om-budgeten/a/OyQ5x3",
-   "src": "Omni"
-  },
-  {
    "t": "Ministern om elpriserna: ”En mycket, mycket svår vinter”",
    "sum": "Elpriserna i södra Sverige är ”oanständiga” säger energiminister Carl-Oskar Bohlin (M) i Aktuellt. – Allting talar för att vi står inför en mycket, mycket svår vinter, säger Bohlin. Han får medhåll av V-ledaren Nooshi Dadgostar, som vill bli inbjuden till breda samtal om energipolitiken.",
    "url": "https://www.svt.se/nyheter/inrikes/energiministern-om-elpriserna-en-mycket-mycket-svar-vinter",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Riksdagen röstar ja till regeringens budget",
+   "sum": "Riksdagen röstar ja till regeringens övergångsbudget.",
+   "url": "https://omni.se/strax-riksdagen-rostar-om-budgeten/a/OyQ5x3",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-09T16:49+01:00",
+ "topUpdated": "2026-12-09T18:40+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
