@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:08:23+01:00",
+ "updated": "2026-12-09T06:44:56+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "24 GP · 10 M · 21 A · 31 P · +11",
-   "l5": "4+0=4",
-   "l5p": 4,
+   "s": "25 GP · 11 M · 21 A · 32 P · +8",
+   "l5": "5+0=5",
+   "l5p": 5,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -95,7 +95,7 @@
    "team": "Cornell",
    "lg": "NCAA",
    "dr": "",
-   "s": "11 GP · 0 M · 5 A · 5 P · +1",
+   "s": "12 GP · 0 M · 6 A · 6 P · +4",
    "l5": "0+3=3",
    "l5p": 3,
    "note": "Seniorår och given ankare i Cornells backlinje. Ännu ej kontrakterad av Dallas."
@@ -207,6 +207,26 @@
    "auto": true
   },
   {
+   "id": "2026-12-08-Brown-29286",
+   "d": "2026-12-08",
+   "who": "Ryan Brown",
+   "kind": "hl",
+   "title": "Brown 1+0 när London föll 2–8 mot Windsor",
+   "game": "London Knights 2–8 Windsor Spitfires",
+   "sum": "−3 i plus/minus, 3 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-08-Fegaras-HolyCross",
+   "d": "2026-12-08",
+   "who": "George Fegaras",
+   "kind": "hl",
+   "title": "Fegaras 0+1 när Cornell vann 6–1 mot Holy Cross",
+   "game": "Cornell 6–1 Holy Cross",
+   "sum": "+3 i plus/minus, 3 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-12-06-Schmidt-1023393",
    "d": "2026-12-06",
    "who": "Cameron Schmidt",
@@ -315,127 +335,9 @@
    "game": "Cornell 4–1 RIT",
    "sum": "−1 i plus/minus, 6 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-04-Joki-2701508",
-   "d": "2026-12-04",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK vann 4–0 mot KooKoo",
-   "game": "HIFK 4–0 KooKoo",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Schmidt-1023373",
-   "d": "2026-12-04",
-   "who": "Cameron Schmidt",
-   "kind": "hl",
-   "title": "Schmidt 0+3 när Victoria vann 5–2 mot Portland",
-   "game": "Portland Winterhawks 2–5 Victoria Royals",
-   "sum": "+3 i plus/minus, 4 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Vaněček-1023378",
-   "d": "2026-12-04",
-   "who": "Jakub Vaněček",
-   "kind": "hl",
-   "title": "Vaněček 0+1 när Tri-City vann 4–1 mot Wenatchee",
-   "game": "Tri-City Americans 4–1 Wenatchee Wild",
-   "sum": "0 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Brown-29270",
-   "d": "2026-12-04",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 1+0 när London vann 5–2 mot Sarnia",
-   "game": "London Knights 5–2 Sarnia Sting",
-   "sum": "+1 i plus/minus, 4 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Gorzynski-1023370",
-   "d": "2026-12-04",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 1+0 när Prince Albert vann 6–3 mot Calgary",
-   "game": "Calgary Hitmen 3–6 Prince Albert Raiders",
-   "sum": "+3 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Cherepanov-1023371",
-   "d": "2026-12-04",
-   "who": "Mikhail Cherepanov",
-   "kind": "hl",
-   "title": "Cherepanov 0+1 när Kamloops föll 3–4 mot Penticton",
-   "game": "Kamloops Blazers 3–4 Penticton Vees",
-   "sum": "0 i plus/minus, 0 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Kuhta-Northeastern",
-   "d": "2026-12-04",
-   "who": "Jasper Kuhta",
-   "kind": "hl",
-   "title": "Kuhta 0+1 när UMass vann 4–3 mot Northeastern",
-   "game": "UMass 4–3 Northeastern",
-   "sum": "0 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Sharkey-Massachusett",
-   "d": "2026-12-04",
-   "who": "Dawson Sharkey",
-   "kind": "news",
-   "title": "Sharkey poänglös när Northeastern föll 3–4 mot Massachusetts",
-   "game": "Massachusetts 4–3 Northeastern",
-   "sum": "−2 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Samuelsson-FerrisState",
-   "d": "2026-12-04",
-   "who": "William Samuelsson",
-   "kind": "news",
-   "title": "Samuelsson poänglös när Lake Superior State föll 2–4 mot Ferris State",
-   "game": "Ferris State 4–2 Lake Superior State",
-   "sum": "−1 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-04-Fegaras-BostonUniver",
-   "d": "2026-12-04",
-   "who": "George Fegaras",
-   "kind": "news",
-   "title": "Fegaras poänglös när Cornell vann 3–2 mot Boston University",
-   "game": "Cornell 3–2 Boston University",
-   "sum": "−1 i plus/minus, 3 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Brown",
-   "club": "London Knights",
-   "t": "2026-12-08T23:30:00Z",
-   "opp": "Windsor Spitfires",
-   "s": "Windsor",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Fegaras",
-   "club": "Cornell",
-   "t": "2026-12-09T00:00:00Z",
-   "opp": "Holy Cross",
-   "s": "Holy Cross",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -703,20 +605,33 @@
    "opp": "Winnipeg Jets",
    "s": "Winnipeg",
    "home": false
+  },
+  {
+   "team": "dallas",
+   "t": "2026-12-23T01:00:00Z",
+   "opp": "Calgary Flames",
+   "s": "Calgary",
+   "home": true
   }
  ],
  "top": [
   {
-   "t": "Saab i miljardavtal med USA:s marinkår",
-   "sum": "Försvarskoncernen Saab har tecknat ett avtal med USA:s marinkår om fortsatt support för ett träningssystem.",
-   "url": "https://www.svt.se/nyheter/inrikes/saab-i-miljardavtal-med-usas-marinkar",
+   "t": "Skyskrapa attackerad i Riyad – flera skadade",
+   "sum": "Den över 300 meter höga skyskrapan Kingdom Centre i Saudiarabiens huvudstad Riyad har attackerats, rapporterar AFP. 13 personer har skadats. Den Iranstödda Huthirörelsen har tagit på sig attacken.",
+   "url": "https://www.svt.se/nyheter/utrikes/uppgifter-skyskrapa-traffad-i-riyad",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Saudiska Kingdom Tower träffat",
-   "sum": "En projektil har träffat den 300 meter höga skyskrapan Kingdom Tower i Saudiarabiens huvudstad Riyad, uppger AFP:s reporter på plats.",
-   "url": "https://omni.se/saudiska-kingdom-tower-traffat/a/dJlebo",
+   "t": "Expert: Skam och ilska kan ligga bakom hat mot kvinnor",
+   "sum": "Enligt åklagare är ett av motiven bakom det mord som Vilma Andersson tros ha begått i Rönninge vid jul förra året att han hatade kvinnor.",
+   "url": "https://omni.se/expert-skam-och-ilska-kan-ligga-bakom-hat-mot-kvinnor/a/pMA22o",
    "src": "Omni"
+  },
+  {
+   "t": "9 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/9-december-nattens-nyheter-5hz92d",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Ministern om elpriserna: ”En mycket, mycket svår vinter”",
@@ -725,19 +640,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Elisabeth Thand Ringqvist går på krossat glas",
-   "sum": "Det blev till slut en högersväng för ett splittrat Centerparti, och i fredags blev man formellt en del av Ulf Kristerssons regering. Men Sverigedemokraterna fortsätter att spöka och inför onsdagens budgetomröstning anklagas C-ledningen för att ägna sig åt politisk teater.",
-   "url": "https://omni.se/analyser-elisabeth-thand-ringqvist-gar-pa-krossat-glas/a/dJlevX",
-   "src": "Omni"
-  },
-  {
-   "t": "AFD tar makten i tyska Sachsen-Anhalt",
-   "sum": "För första gången sedan andra världskriget kommer ett högernationalistiskt parti att leda en tysk delstatsregering. Detta står klart efter att Ulrich Siegmund (AFD) valts till ny delstatschef i tyska Sachsen-Anhalt.",
-   "url": "https://www.svt.se/nyheter/utrikes/afd-politiker-blir-ledare-i-tyska-sachsen-anhalt",
+   "t": "Bönder tar ut grundvatten – marken kollapsar i Turkiet",
+   "sum": "När FN:s vattenkonferens i Abu Dhabi inleds idag är det i ett allvarligt läge för världens sötvattenresurser. Hittills har forskare talat om vattenkris, men nu varnar de för global vattenkonkurs med permanenta skador på ekosystem och sötvattentillgång. – Bevattningen måste förändras, säger hydrologen Gia Destouni.",
+   "url": "https://www.svt.se/nyheter/utrikes/bonder-tar-ut-grundvatten-marken-kollapsar-i-turkiet",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-09T00:08+01:00",
+ "topUpdated": "2026-12-09T06:44+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -771,7 +680,7 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 9,
+     "gp": 10,
      "g": 4,
      "a": 6,
      "p": 10,
@@ -788,12 +697,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-06",
+    "d": "2026-12-08",
     "lg": "NHL",
     "g": 0,
-    "a": 1,
+    "a": 0,
     "pm": 0,
-    "vs": "vinst 4–3 mot Winnipeg"
+    "vs": "förlust 1–6 mot Ottawa"
    }
   },
   {
