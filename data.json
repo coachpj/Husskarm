@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:40:56+01:00",
+ "updated": "2026-12-09T20:12:17+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -197,6 +197,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-09-Joki-2701520",
+   "d": "2026-12-09",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK föll 3–4 mot Jukurit",
+   "game": "Jukurit 4–3 HIFK",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2026-12-08-Joki-2701518",
    "d": "2026-12-08",
    "who": "Atte Joki",
@@ -338,15 +348,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-12-09T16:30:00Z",
-   "opp": "Jukurit",
-   "s": "Jukurit",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Goos",
@@ -581,6 +582,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-16T18:00:00Z",
+   "opp": "IK Oskarshamn",
+   "s": "Oskarshamn",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-18T01:00:00Z",
    "opp": "Edmonton Oilers",
@@ -625,15 +635,15 @@
  ],
  "top": [
   {
-   "t": "Andrew Tate åtalas för ytterligare sexualbrott",
-   "sum": "Den kontroversielle influeraren Andrew Tate åtalas för ytterligare fyra sexualbrott i Storbritannien. Det rapporterar Reuters.",
-   "url": "https://www.svt.se/nyheter/utrikes/andrew-tate-atalas-for-ytterligare-sexualbrott",
+   "t": "Styrräntan i USA höjs",
+   "sum": "Centralbanken Federal Reserve har beslutat att höja styrräntan i USA med 0,25 procentenheter, till intervallet 4,00–4,25 procent.",
+   "url": "https://www.svt.se/nyheter/utrikes/styrrantan-i-usa-hojs",
    "src": "SVT Nyheter"
   },
   {
-   "t": "S-förenings avgångskrav avfärdas: ”Sitter kvar”",
-   "sum": "Socialdemokraternas partiledare Magdalena Andersson har inga planer på att avgå. Det säger hon till TT efter att S-föreningen Reformisterna i helgen riktat avgångskrav mot hela partiledningen.",
-   "url": "https://omni.se/s-forenings-avgangskrav-avfardas-sitter-kvar/a/dJlA5q",
+   "t": "Representanthuset röstar igenom budget – går till senaten",
+   "sum": "Det republikanskt kontrollerade representanthuset i USA godkände på onsdagen en tillfällig budgetlösning, i syfte att undvika en nedstängning av statsapparaten i helgen. Det rapporterar Reuters.",
+   "url": "https://omni.se/representanthuset-rostar-igenom-budgeten/a/GPa7j4",
    "src": "Omni"
   },
   {
@@ -643,19 +653,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ministern om elpriserna: ”En mycket, mycket svår vinter”",
-   "sum": "Elpriserna i södra Sverige är ”oanständiga” säger energiminister Carl-Oskar Bohlin (M) i Aktuellt. – Allting talar för att vi står inför en mycket, mycket svår vinter, säger Bohlin. Han får medhåll av V-ledaren Nooshi Dadgostar, som vill bli inbjuden till breda samtal om energipolitiken.",
-   "url": "https://www.svt.se/nyheter/inrikes/energiministern-om-elpriserna-en-mycket-mycket-svar-vinter",
-   "src": "SVT Nyheter"
+   "t": "Har du koll på utrikesnyheterna?",
+   "sum": "Vad har hänt i tysk politik? Och vem plockade fram pingisracket tillsammans med Storbritanniens premiärminister?",
+   "url": "https://omni.se/har-du-koll-pa-utrikesnyheterna/a/xJ3BRp",
+   "src": "Omni"
   },
   {
-   "t": "Riksdagen röstar ja till regeringens budget",
-   "sum": "Riksdagen röstar ja till regeringens övergångsbudget.",
-   "url": "https://omni.se/strax-riksdagen-rostar-om-budgeten/a/OyQ5x3",
-   "src": "Omni"
+   "t": "Oväntade draget – norska Nobelchefen nekas omval",
+   "sum": "Norska Nobelkommitténs ordförande, Jørgen Watne Frydnes, nekas omval. USA:s president Donald Trump hävdar att bråket i Nobelkommittén är ett tecken på att priset är politiskt.",
+   "url": "https://www.svt.se/nyheter/utrikes/ovantade-draget-norska-nobelchefen-nekas-omval",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-09T18:40+01:00",
+ "topUpdated": "2026-12-09T20:12+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
