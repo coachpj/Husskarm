@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:56:46+01:00",
+ "updated": "2026-12-09T11:00:52+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -616,16 +616,22 @@
  ],
  "top": [
   {
+   "t": "Brå: Dödliga våldet minskar",
+   "sum": "Det dödliga våldet i Sverige minskade med nästan en tredjedel mellan åren 2022 till 2025. Det visar en ny rapport från Brottsförebyggande rådet, Brå.",
+   "url": "https://www.svt.se/nyheter/inrikes/bra-dodliga-valdet-minskar",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Andersson vittnar om planen: ”Visste att jag var förföljd”",
+   "sum": "Åklagaren har inlett sin utfrågning av Vilma Andersson, som misstänks för styckmordet i Rönninge vid jul förra året.",
+   "url": "https://omni.se/andersson-vittnar-planen-visste-att-jag-var-forfoljd/a/kMRgxB",
+   "src": "Omni"
+  },
+  {
    "t": "Hells Angelstoppens fru vittnade mot klubben – har levt gömd i 15 år",
    "sum": "Hennes liv ryms i några lådor. Familjen har hon inte pratat med på flera år. Ebba B. Johannessen fick lämna allt efter att hon och maken blev polisens informatörer och vittnade mot mc-klubben Hells Angels. Sen dess har de levt med falska identiteter. – Glöm begravningar, glöm bröllop, glöm allt det där. Åka hem till en döende mamma, då dör du, säger Ebba B. Johannessen i Dokument inifrån: Vittnet.",
    "url": "https://www.svt.se/nyheter/granskning/hells-angelstoppens-fru-vittnade-mot-klubben-har-levt-gomd-i-15-ar",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "13 personer har skadats efter en attack mot den 300 meter höga skyskrapan Kingdom Tower i Saudiarabiens huvudstad Riyad.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/qOAa41",
-   "src": "Omni"
   },
   {
    "t": "Partitoppen kan inte lova att alla C-ledamöter röstar ja",
@@ -634,19 +640,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Budgetbråk i morgonsoffan: ”Nu har man mage”",
-   "sum": "Inför dagens budgetomröstning har både Mikael Damberg (S) och Elisabeth Svantesson (M) medverkat i SVT:s Morgonstudion.",
-   "url": "https://omni.se/budgetbrak-i-morgonsoffan-nu-har-man-mage/a/KLy4Q5",
-   "src": "Omni"
-  },
-  {
-   "t": "Ministern om elpriserna: ”En mycket, mycket svår vinter”",
-   "sum": "Elpriserna i södra Sverige är ”oanständiga” säger energiminister Carl-Oskar Bohlin (M) i Aktuellt. – Allting talar för att vi står inför en mycket, mycket svårt vinter, säger Bohlin. Han får medhåll av V-ledaren Nooshi Dadgostar, som vill bli inbjuden till breda samtal om energipolitiken.",
-   "url": "https://www.svt.se/nyheter/inrikes/energiministern-om-elpriserna-en-mycket-mycket-svar-vinter",
+   "t": "Bönder tar ut grundvatten – marken kollapsar i Turkiet",
+   "sum": "När FN:s vattenkonferens i Abu Dhabi inleds idag är det i ett allvarligt läge för världens sötvattenresurser. Hittills har forskare talat om vattenkris, men nu varnar de för global vattenkonkurs med permanenta skador på ekosystem och sötvattentillgång. – Bevattningen måste förändras, säger hydrologen Gia Destouni.",
+   "url": "https://www.svt.se/nyheter/utrikes/bonder-tar-ut-grundvatten-marken-kollapsar-i-turkiet",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-09T08:56+01:00",
+ "topUpdated": "2026-12-09T11:00+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
