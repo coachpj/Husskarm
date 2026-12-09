@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:12:17+01:00",
+ "updated": "2026-12-09T21:31:57+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -349,15 +349,6 @@
  ],
  "next": [
   {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-09T18:00:00Z",
-   "opp": "Västerås IK",
-   "s": "Västerås",
-   "home": false
-  },
-  {
    "team": "dallas",
    "t": "2026-12-10T00:30:00Z",
    "opp": "Toronto Maple Leafs",
@@ -636,20 +627,8 @@
  "top": [
   {
    "t": "Styrräntan i USA höjs",
-   "sum": "Centralbanken Federal Reserve har beslutat att höja styrräntan i USA med 0,25 procentenheter, till intervallet 4,00–4,25 procent.",
+   "sum": "Styrrräntan i USA höjs med 0,25 procentenheter till intervallet 4,00–4,25 procent, meddelar landets centralbank Federal reserve (Fed). Det är den andra räntehöjningen på kort tid.",
    "url": "https://www.svt.se/nyheter/utrikes/styrrantan-i-usa-hojs",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Representanthuset röstar igenom budget – går till senaten",
-   "sum": "Det republikanskt kontrollerade representanthuset i USA godkände på onsdagen en tillfällig budgetlösning, i syfte att undvika en nedstängning av statsapparaten i helgen. Det rapporterar Reuters.",
-   "url": "https://omni.se/representanthuset-rostar-igenom-budgeten/a/GPa7j4",
-   "src": "Omni"
-  },
-  {
-   "t": "Analys: ”Haveri att Ebba Busch själv fick ta hand om gärningsmannen”",
-   "sum": "När nyblivna utrikesminister Ebba Busch (KD) drabbades av ett intrång i sitt hem fick hon själv fösa ut mannen – och leda polisen på rätt spår. Händelsen är en av flera incidenter där Säpos personskydd misslyckats och nu ökar pressen på myndigheten.",
-   "url": "https://www.svt.se/nyheter/inrikes/haveri-att-ebba-busch-sjalv-fick-ta-hand-om-garningsmannen",
    "src": "SVT Nyheter"
   },
   {
@@ -659,13 +638,25 @@
    "src": "Omni"
   },
   {
-   "t": "Oväntade draget – norska Nobelchefen nekas omval",
-   "sum": "Norska Nobelkommitténs ordförande, Jørgen Watne Frydnes, nekas omval. USA:s president Donald Trump hävdar att bråket i Nobelkommittén är ett tecken på att priset är politiskt.",
-   "url": "https://www.svt.se/nyheter/utrikes/ovantade-draget-norska-nobelchefen-nekas-omval",
+   "t": "Analys: ”Huthierna är numera den starkaste väpnade gruppen i Mellanöstern”",
+   "sum": "Attacken mot skyskrapan i Saudiarabien visar att det är förenklat att kalla huthierna i Jemen för ”rebeller”. De liknar alltmer en reguljär armé med drönare, raketer och ballistiska missiler.",
+   "url": "https://www.svt.se/nyheter/utrikes/huthierna-ar-numera-den-starkaste-vapnade-gruppen-i-mellanostern",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Elstöd mildrar smällen: ”Hade kunnat gå ännu snabbare”",
+   "sum": "Regeringen arbetar så fort de bara kan för att stötta boende och verksamheter i södra Sverige som drabbats av de höga elpriserna. Det säger den nye energiministern Carl-Oskar Bohlin (M) till TV4 Nyheterna.",
+   "url": "https://omni.se/elstod-mildrar-smallen-hade-kunnat-ga-annu-snabbare/a/aGPRy4",
+   "src": "Omni"
+  },
+  {
+   "t": "Analys: ”Haveri att Ebba Busch själv fick ta hand om gärningsmannen”",
+   "sum": "När nyblivna utrikesminister Ebba Busch (KD) drabbades av ett intrång i sitt hem fick hon själv fösa ut mannen – och leda polisen på rätt spår. Händelsen är en av flera incidenter där Säpos personskydd misslyckats och nu ökar pressen på myndigheten.",
+   "url": "https://www.svt.se/nyheter/inrikes/haveri-att-ebba-busch-sjalv-fick-ta-hand-om-garningsmannen",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-09T20:12+01:00",
+ "topUpdated": "2026-12-09T21:31+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
