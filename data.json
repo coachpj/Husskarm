@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:13:26+01:00",
+ "updated": "2026-12-10T12:55:05+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -568,37 +568,37 @@
  ],
  "top": [
   {
-   "t": "Väljarna: Centerpartiet sviker sina löften",
-   "sum": "Centerpartiets högergir i regeringsfrågan tycks ha kommit med ett pris. Enligt en ny mätning från Indikator Opinion anser över hälften av de egna väljarna att partiet sviker sina löften. – Siffrorna är väldigt illavarslande för Centerpartiet. Att så många väljare uppfattar att partiet sviker sina löften riskerar att skada förtroendet för både partiet och dess ledning, säger opinionschef Per Oleskog Tryggvason.",
-   "url": "https://www.svt.se/nyheter/inrikes/valjarna-centerpartiet-sviker-sina-loften",
+   "t": "Kina utmanar USA på världens vapenmarknad",
+   "sum": "Kina tar upp kampen om den internationella vapenhandeln med USA. Men att göra affärer med Kina har ett pris. Ett köp av ett kinesiskt vapensystem kan innebära ett långsiktigt tekniskt beroende och ge Peking större politiskt inflytande, något som stärker kinas globala inflytande.",
+   "url": "https://www.svt.se/nyheter/utrikes/kina-utmanar-usa-pa-varldens-vapenmarknad",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Putin: Kommer stärka militär närvaro i Kaliningrad",
+   "t": "Hans, 70, gjorde egna tester – polisanmäler SSAB",
+   "sum": "Den pensionerade bergsingenjören Hans Isaksson, 70, i Luleå har polisanmält SSAB eftersom han misstänker att dammet från deras stålverksbygge på Svartön sprider gifter i närmiljön. Det skriver NSD.",
+   "url": "https://omni.se/hans-70-gjorde-egna-tester-polisanmaler-ssab/a/aGPVaE",
+   "src": "Omni"
+  },
+  {
+   "t": "Guide: Allt om Nobel 2026",
+   "sum": "Pristagarna, tv-tiderna och hemlighetsmakeriet. Här är allt du behöver veta om Nobelfesten 2026. Guiden om ”festernas fest” uppdateras löpande.",
+   "url": "https://www.svt.se/nyheter/inrikes/guide-allt-om-nobel-2026",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Putin trappar upp i exklaven – 30 mil från svenska basen",
    "sum": "Ryssland kommer att förstärka sin militära närvaro i den ryska exklaven Kaliningrad, uppger president Vladimir Putin under sin årliga pressträff i Moskva, enligt Reuters.",
    "url": "https://omni.se/putin-kommer-starka-militar-narvaro-i-kaliningrad/a/VxqAyp",
    "src": "Omni"
   },
   {
-   "t": "Snö och halka – ställ dina frågor till meteorologen",
-   "sum": "Det snöar och är halt på flera håll i landet. I Stockholms län har SMHI utfärdat en gul varning för ymnigt snöfall och varnar för trafikproblem. Vad undrar du om vädret? Ställ dina frågor till SVT:s meteorolog Marcus Sjöstedt.",
-   "url": "https://www.svt.se/nyheter/inrikes/sno-och-halka-stall-dina-fragor-till-meteorologen",
+   "t": "Ekonomipristagaren: Därför kan AI göra dina bolån dyrare",
+   "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
+   "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Oväntade draget – norska Nobelchefen nekas omval",
-   "sum": "Norska Nobelkommitténs ordförande, Jørgen Watne Frydnes, nekas omval. USA:s president Donald Trump hävdar att bråket i Nobelkommittén är ett tecken på att priset är politiskt.",
-   "url": "https://www.svt.se/nyheter/utrikes/ovantade-draget-norska-nobelchefen-nekas-omval",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Säkerhetsbrister i sex länder – data om miljontals resenärer exponerades",
-   "sum": "Pass, visumansökningar och andra personuppgifter har legat oskyddade på nätet till följd av säkerhetsbrister i sex länders gränskontrollsystem, enligt Wired.",
-   "url": "https://omni.se/sakerhetsbrister-i-sex-lander-data-om-miljontals-resenarer-exponerades/a/8P64Lx",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-10T11:13+01:00",
+ "topUpdated": "2026-12-10T12:55+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
