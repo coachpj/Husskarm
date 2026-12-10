@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:22:13+01:00",
+ "updated": "2026-12-10T06:54:05+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -40,9 +40,9 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "26 GP · 13 M · 11 A · 24 P · +3",
-   "l5": "4+2=6",
-   "l5p": 6,
+   "s": "27 GP · 14 M · 12 A · 26 P · +5",
+   "l5": "5+3=8",
+   "l5p": 8,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -150,6 +150,18 @@
  ],
  "games": [
   {
+   "team": "dallas",
+   "d": "2026-12-09",
+   "title": "Dallas Stars 3–0 Toronto Maple Leafs",
+   "res": "W",
+   "sc": [
+    "Tyler Seguin (PP)",
+    "Nils Lundkvist",
+    "Jason Robertson"
+   ],
+   "note": "J. Oettinger 30 räddningar"
+  },
+  {
    "team": "texas",
    "d": "2026-12-05",
    "title": "Texas Stars 1–4 San Jose Barracuda",
@@ -181,18 +193,6 @@
     "Curtis McKenzie (PP)"
    ],
    "note": ""
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-03",
-   "title": "Dallas Stars 3–4 Seattle Kraken",
-   "res": "L",
-   "sc": [
-    "Mikko Rantanen",
-    "Arttu Hyry",
-    "Jason Robertson"
-   ],
-   "note": "C. DeSmith 6 räddningar, J. Oettinger 5 räddningar"
   }
  ],
  "news": [
@@ -204,6 +204,16 @@
    "title": "Joki inte med när HIFK föll 3–4 mot Jukurit",
    "game": "Jukurit 4–3 HIFK",
    "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-09-Gorzynski-1023400",
+   "d": "2026-12-09",
+   "who": "Brandon Gorzynski",
+   "kind": "hl",
+   "title": "Gorzynski 1+1 när Prince Albert vann 6–2 mot Lethbridge",
+   "game": "Prince Albert Raiders 6–2 Lethbridge Hurricanes",
+   "sum": "+2 i plus/minus, 2 skott.",
    "auto": true
   },
   {
@@ -275,95 +285,9 @@
    "game": "Everett Silvertips 3–6 Tri-City Americans",
    "sum": "+1 i plus/minus, 2 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-05-Vaněček-1023388",
-   "d": "2026-12-05",
-   "who": "Jakub Vaněček",
-   "kind": "hl",
-   "title": "Vaněček 2+0 när Tri-City föll 2–4 mot Vancouver",
-   "game": "Tri-City Americans 2–4 Vancouver Giants",
-   "sum": "−2 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-05-Gorzynski-1023385",
-   "d": "2026-12-05",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 2+0 när Prince Albert föll 3–6 mot Red Deer",
-   "game": "Red Deer Rebels 6–3 Prince Albert Raiders",
-   "sum": "−1 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-05-Cherepanov-1023383",
-   "d": "2026-12-05",
-   "who": "Mikhail Cherepanov",
-   "kind": "hl",
-   "title": "Cherepanov 0+1 när Kamloops föll 4–6 mot Penticton",
-   "game": "Penticton Vees 6–4 Kamloops Blazers",
-   "sum": "0 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-05-Schmidt-1023384",
-   "d": "2026-12-05",
-   "who": "Cameron Schmidt",
-   "kind": "news",
-   "title": "Schmidt poänglös när Victoria vann 3–1 mot Portland",
-   "game": "Portland Winterhawks 1–3 Victoria Royals",
-   "sum": "−1 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-05-Sharkey-Massachusett",
-   "d": "2026-12-05",
-   "who": "Dawson Sharkey",
-   "kind": "news",
-   "title": "Sharkey poänglös när Northeastern föll 0–3 mot Massachusetts",
-   "game": "Massachusetts 3–0 Northeastern",
-   "sum": "−1 i plus/minus, 4 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-05-Samuelsson-FerrisState",
-   "d": "2026-12-05",
-   "who": "William Samuelsson",
-   "kind": "news",
-   "title": "Samuelsson poänglös när Lake Superior State vann 3–2 mot Ferris State",
-   "game": "Ferris State 2–3 Lake Superior State",
-   "sum": "0 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-05-Fegaras-RIT",
-   "d": "2026-12-05",
-   "who": "George Fegaras",
-   "kind": "news",
-   "title": "Fegaras poänglös när Cornell vann 4–1 mot RIT",
-   "game": "Cornell 4–1 RIT",
-   "sum": "−1 i plus/minus, 6 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-10T00:30:00Z",
-   "opp": "Toronto Maple Leafs",
-   "s": "Toronto",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Gorzynski",
-   "club": "Prince Albert Raiders",
-   "t": "2026-12-10T01:00:00Z",
-   "opp": "Lethbridge Hurricanes",
-   "s": "Lethbridge",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Goos",
@@ -582,6 +506,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2026-12-17T01:00:00Z",
+   "opp": "Brandon Wheat Kings",
+   "s": "Brandon",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Cherepanov",
+   "club": "Kamloops Blazers",
+   "t": "2026-12-17T02:00:00Z",
+   "opp": "Medicine Hat Tigers",
+   "s": "Medicine Hat",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-18T01:00:00Z",
    "opp": "Edmonton Oilers",
@@ -626,37 +568,37 @@
  ],
  "top": [
   {
+   "t": "10 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/10-december-nattens-nyheter-dqkzyx",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "David Druid dök inte upp i Morgonpasset",
+   "sum": "Programledaren David Druid dök inte upp som planerat till morgonens sändning av Morgonpasset i P3.",
+   "url": "https://omni.se/david-druid-dok-inte-upp/a/JnJmx7",
+   "src": "Omni"
+  },
+  {
+   "t": "Väljarna: Centerpartiet sviker sina löften",
+   "sum": "Centerpartiets högergir i regeringsfrågan tycks ha kommit med ett pris. Enligt en ny mätning från Indikator Opinion anser över hälften av de egna väljarna att partiet sviker sina löften. – Siffrorna är väldigt illavarslande för Centerpartiet. Att så många väljare uppfattar att partiet sviker sina löften riskerar att skada förtroendet för både partiet och dess ledning, säger opinionschef Per Oleskog Tryggvason.",
+   "url": "https://www.svt.se/nyheter/inrikes/valjarna-centerpartiet-sviker-sina-loften",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "20-åring livshotande skadad efter olycka utanför Jönköping",
+   "sum": "Fyra personer har förts till sjukhus efter en olycka i Stigamo i Jönköpings län under onsdagskvällen, skriver Jönköpings-Posten.",
+   "url": "https://omni.se/20-aring-livshotande-skadad-efter-olycka-utanfor-jonkoping/a/OyQxnA",
+   "src": "Omni"
+  },
+  {
    "t": "Huovinen: Ryska påståendet om fronten stämmer inte",
    "sum": "Rysslands militär hävdar stora framgångar vid fronten och menar att man ockuperat över 8 000 km² bara i år. Men det stämmer inte, enligt överstelöjtnant Johan Huovinen. – Den troligaste förklaringen är att rapporteringen som generalstabschefen fått inte överensstämmer med verkligheten, säger han.",
    "url": "https://www.svt.se/nyheter/utrikes/huovinen-ryska-pastaendet-om-fronten-stammer-inte",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Topphemliga dokument gick i väg med helt vanlig post",
-   "sum": "Arkivföretaget Depona har av misstag skickat dokument belagda med försvarssekretess med vanlig post till Strålsäkerhetsmyndigheten, skriver Svenska Dagbladet.",
-   "url": "https://omni.se/topphemliga-dokument-gick-i-vag-med-helt-vanlig-post/a/0vKalg",
-   "src": "Omni"
-  },
-  {
-   "t": "Netanyahu förlorar makten – Eisenkot ska bilda regering",
-   "sum": "Gadi Eisenkot, partiledare för partiet Yashar, har meddelat den israeliska presidenten att han har samlat en koalition och kan bilda regering, uppger israeliska medier och AFP.",
-   "url": "https://www.svt.se/nyheter/utrikes/netanyahu-forlorar-makten-eisonkot-ska-bilda-regering",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Reportrar fick inte spela in förhöret med Andersson",
-   "sum": "Reportrar som var på plats för att bevaka rättegången mot Vilma Andersson förbjöds att spela in ljud från förhöret med den misstänkte Rönningemördaren, skriver Aftonbladet.",
-   "url": "https://omni.se/reportrar-fick-inte-spela-in-forhoret-med-andersson/a/3B9a3e",
-   "src": "Omni"
-  },
-  {
-   "t": "Analys: ”Haveri att Ebba Busch själv fick ta hand om gärningsmannen”",
-   "sum": "När nyblivna utrikesminister Ebba Busch (KD) drabbades av ett intrång i sitt hem fick hon själv fösa ut mannen – och leda polisen på rätt spår. Händelsen är en av flera incidenter där Säpos personskydd misslyckats och nu ökar pressen på myndigheten.",
-   "url": "https://www.svt.se/nyheter/inrikes/haveri-att-ebba-busch-sjalv-fick-ta-hand-om-garningsmannen",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-09T23:22+01:00",
+ "topUpdated": "2026-12-10T06:54+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -666,20 +608,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 29,
+     "gp": 30,
      "g": 4,
-     "a": 8,
-     "p": 12,
+     "a": 9,
+     "p": 13,
      "pm": 10
     }
    ],
    "last": {
-    "d": "2026-12-05",
+    "d": "2026-12-09",
     "lg": "NHL",
     "g": 0,
-    "a": 0,
-    "pm": -1,
-    "vs": "förlust 3–6 mot Boston"
+    "a": 1,
+    "pm": 0,
+    "vs": "förlust 1–7 mot New Jersey"
    }
   },
   {
