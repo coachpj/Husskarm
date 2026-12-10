@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:36:39+01:00",
+ "updated": "2026-12-10T22:27:50+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -568,21 +568,27 @@
  ],
  "top": [
   {
-   "t": "Cowboyboots och färgglada klänningar under årets Nobelkväll",
-   "sum": "Drottningen i chockrosa, litteraturpristagarens röda cowboyboots och en bankettmeny med krabba och gräddglass – det är några av detaljerna som sätter färg på årets Nobelkväll i Stockholm. Följ med i händelserna här och på SVT Play.",
-   "url": "https://www.svt.se/nyheter/inrikes/nobelceremonin-har-inletts-pristagarna-samlas-i-konserthuset",
+   "t": "Arena i Trondheim står i brand",
+   "sum": "En kraftig brand härjar i den norska arenan Trondheim Spektrum, rapporterar NRK. Delar av byggnaden har kollapsat och räddningstjänsten arbetar med att hindra branden från att sprida sig.",
+   "url": "https://www.svt.se/nyheter/utrikes/arena-i-trondheim-star-i-brand",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Har du koll på ekonominyheterna?",
-   "sum": "Vad vill småföretagarna bakom elupproret? Hur gick snusstriden i EU? Och vem är Pablo?",
-   "url": "https://omni.se/har-du-koll-pa-ekonominyheterna/a/oMAgGW",
+   "t": "Ny regering i Israel – Gadi Eisenkot tar makten från Benjamin Netanyahu",
+   "sum": "Israels parlament knesset har valt en ny regering. Benjamin Netanyahu förlorar makten, och mittenpolitikern Gadi Eisenkot blir ny premiärminister.",
+   "url": "https://omni.se/ny-regering-i-israel/a/536291",
    "src": "Omni"
   },
   {
-   "t": "Guide: Allt om Nobel 2026",
-   "sum": "Pristagarna, tv-tiderna och hemlighetsmakeriet. Här är allt du behöver veta om Nobelfesten 2026. Guiden om ”festernas fest” uppdateras löpande.",
-   "url": "https://www.svt.se/nyheter/inrikes/guide-allt-om-nobel-2026",
+   "t": "Så tillagas Nobelmiddagen 2026",
+   "sum": "Nobelfesten är en av världens mest prestigefulla och omskrivna middagar. I år har menyn tagits fram av kocken Jacob Holmström och konditorn Frida Bäcke. SVT fick följa med bakom kulisserna för att se hur den spektakulära middagen blir till.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-tillagas-nobelmiddagen-2026",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Cowboyboots och färgglada klänningar under årets Nobelkväll",
+   "sum": "Drottningen i chockrosa, litteraturpristagarens röda cowboyboots och en bankettmeny med krabba och gräddglass – det är några av detaljerna som sätter färg på årets Nobelkväll i Stockholm. Följ med i händelserna här och på SVT Play.",
+   "url": "https://www.svt.se/nyheter/inrikes/nobelceremonin-har-inletts-pristagarna-samlas-i-konserthuset",
    "src": "SVT Nyheter"
   },
   {
@@ -590,15 +596,9 @@
    "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
    "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Åkesson dissar festen igen – väljer Mjällby i stället",
-   "sum": "SD-ledaren Jimmie Åkesson deltar inte i Nobelfesten, trots att han är välkommen sedan 2023. Han ska göra någonting helt annat.",
-   "url": "https://omni.se/akesson-dissar-festen-igen-valjer-mjallby-i-stallet/a/qOA5e1",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-10T20:36+01:00",
+ "topUpdated": "2026-12-10T22:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
