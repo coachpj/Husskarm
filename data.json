@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:50:20+01:00",
+ "updated": "2026-12-11T08:57:03+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -537,16 +537,22 @@
  ],
  "top": [
   {
-   "t": "11 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/11-december-nattens-nyheter-hwfq68",
+   "t": "Saab tar stororder från BAE Systems",
+   "sum": "Försvarskoncernen Saab har tagit en order värd 2,9 miljarder kronor på siktes- och eldledningssystemet UTAAS. Beställare är BAE Systems, som ska använda systemet i stridsfordon 90 (CV90).",
+   "url": "https://www.svt.se/nyheter/utrikes/saab-tar-stororder-fran-bae-systems",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Källor: Andersson avgår sannolikt inom ett halvår",
-   "sum": "Socialdemokraternas partiledare Magdalena Andersson avgår troligtvis inom det närmaste halvåret, uppger partikällor för SvD. Även partistrategerna i hennes innersta krets ligger risigt till, enligt källorna.",
-   "url": "https://omni.se/kallor-andersson-avgar-sannolikt-inom-ett-halvar/a/ARloyn",
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Magdalena Andersson väntas avgå som S-ledare inom ett halvår och även partistrategerna i hennes innersta krets ligger risigt till, uppger källor för SvD.",
+   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/dJlX2X",
    "src": "Omni"
+  },
+  {
+   "t": "Tre saker som kan förändras i Gaza efter israeliska valet",
+   "sum": "Israels nya regering väntas inte ändra politiken i Gaza i grunden. Men den kan fatta beslut om bland annat militär närvaro, internationella styrkor och återuppbyggnad – som kan få betydelse för palestinierna. Här är tre saker som kan förändras.",
+   "url": "https://www.svt.se/nyheter/utrikes/tre-saker-som-kan-forandras-i-gaza-efter-israeliska-valet",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Cowboyboots och krabbtaska under årets Nobelkväll",
@@ -555,19 +561,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ny regering i Israel – Eisenkot tar över från Netanyahu",
-   "sum": "Benjamin Netanyahu avsätts från makten i Israel. Gadi Eisenkot blir ny premiärminister efter en stökig omröstning i Knesset. – Det är ett väldigt tungt ansvar, säger han.",
-   "url": "https://www.svt.se/nyheter/utrikes/ny-regering-i-israel-eisenkot-tar-over-fran-netanhayu",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ekonomipristagaren: Därför kan AI göra dina bolån dyrare",
-   "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
-   "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
-   "src": "SVT Nyheter"
+   "t": "Trump och Eisenkot har talat: ”Trevlig kille”",
+   "sum": "Inte långt efter att Gadi Eisenkot valts till Israels nye premiärminister talade han med USA:s president Donald Trump, rapporterar Axios.",
+   "url": "https://omni.se/trump-och-eisenkot-har-talat-trevlig-kille/a/4E19jE",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-11T06:50+01:00",
+ "topUpdated": "2026-12-11T08:57+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
