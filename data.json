@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:42:01+01:00",
+ "updated": "2026-12-11T20:32:39+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -509,6 +509,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-18T18:00:00Z",
+   "opp": "MoDo Hockey",
+   "s": "MoDo",
+   "home": false
+  },
+  {
    "team": "texas",
    "t": "2026-12-19T01:00:00Z",
    "opp": "Chicago Wolves",
@@ -552,16 +561,16 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Sverige ställs mot USA och Irland i fotbolls-VM 2027",
-   "sum": "Sverige ställs mot USA, Irland och Filippinerna i gruppen i damernas fotbolls-VM 2027. Det står klart i samband med fredagens lottning inför mästerskapet i Brasilien.",
-   "url": "https://omni.se/sverige-stalls-mot-usa-i-fotbolls-vm-2027/a/7PKbb8",
-   "src": "Omni"
-  },
-  {
    "t": "Vad minns du av politikveckan?",
    "sum": "Vem ringde Ebba Busch till? Varför bad Carl-Oskar Bohlin om ursäkt? Och vad gjorde Jimmie Åkesson när Nobelfesten pågick?",
    "url": "https://omni.se/vad-minns-du-av-politikveckan/a/WmOn62",
    "src": "Omni"
+  },
+  {
+   "t": "Svensk gripen i Thailand – misstänkt människohandel",
+   "sum": "En 21-årig svensk har gripits i Hua Hin i Thailand, bekräftar rikspolischef Petra Lundh för SVT. Mannen har varit internationellt efterlyst för människohandel, grov misshandel och synnerligen grov misshandel. Gripandet ingår i utredningen om en Onlyfans-verksamhet i Spanien. – Vi breddar nu arbetssättet när det gäller vårt internationella samarbete, så det inte bara gäller gängkriminalitet utan även annan brottslighet, säger Petra Lundh.",
+   "url": "https://www.svt.se/nyheter/utrikes/svensk-gripen-i-thailand-misstankt-for-manniskohandel",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Ukrainsk general dödad i bilbomb i Kyjiv",
@@ -570,13 +579,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Trump: Putin har gått med på vapenvila över nyår",
-   "sum": "Vladimir Putin har gått med på en vapenvila i Ukraina över nyår. Det påstår USA:s president Donald Trump i ett uttalande på Truth Social.",
-   "url": "https://omni.se/trump-vapenvila-i-ukraina-over-nyar/a/WmOnEr",
+   "t": "Gustavsson gillar gruppen: Skitkul, tufft och spännande",
+   "sum": "Det ska bli ”skitkul” att möta USA i fotbolls-VM, säger damlandslagets förbundskapten Tony Gustavsson till TT efter fredagskvällens lottning.",
+   "url": "https://omni.se/gustavsson-gillar-gruppen-skitkul-tufft-och-spannande/a/vkA4AL",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-11T18:42+01:00",
+ "topUpdated": "2026-12-11T20:32+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
