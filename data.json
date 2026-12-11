@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:34+01:00",
+ "updated": "2026-12-11T18:42:01+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -500,6 +500,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-18T16:30:00Z",
+   "opp": "Lukko",
+   "s": "Lukko",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2026-12-19T01:00:00Z",
    "opp": "Chicago Wolves",
@@ -537,21 +546,21 @@
  ],
  "top": [
   {
-   "t": "Så påverkas Sverige av de höga elpriserna",
-   "sum": "Skenande elpriser i framför allt södra Sverige slår hårt mot både privatpersoner och företagare och har blivit en hett omdebatterad politisk fråga. Följ SVT:s direktrapportering om utvecklingen här.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
+   "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
+   "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Sverige ställs mot USA och Irland i fotbolls-VM 2027",
+   "sum": "Sverige ställs mot USA, Irland och Filippinerna i gruppen i damernas fotbolls-VM 2027. Det står klart i samband med fredagens lottning inför mästerskapet i Brasilien.",
+   "url": "https://omni.se/sverige-stalls-mot-usa-i-fotbolls-vm-2027/a/7PKbb8",
+   "src": "Omni"
   },
   {
    "t": "Vad minns du av politikveckan?",
    "sum": "Vem ringde Ebba Busch till? Varför bad Carl-Oskar Bohlin om ursäkt? Och vad gjorde Jimmie Åkesson när Nobelfesten pågick?",
    "url": "https://omni.se/vad-minns-du-av-politikveckan/a/WmOn62",
-   "src": "Omni"
-  },
-  {
-   "t": "Sture Bergwall har dött – blev 76 år gammal",
-   "sum": "Sture Bergwall, som tidigare var känd som Thomas Quick, har dött. Det uppger familjen för TT.",
-   "url": "https://omni.se/sture-bergwall-ar-dod/a/ezKARM",
    "src": "Omni"
   },
   {
@@ -561,13 +570,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Kommer inte tillbaka till läget innan 2022",
-   "sum": "2022 och 2026 är de mest extrema åren någonsin vad gäller elpriserna. Det säger energimarknadsanalytikern Christian Holtz till DN.",
-   "url": "https://omni.se/expert-kommer-inte-tillbaka-till-laget-innan-2022/a/4E1y0R",
+   "t": "Trump: Putin har gått med på vapenvila över nyår",
+   "sum": "Vladimir Putin har gått med på en vapenvila i Ukraina över nyår. Det påstår USA:s president Donald Trump i ett uttalande på Truth Social.",
+   "url": "https://omni.se/trump-vapenvila-i-ukraina-over-nyar/a/WmOnEr",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-11T16:45+01:00",
+ "topUpdated": "2026-12-11T18:42+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
