@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:33:22+01:00",
+ "updated": "2026-12-11T06:50:20+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -244,46 +244,6 @@
    "title": "Fegaras 0+1 när Cornell vann 6–1 mot Holy Cross",
    "game": "Cornell 6–1 Holy Cross",
    "sum": "+3 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-06-Schmidt-1023393",
-   "d": "2026-12-06",
-   "who": "Cameron Schmidt",
-   "kind": "hl",
-   "title": "Schmidt 1+1 när Victoria föll 4–5 efter förlängning mot Seattle",
-   "game": "Seattle Thunderbirds 5–4 Victoria Royals",
-   "sum": "+1 i plus/minus, 6 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-06-Brown-29280",
-   "d": "2026-12-06",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 2+0 när London föll 3–4 efter straffar mot Guelph",
-   "game": "London Knights 3–4 Guelph Storm",
-   "sum": "+2 i plus/minus, 7 skott, 2 utvisningsminuter.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-06-Gorzynski-1023390",
-   "d": "2026-12-06",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 1+1 när Prince Albert vann 6–3 mot Edmonton",
-   "game": "Edmonton Oil Kings 3–6 Prince Albert Raiders",
-   "sum": "+1 i plus/minus, 2 skott, 2 utvisningsminuter.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-06-Vaněček-1023391",
-   "d": "2026-12-06",
-   "who": "Jakub Vaněček",
-   "kind": "news",
-   "title": "Vaněček poänglös när Tri-City vann 6–3 mot Everett",
-   "game": "Everett Silvertips 3–6 Tri-City Americans",
-   "sum": "+1 i plus/minus, 2 skott.",
    "auto": true
   }
  ],
@@ -531,6 +491,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Schmidt",
+   "club": "Victoria Royals",
+   "t": "2026-12-18T03:05:00Z",
+   "opp": "Vancouver Giants",
+   "s": "Vancouver",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2026-12-19T01:00:00Z",
    "opp": "Chicago Wolves",
@@ -568,16 +537,22 @@
  ],
  "top": [
   {
-   "t": "Arena i Trondheim står i brand",
-   "sum": "En kraftig brand härjar i den norska arenan Trondheim Spektrum, rapporterar NRK. Delar av byggnaden har kollapsat och räddningstjänsten arbetar med att hindra branden från att sprida sig.",
-   "url": "https://www.svt.se/nyheter/utrikes/arena-i-trondheim-star-i-brand",
+   "t": "11 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/11-december-nattens-nyheter-hwfq68",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Hans utmaning blir att sitta kvar",
-   "sum": "Maktskiftet i Israel lär inte leda till en politisk helomvändning, särskilt inte i de stora frågorna om Palestina och Iran, skriver TV4 Nyheternas utrikeskommentator Terese Cristiansson.",
-   "url": "https://omni.se/analyser-hans-utmaning-blir-att-sitta-kvar/a/kMR78j",
+   "t": "Källor: Andersson avgår sannolikt inom ett halvår",
+   "sum": "Socialdemokraternas partiledare Magdalena Andersson avgår troligtvis inom det närmaste halvåret, uppger partikällor för SvD. Även partistrategerna i hennes innersta krets ligger risigt till, enligt källorna.",
+   "url": "https://omni.se/kallor-andersson-avgar-sannolikt-inom-ett-halvar/a/ARloyn",
    "src": "Omni"
+  },
+  {
+   "t": "Cowboyboots och krabbtaska under årets Nobelkväll",
+   "sum": "Drottningen i chockrosa, litteraturpristagarens röda cowboyboots och en bankettmeny med krabba och gräddglass – det var bara några av detaljerna som satte färg på årets Nobelkväll i Stockholm.",
+   "url": "https://www.svt.se/nyheter/inrikes/nobelceremonin-har-inletts-pristagarna-samlas-i-konserthuset",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Ny regering i Israel – Eisenkot tar över från Netanyahu",
@@ -586,19 +561,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Cowboyboots och färgglada klänningar under årets Nobelkväll",
-   "sum": "Drottningen i chockrosa, litteraturpristagarens röda cowboyboots och en bankettmeny med krabba och gräddglass – det var bara några av detaljerna som satte färg på årets Nobelkväll i Stockholm.",
-   "url": "https://www.svt.se/nyheter/inrikes/nobelceremonin-har-inletts-pristagarna-samlas-i-konserthuset",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Så tillagas Nobelmiddagen 2026",
-   "sum": "Nobelfesten är en av världens mest prestigefulla och omskrivna middagar. I år har menyn tagits fram av kocken Jacob Holmström och konditorn Frida Bäcke. SVT fick följa med bakom kulisserna för att se hur den spektakulära middagen blir till.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-tillagas-nobelmiddagen-2026",
+   "t": "Ekonomipristagaren: Därför kan AI göra dina bolån dyrare",
+   "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
+   "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-11T00:33+01:00",
+ "topUpdated": "2026-12-11T06:50+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -632,11 +601,11 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 10,
+     "gp": 11,
      "g": 4,
-     "a": 6,
-     "p": 10,
-     "pm": 4
+     "a": 7,
+     "p": 11,
+     "pm": 5
     },
     {
      "lg": "AHL",
@@ -649,12 +618,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-08",
+    "d": "2026-12-10",
     "lg": "NHL",
     "g": 0,
-    "a": 0,
-    "pm": 0,
-    "vs": "förlust 1–6 mot Ottawa"
+    "a": 1,
+    "pm": 1,
+    "vs": "vinst 4–3 efter förl. mot Montréal"
    }
   },
   {
