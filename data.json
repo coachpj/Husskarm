@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:19:11+01:00",
+ "updated": "2026-12-12T00:18:17+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -556,21 +556,21 @@
  ],
  "top": [
   {
-   "t": "Minst en död efter skjutning vid moské i Milwaukee",
-   "sum": "Minst en har dödats och en skadats under en skjutning vid ett muslimskt center i den amerikanska staden Milwaukee, rapporterar ABC News.",
-   "url": "https://www.svt.se/nyheter/utrikes/polisingripande-vid-skjutning-i-milwaukee",
+   "t": "Världens äldsta person har dött – blev 117 år",
+   "sum": "Ethel Caterham har somnat in vid en ålder av 117 år och 111 dagar, rapporterar The Guardian.",
+   "url": "https://www.svt.se/nyheter/utrikes/varldens-aldsta-person-har-dott-blev-117-ar",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Psykolog: Underpresterade i test för att slippa fängelse",
-   "sum": "Psykologen som undersökte Vilma Andersson under den rättspsykiatriska undersökningen bedömer att han i ett kognitivt test underpresterade med flit. Det rapporterar Expressen.",
-   "url": "https://omni.se/psykolog-underpresterade-i-test-for-att-slippa-fangelse/a/dJlxRJ",
+   "t": "19-årig man misstänks för moskédådet – bar hakkors och direktsände skjutningen",
+   "sum": "Den person som öppnade eld vid en moské i Milwaukee och dödade en person och skadade ytterligare en är en 19-årig man, enligt amerikanska medier.",
+   "url": "https://omni.se/19-arig-man-misstanks-for-moskedadet-bar-hakkors-och-direktsande-skjutningen/a/8P6rXG",
    "src": "Omni"
   },
   {
-   "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
-   "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
+   "t": "Elexperten: Så kan politiken agera för att sänka priserna",
+   "sum": "Elpriserna rusar och kraven ökar på regeringen att agera. Energimarknadsanalytikern Christian Holtzser ser tre möjliga åtgärder på kort sikt: elstöd, energieffektivisering och en översyn av elskatten. – I det akuta läget är ett elstöd kanske mer välriktat, säger Holtz.",
+   "url": "https://www.svt.se/nyheter/inrikes/elexperten-sa-kan-politiken-agera-for-att-sanka-priserna",
    "src": "SVT Nyheter"
   },
   {
@@ -578,9 +578,15 @@
    "sum": "Att Ryssland verkar ha lyckats döda flera högt uppsatta ukrainska militärer med en bilbomb i centrala Kyjiv är ett bakslag för Ukraina. Det säger Roger Djupsjö, major vid Försvarshögskolan, till TV4 Nyheterna.",
    "url": "https://omni.se/experten-bilbomben-ar-ett-misslyckande-for-ukraina/a/lMEpno",
    "src": "Omni"
+  },
+  {
+   "t": "Psykolog: Underpresterade i test för att slippa fängelse",
+   "sum": "Psykologen som undersökte Vilma Andersson under den rättspsykiatriska undersökningen bedömer att han i ett kognitivt test underpresterade med flit. Det rapporterar Expressen.",
+   "url": "https://omni.se/psykolog-underpresterade-i-test-for-att-slippa-fangelse/a/dJlxRJ",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-11T22:19+01:00",
+ "topUpdated": "2026-12-12T00:18+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -655,12 +661,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-05",
+    "d": "2026-12-11",
     "lg": "AHL",
     "g": 0,
-    "a": 1,
-    "pm": 2,
-    "vs": "förlust 2–3 mot Hamilton"
+    "a": 0,
+    "pm": 0,
+    "vs": "förlust 0–0 mot Utica"
    }
   },
   {
