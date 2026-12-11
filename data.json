@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:43:54+01:00",
+ "updated": "2026-12-11T14:49:22+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -537,10 +537,16 @@
  ],
  "top": [
   {
-   "t": "Minimiskatt på vitt snus i EU",
-   "sum": "Det vita snuset får en minimiskatt i EU på nästan noll – men bara tills vidare. En ny snusstrid väntar inom ett år.",
-   "url": "https://www.svt.se/nyheter/utrikes/minimiskatt-pa-vitt-snus-i-eu",
+   "t": "Så påverkas Sverige av de höga elpriserna",
+   "sum": "14.10 sänder SVT live med anledning av de skenande elpriserna i stora delar av landet. I sändningen medverkar bland andra Christian Holtz, analytiker och delägare på Polite Energy, och Henrik Torehammar, politisk kommentator på Svenska Dagbladet.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Volvo Cars kallar anställda till krismöte på måndag",
+   "sum": "Volvo Cars vd Håkan Samuelsson har skickat ett krismejl till de anställda och kallar till ett krismöte på måndag, rapporterar Göteborgs-Posten.",
+   "url": "https://omni.se/volvo-cars-kallar-till-krismote-pa-mandag/a/4E1y36",
+   "src": "Omni"
   },
   {
    "t": "Busch kritiserar Säpo: ”Ohållbar situation”",
@@ -549,25 +555,19 @@
    "src": "Omni"
   },
   {
-   "t": "Expert dömer ut rysk karta: ”De bombar på fel ställen”",
-   "sum": "Rysslands generalstabschef Valerij Gerasimov visade i veckan upp en karta för president Vladimir Putin och hävdade att ryska styrkor är på väg att storma den ukrainska staden Zaporizjzja. Men frontlinjen ligger i själva verket ett par mil från staden, säger militärexperten Joakim Paasikivi till TV4 Nyheterna.",
-   "url": "https://omni.se/expert-domer-ut-rysk-karta-de-bombar-pa-fel-stallen/a/KLyokG",
+   "t": "Huovinen: Ryska påståendet om fronten stämmer inte",
+   "sum": "Rysslands militär hävdar stora framgångar vid fronten och menar att man ockuperat över 8 000 km² bara i år. Men det stämmer inte, enligt överstelöjtnant Johan Huovinen. – Den troligaste förklaringen är att rapporteringen som generalstabschefen fått inte överensstämmer med verkligheten, säger han.",
+   "url": "https://www.svt.se/nyheter/utrikes/huovinen-ryska-pastaendet-om-fronten-stammer-inte",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Första julprognosen: Det kan bli vitt i hela landet",
+   "sum": "Det ser ut som att vi kan få en vit jul i hela landet. Snön kan nå hela vägen ner till Skåne precis lagom till julen, säger Ulrika Elvgren, meteorolog på TV4.",
+   "url": "https://omni.se/forsta-julprognosen-vitt-i-hela-landet/a/g3W5wL",
    "src": "Omni"
-  },
-  {
-   "t": "Andersson ställer krav på Kristersson: ”En vecka på sig”",
-   "sum": "De skenande elpriserna har fått Socialdemokraternas partiledare Magdalena Andersson att sätta press på regeringen. Hon ställer nu flera krav på Ulf Kristerssons regering i ett inlägg på Instagram. ”Senast nästa fredag, före jul, ska regeringen ge besked om ett krispaket med åtgärderna”, står bland annat att läsa i inlägget.",
-   "url": "https://www.svt.se/nyheter/inrikes/andersson-staller-krav-pa-kristersson-en-vecka-pa-sig",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ekonomipristagaren: Därför kan AI göra dina bolån dyrare",
-   "sum": "Ekonomipristagaren Michael Woodford spår att de massiva investeringarna i AI kan leda till ett högre ränteläge framöver.",
-   "url": "https://www.svt.se/nyheter/ekonomi/ekonomipristagaren-darfor-kan-ai-gora-dina-bolan-dyrare",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-11T12:43+01:00",
+ "topUpdated": "2026-12-11T14:49+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
