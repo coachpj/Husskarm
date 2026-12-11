@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:57:03+01:00",
+ "updated": "2026-12-11T10:56:55+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -537,15 +537,27 @@
  ],
  "top": [
   {
-   "t": "Saab tar stororder från BAE Systems",
-   "sum": "Försvarskoncernen Saab har tagit en order värd 2,9 miljarder kronor på siktes- och eldledningssystemet UTAAS. Beställare är BAE Systems, som ska använda systemet i stridsfordon 90 (CV90).",
-   "url": "https://www.svt.se/nyheter/utrikes/saab-tar-stororder-fran-bae-systems",
+   "t": "Uppgifter: Säpo och Ebba Busch i möten – efter intrånget",
+   "sum": "Säpo har fått skarp kritik efter intrånget hos Ebba Busch. Enligt SVT:s uppgifter har utrikesministern och Säpo haft möten om händelsen i veckan. Den misstänkte mannen ska ha stoppats i sin bil efter att en polis mött honom på vägen.",
+   "url": "https://www.svt.se/nyheter/inrikes/uppgifter-sapo-och-ebba-busch-i-moten-efter-intranget",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "Magdalena Andersson väntas avgå som S-ledare inom ett halvår och även partistrategerna i hennes innersta krets ligger risigt till, uppger källor för SvD.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/dJlX2X",
+   "t": "Andersson kräver elkrispaket inom en vecka",
+   "sum": "S-ledaren Magdalena Andersson kräver att Ulf Kristersson (M) betalar tillbaka flaskhalsintäkterna och slopar höjningen av elskatten som finns med i regeringens budget. Det rapporterar Expressen.",
+   "url": "https://omni.se/andersson-kraver-elkrispaket-inom-en-vecka/a/Vxq0x3",
+   "src": "Omni"
+  },
+  {
+   "t": "Stor passläcka – kronprinsessan uppges drabbad",
+   "sum": "Migrationssystem i sex länder har haft kritiska svagheter. Bilder på pass tillhörande världsledare, toppchefer, kändisar och kungligheter ligger nu ute på nätet. Kronprinsessan Victoria uppges finnas bland de drabbade.",
+   "url": "https://www.svt.se/nyheter/utrikes/stor-passlacka-kronprinsessan-uppges-drabbad",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Bohlin om elpriserna: ”Omöjliga att tolerera”",
+   "sum": "Energiminister Carl-Oskar Bohlin (M) skriver i ett långt inlägg på X att situationen på elmarknaden är resultatet av ”ackumulerade politiska missgrepp av en kaliber som bara har ett fåtal motsvarigheter” som är ”omöjliga att tolerera”.",
+   "url": "https://omni.se/bohlin-om-elpriserna-omojliga-att-tolerera/a/dJlXxJ",
    "src": "Omni"
   },
   {
@@ -553,21 +565,9 @@
    "sum": "Israels nya regering väntas inte ändra politiken i Gaza i grunden. Men den kan fatta beslut om bland annat militär närvaro, internationella styrkor och återuppbyggnad – som kan få betydelse för palestinierna. Här är tre saker som kan förändras.",
    "url": "https://www.svt.se/nyheter/utrikes/tre-saker-som-kan-forandras-i-gaza-efter-israeliska-valet",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Cowboyboots och krabbtaska under årets Nobelkväll",
-   "sum": "Drottningen i chockrosa, litteraturpristagarens röda cowboyboots och en bankettmeny med krabba och gräddglass – det var bara några av detaljerna som satte färg på årets Nobelkväll i Stockholm.",
-   "url": "https://www.svt.se/nyheter/inrikes/nobelceremonin-har-inletts-pristagarna-samlas-i-konserthuset",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Trump och Eisenkot har talat: ”Trevlig kille”",
-   "sum": "Inte långt efter att Gadi Eisenkot valts till Israels nye premiärminister talade han med USA:s president Donald Trump, rapporterar Axios.",
-   "url": "https://omni.se/trump-och-eisenkot-har-talat-trevlig-kille/a/4E19jE",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-11T08:57+01:00",
+ "topUpdated": "2026-12-11T10:56+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
