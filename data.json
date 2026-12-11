@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:32:39+01:00",
+ "updated": "2026-12-11T22:19:11+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -30,8 +30,8 @@
    "lg": "OHL",
    "dr": "2026 R5 #155",
    "s": "25 GP · 11 M · 21 A · 32 P · +8",
-   "l5": "5+0=5",
-   "l5p": 5,
+   "l5": "4+0=4",
+   "l5p": 4,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "27 GP · 14 M · 12 A · 26 P · +5",
-   "l5": "5+3=8",
-   "l5p": 8,
+   "l5": "5+2=7",
+   "l5p": 7,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -52,8 +52,8 @@
    "lg": "WHL",
    "dr": "2026 R7 #219",
    "s": "26 GP · 3 M · 10 A · 13 P · +9",
-   "l5": "0+4=4",
-   "l5p": 4,
+   "l5": "0+2=2",
+   "l5p": 2,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -117,15 +117,15 @@
    "team": "BIK Karlskoga",
    "lg": "HockeyAllsvenskan",
    "dr": "2025 R5 #158",
-   "s": "11 GP · 5-6 · 3.08 GAA · .883",
+   "s": "12 GP · 6-6 · 2.99 GAA · .885",
    "l5": "",
    "l5p": -1,
    "note": "Utlånad från Färjestad hela säsongen. Startade sju matcher när Olof Lindbom var skadad. Lindbom kom tillbaka 30 okt, men Goos stod när BIK slog serieledande AIK 3–2 efter förlängning 13 nov. JVM-guld 2026 som tredjemålvakt.",
    "raw": {
-    "gpi": 11,
-    "svs": 250,
-    "ga": 33,
-    "w": 5,
+    "gpi": 12,
+    "svs": 269,
+    "ga": 35,
+    "w": 6,
     "l": 6
    }
   },
@@ -197,6 +197,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-11-Goos-AlmtunaIS",
+   "d": "2026-12-11",
+   "who": "Måns Goos",
+   "kind": "hl",
+   "title": "Goos stod när Karlskoga vann 4–2 mot Almtuna",
+   "game": "BIK Karlskoga 4–2 Almtuna IS",
+   "sum": "19 räddningar, 2 insläppta mål.",
+   "auto": true
+  },
+  {
    "id": "2026-12-09-Joki-2701520",
    "d": "2026-12-09",
    "who": "Atte Joki",
@@ -248,15 +258,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-11T18:00:00Z",
-   "opp": "Almtuna IS",
-   "s": "Almtuna",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -555,37 +556,31 @@
  ],
  "top": [
   {
+   "t": "Minst en död efter skjutning vid moské i Milwaukee",
+   "sum": "Minst en har dödats och en skadats under en skjutning vid ett muslimskt center i den amerikanska staden Milwaukee, rapporterar ABC News.",
+   "url": "https://www.svt.se/nyheter/utrikes/polisingripande-vid-skjutning-i-milwaukee",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Psykolog: Underpresterade i test för att slippa fängelse",
+   "sum": "Psykologen som undersökte Vilma Andersson under den rättspsykiatriska undersökningen bedömer att han i ett kognitivt test underpresterade med flit. Det rapporterar Expressen.",
+   "url": "https://omni.se/psykolog-underpresterade-i-test-for-att-slippa-fangelse/a/dJlxRJ",
+   "src": "Omni"
+  },
+  {
    "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
    "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
    "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Vad minns du av politikveckan?",
-   "sum": "Vem ringde Ebba Busch till? Varför bad Carl-Oskar Bohlin om ursäkt? Och vad gjorde Jimmie Åkesson när Nobelfesten pågick?",
-   "url": "https://omni.se/vad-minns-du-av-politikveckan/a/WmOn62",
-   "src": "Omni"
-  },
-  {
-   "t": "Svensk gripen i Thailand – misstänkt människohandel",
-   "sum": "En 21-årig svensk har gripits i Hua Hin i Thailand, bekräftar rikspolischef Petra Lundh för SVT. Mannen har varit internationellt efterlyst för människohandel, grov misshandel och synnerligen grov misshandel. Gripandet ingår i utredningen om en Onlyfans-verksamhet i Spanien. – Vi breddar nu arbetssättet när det gäller vårt internationella samarbete, så det inte bara gäller gängkriminalitet utan även annan brottslighet, säger Petra Lundh.",
-   "url": "https://www.svt.se/nyheter/utrikes/svensk-gripen-i-thailand-misstankt-for-manniskohandel",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ukrainsk general dödad i bilbomb i Kyjiv",
-   "sum": "Fyra personer har dödats och en skadats i en bilbomb i centrala Kyjiv. En ukrainsk general ska vara en av de dödade, rapporterar BBC och hänvisar till militära källor. – Ukrainska myndigheter utreder händelsen som misstänkt terrorbrott, säger SVT:s Ukrainakorrespondent Rebecca Haimi, på plats vid explosionen.",
-   "url": "https://www.svt.se/nyheter/utrikes/ukrainsk-general-dodad-i-bilbomb-i-kyjiv",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Gustavsson gillar gruppen: Skitkul, tufft och spännande",
-   "sum": "Det ska bli ”skitkul” att möta USA i fotbolls-VM, säger damlandslagets förbundskapten Tony Gustavsson till TT efter fredagskvällens lottning.",
-   "url": "https://omni.se/gustavsson-gillar-gruppen-skitkul-tufft-och-spannande/a/vkA4AL",
+   "t": "Experten: Bilbomben är ett misslyckande för Ukraina",
+   "sum": "Att Ryssland verkar ha lyckats döda flera högt uppsatta ukrainska militärer med en bilbomb i centrala Kyjiv är ett bakslag för Ukraina. Det säger Roger Djupsjö, major vid Försvarshögskolan, till TV4 Nyheterna.",
+   "url": "https://omni.se/experten-bilbomben-ar-ett-misslyckande-for-ukraina/a/lMEpno",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-11T20:32+01:00",
+ "topUpdated": "2026-12-11T22:19+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
