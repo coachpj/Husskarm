@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:33:59+01:00",
+ "updated": "2026-12-12T17:17:50+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -572,6 +572,24 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-19T15:00:00Z",
+   "opp": "HPK",
+   "s": "HPK",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Wilde Larsen",
+   "club": "Linköping HC J20",
+   "t": "2026-12-19T15:00:00Z",
+   "opp": "Rögle BK J20",
+   "s": "Rögle",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-20T00:00:00Z",
    "opp": "Winnipeg Jets",
@@ -602,15 +620,15 @@
  ],
  "top": [
   {
-   "t": "Belgiens regering faller –  budgetförhandlingarna  kollapsade",
-   "sum": "Belgiens premiärminister Bart De ​Wever avgår, rapporterar Reuters. Det efter att de flera månader långa budgetförhandlingarna för nästa år har fallit samman.",
-   "url": "https://www.svt.se/nyheter/utrikes/belgiens-premiarminister-avgar-efter-kollapsade-budgetforhandlingar",
+   "t": "Över 50 uppges döda i attack i Jemen",
+   "sum": "Över 50 personer har dödats i ett flyganfall mot ett fängelse i Jemens huvudstad Sanaa, uppger den Iranstödda huthirörelsen i landet.",
+   "url": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Explosioner förbryllar: ”Borde vara helt säkert”",
-   "sum": "Mycket är fortfarande oklart efter de förödande explosionerna på en spängämnesfabrik utanför Serbiens huvudstad Belgrad. Händelserna ska nu utredas grundligt.",
-   "url": "https://omni.se/explosioner-forbryllar-borde-vara-helt-sakert/a/R19P9a",
+   "t": "Vilka stod för veckans citat?",
+   "sum": "Vad är det GW Persson kallar magplask? Vem varnar för en svår vinter? Och varför är Stockholmspolitiker så stolta?",
+   "url": "https://omni.se/vilka-stod-for-veckans-citat/a/vkA0wB",
    "src": "Omni"
   },
   {
@@ -620,19 +638,19 @@
    "src": "SVT Nyheter"
   },
   {
+   "t": "Explosioner förbryllar: ”Borde vara helt säkert”",
+   "sum": "Mycket är fortfarande oklart efter de förödande explosionerna på en spängämnesfabrik utanför Serbiens huvudstad Belgrad. Händelserna ska nu utredas grundligt.",
+   "url": "https://omni.se/explosioner-forbryllar-borde-vara-helt-sakert/a/R19P9a",
+   "src": "Omni"
+  },
+  {
    "t": "Enorm förödelse efter skräckmorgonen: ”Allt sprack”",
    "sum": "Förödelsen i serbiska Baric är enorm efter nattens explosioner. Vid 03.30-tiden väcktes invånarna av en rad dånande smällar och kraftiga skakningar.",
    "url": "https://omni.se/vittnet-om-skrackmorgonen-var-hemskt-allt-sprack/a/pMAozV",
    "src": "Omni"
-  },
-  {
-   "t": "Separatistledaren Puigdemont tillbaka på spansk mark",
-   "sum": "Den katalanske separatistledaren Carles Puigdemont har återvänt till Spanien efter nio år i exil, rapporterar spanska medier.",
-   "url": "https://omni.se/separatistledaren-puigdemont-tillbaka-pa-spansk-mark/a/r8g0W3",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T15:33+01:00",
+ "topUpdated": "2026-12-12T17:17+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
