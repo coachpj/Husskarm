@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:18:17+01:00",
+ "updated": "2026-12-12T06:39:16+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,7 +7,7 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "21 GP · 15 M · 17 A · 32 P · −3",
+   "s": "22 GP · 15 M · 17 A · 32 P · −3",
    "l5": "2+4=6",
    "l5p": 6,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
@@ -18,7 +18,7 @@
    "team": "Tri-City Americans",
    "lg": "WHL",
    "dr": "2026 R2 #59",
-   "s": "27 GP · 5 M · 13 A · 18 P · −7",
+   "s": "28 GP · 5 M · 13 A · 18 P · −9",
    "l5": "2+1=3",
    "l5p": 3,
    "note": "Dallas högsta val 2026. Klar för Western Michigan (NCAA) från 2027-28."
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "25 GP · 11 M · 21 A · 32 P · +8",
-   "l5": "4+0=4",
-   "l5p": 4,
+   "s": "26 GP · 11 M · 22 A · 33 P · +9",
+   "l5": "4+1=5",
+   "l5p": 5,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -40,9 +40,9 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "27 GP · 14 M · 12 A · 26 P · +5",
-   "l5": "5+2=7",
-   "l5p": 7,
+   "s": "28 GP · 15 M · 12 A · 27 P · +5",
+   "l5": "6+2=8",
+   "l5p": 8,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -51,9 +51,9 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "26 GP · 3 M · 10 A · 13 P · +9",
-   "l5": "0+2=2",
-   "l5p": 2,
+   "s": "27 GP · 3 M · 11 A · 14 P · +11",
+   "l5": "0+3=3",
+   "l5p": 3,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -62,7 +62,7 @@
    "team": "UMass",
    "lg": "NCAA",
    "dr": "2026 R7 #197",
-   "s": "14 GP · 1 M · 4 A · 5 P · −7",
+   "s": "15 GP · 1 M · 4 A · 5 P · −8",
    "l5": "1+2=3",
    "l5p": 3,
    "note": "Freshman i UMass powerplay. Saknades i båda matcherna i Maine 6–7 nov men var tillbaka i uppställningen mot Boston College 13 nov."
@@ -73,7 +73,7 @@
    "team": "Northeastern",
    "lg": "NCAA",
    "dr": "",
-   "s": "14 GP · 6 M · 1 A · 7 P · −3",
+   "s": "15 GP · 6 M · 1 A · 7 P · −2",
    "l5": "0+1=1",
    "l5p": 1,
    "note": "Freshman. Första collegemålet kom mot UMass; två mål (varav det matchavgörande) mot Holy Cross 7 nov."
@@ -84,7 +84,7 @@
    "team": "Lake Superior State",
    "lg": "NCAA",
    "dr": "2024 R7 #222",
-   "s": "14 GP · 1 M · 0 A · 1 P · −5",
+   "s": "15 GP · 1 M · 0 A · 1 P · −5",
    "l5": "0+0=0",
    "l5p": 0,
    "note": "Södertäljekille, son till Mikael Samuelsson. Första NCAA-säsongen efter två år i USHL."
@@ -150,6 +150,16 @@
  ],
  "games": [
   {
+   "team": "texas",
+   "d": "2026-12-11",
+   "title": "Texas Stars 1–3 Grand Rapids Griffins",
+   "res": "L",
+   "sc": [
+    "Harrison Scott"
+   ],
+   "note": ""
+  },
+  {
    "team": "dallas",
    "d": "2026-12-09",
    "title": "Dallas Stars 3–0 Toronto Maple Leafs",
@@ -183,16 +193,6 @@
     "Justin Hryckowian (PP)"
    ],
    "note": "J. Oettinger 10 räddningar"
-  },
-  {
-   "team": "texas",
-   "d": "2026-12-04",
-   "title": "Texas Stars 1–2 San Jose Barracuda",
-   "res": "L",
-   "sc": [
-    "Curtis McKenzie (PP)"
-   ],
-   "note": ""
   }
  ],
  "news": [
@@ -204,6 +204,86 @@
    "title": "Goos stod när Karlskoga vann 4–2 mot Almtuna",
    "game": "BIK Karlskoga 4–2 Almtuna IS",
    "sum": "19 räddningar, 2 insläppta mål.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Brown-29299",
+   "d": "2026-12-11",
+   "who": "Ryan Brown",
+   "kind": "hl",
+   "title": "Brown 0+1 när London vann 6–0 mot Ottawa",
+   "game": "London Knights 6–0 Ottawa 67's",
+   "sum": "+1 i plus/minus, 4 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Gorzynski-1023408",
+   "d": "2026-12-11",
+   "who": "Brandon Gorzynski",
+   "kind": "hl",
+   "title": "Gorzynski 1+0, matchvinnare när Prince Albert vann 5–2 mot Red Deer",
+   "game": "Prince Albert Raiders 5–2 Red Deer Rebels",
+   "sum": "0 i plus/minus, 5 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Cherepanov-1023409",
+   "d": "2026-12-11",
+   "who": "Mikhail Cherepanov",
+   "kind": "hl",
+   "title": "Cherepanov 0+1 när Kamloops vann 4–1 mot Prince George",
+   "game": "Prince George Cougars 1–4 Kamloops Blazers",
+   "sum": "+2 i plus/minus, 1 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Schmidt-1023407",
+   "d": "2026-12-11",
+   "who": "Cameron Schmidt",
+   "kind": "news",
+   "title": "Schmidt poänglös när Victoria föll 2–3 mot Penticton",
+   "game": "Penticton Vees 3–2 Victoria Royals",
+   "sum": "0 i plus/minus, 2 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Vaněček-1023411",
+   "d": "2026-12-11",
+   "who": "Jakub Vaněček",
+   "kind": "news",
+   "title": "Vaněček poänglös när Tri-City föll 0–4 mot Calgary",
+   "game": "Tri-City Americans 0–4 Calgary Hitmen",
+   "sum": "−2 i plus/minus, 0 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Kuhta-Merrimack",
+   "d": "2026-12-11",
+   "who": "Jasper Kuhta",
+   "kind": "news",
+   "title": "Kuhta poänglös när UMass föll 3–5 mot Merrimack",
+   "game": "Merrimack 5–3 UMass",
+   "sum": "−1 i plus/minus, 0 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Sharkey-BostonUniver",
+   "d": "2026-12-11",
+   "who": "Dawson Sharkey",
+   "kind": "news",
+   "title": "Sharkey poänglös när Northeastern vann 4–1 mot Boston University",
+   "game": "Boston University 1–4 Northeastern",
+   "sum": "+1 i plus/minus, 3 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Samuelsson-MinnesotaSta",
+   "d": "2026-12-11",
+   "who": "William Samuelsson",
+   "kind": "news",
+   "title": "Samuelsson poänglös när Lake Superior State föll 1–5 mot Minnesota State",
+   "game": "Lake Superior State 1–5 Minnesota State",
+   "sum": "0 i plus/minus, 0 skott.",
    "auto": true
   },
   {
@@ -258,85 +338,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Brown",
-   "club": "London Knights",
-   "t": "2026-12-12T00:00:00Z",
-   "opp": "Ottawa 67's",
-   "s": "Ottawa",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Kuhta",
-   "club": "UMass",
-   "t": "2026-12-12T00:00:00Z",
-   "opp": "Merrimack",
-   "s": "Merrimack",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Sharkey",
-   "club": "Northeastern",
-   "t": "2026-12-12T00:00:00Z",
-   "opp": "Boston University",
-   "s": "Boston",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Samuelsson",
-   "club": "Lake Superior State",
-   "t": "2026-12-12T00:07:00Z",
-   "opp": "Minnesota State",
-   "s": "Minnesota State",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Gorzynski",
-   "club": "Prince Albert Raiders",
-   "t": "2026-12-12T01:00:00Z",
-   "opp": "Red Deer Rebels",
-   "s": "Red Deer",
-   "home": true
-  },
-  {
-   "team": "texas",
-   "t": "2026-12-12T01:00:00Z",
-   "opp": "Grand Rapids Griffins",
-   "s": "Grand Rapids",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Cherepanov",
-   "club": "Kamloops Blazers",
-   "t": "2026-12-12T03:00:00Z",
-   "opp": "Prince George Cougars",
-   "s": "Prince George",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-12T03:05:00Z",
-   "opp": "Penticton Vees",
-   "s": "Penticton",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Vaněček",
-   "club": "Tri-City Americans",
-   "t": "2026-12-12T03:05:00Z",
-   "opp": "Calgary Hitmen",
-   "s": "Calgary",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -519,11 +520,56 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2026-12-19T00:00:00Z",
+   "opp": "Soo Greyhounds",
+   "s": "Sault Ste. Marie",
+   "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2026-12-19T01:00:00Z",
+   "opp": "Swift Current Broncos",
+   "s": "Swift Current",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2026-12-19T01:00:00Z",
    "opp": "Chicago Wolves",
    "s": "Chicago",
    "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Cherepanov",
+   "club": "Kamloops Blazers",
+   "t": "2026-12-19T02:00:00Z",
+   "opp": "Lethbridge Hurricanes",
+   "s": "Lethbridge",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Schmidt",
+   "club": "Victoria Royals",
+   "t": "2026-12-19T03:00:00Z",
+   "opp": "Vancouver Giants",
+   "s": "Vancouver",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Vaněček",
+   "club": "Tri-City Americans",
+   "t": "2026-12-19T03:00:00Z",
+   "opp": "Portland Winterhawks",
+   "s": "Portland",
+   "home": false
   },
   {
    "team": "dallas",
@@ -556,15 +602,27 @@
  ],
  "top": [
   {
-   "t": "Världens äldsta person har dött – blev 117 år",
-   "sum": "Ethel Caterham har somnat in vid en ålder av 117 år och 111 dagar, rapporterar The Guardian.",
-   "url": "https://www.svt.se/nyheter/utrikes/varldens-aldsta-person-har-dott-blev-117-ar",
+   "t": "12 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/12-december-nattens-nyheter-39136b",
    "src": "SVT Nyheter"
   },
   {
-   "t": "19-årig man misstänks för moskédådet – bar hakkors och direktsände skjutningen",
-   "sum": "Den person som öppnade eld vid en moské i Milwaukee och dödade en person och skadade ytterligare en är en 19-årig man, enligt amerikanska medier.",
-   "url": "https://omni.se/19-arig-man-misstanks-for-moskedadet-bar-hakkors-och-direktsande-skjutningen/a/8P6rXG",
+   "t": "En person saknas efter ”våldsam villabrand”",
+   "sum": "En person saknas efter en ”våldsam villabrand” i Marks kommun i Västra Götaland natten till lördagen. Polisen har sökt igenom närområdet utan resultat.",
+   "url": "https://omni.se/en-person-saknas-efter-valdsam-villabrand/a/OyQG2b",
+   "src": "Omni"
+  },
+  {
+   "t": "Putin satsar militärt vid Östersjön – hänvisar till fejkat dokument",
+   "sum": "Under sin årliga tv-sändning sa Vladimir Putin att han har beordrat militär förstärkning av Kaliningrad, den ryska enklaven mellan Polen och Litauen. Det var ett svar på vad han beskriver som europeiska planer på att annektera området. Men hans bevis för Europas planer är falskt.",
+   "url": "https://www.svt.se/nyheter/utrikes/putin-satsar-militart-vid-ostersjon-hanvisar-till-fejkat-dokument",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Polisen: Dödskjutningen var ”riktad attack” mot muslimer",
+   "sum": "Det dödliga attentatet mot en moské i Milwaukee var en ”riktad attack” mot muslimer, säger stadens polischef Jeffrey Norman på en pressträff enligt Reuters.",
+   "url": "https://omni.se/polisen-dodskjutningen-var-riktad-attack-mot-muslimer/a/pMAoOR",
    "src": "Omni"
   },
   {
@@ -572,21 +630,9 @@
    "sum": "Elpriserna rusar och kraven ökar på regeringen att agera. Energimarknadsanalytikern Christian Holtzser ser tre möjliga åtgärder på kort sikt: elstöd, energieffektivisering och en översyn av elskatten. – I det akuta läget är ett elstöd kanske mer välriktat, säger Holtz.",
    "url": "https://www.svt.se/nyheter/inrikes/elexperten-sa-kan-politiken-agera-for-att-sanka-priserna",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Experten: Bilbomben är ett misslyckande för Ukraina",
-   "sum": "Att Ryssland verkar ha lyckats döda flera högt uppsatta ukrainska militärer med en bilbomb i centrala Kyjiv är ett bakslag för Ukraina. Det säger Roger Djupsjö, major vid Försvarshögskolan, till TV4 Nyheterna.",
-   "url": "https://omni.se/experten-bilbomben-ar-ett-misslyckande-for-ukraina/a/lMEpno",
-   "src": "Omni"
-  },
-  {
-   "t": "Psykolog: Underpresterade i test för att slippa fängelse",
-   "sum": "Psykologen som undersökte Vilma Andersson under den rättspsykiatriska undersökningen bedömer att han i ett kognitivt test underpresterade med flit. Det rapporterar Expressen.",
-   "url": "https://omni.se/psykolog-underpresterade-i-test-for-att-slippa-fangelse/a/dJlxRJ",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T00:18+01:00",
+ "topUpdated": "2026-12-12T06:39+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -596,7 +642,7 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 30,
+     "gp": 31,
      "g": 4,
      "a": 9,
      "p": 13,
@@ -604,12 +650,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-09",
+    "d": "2026-12-11",
     "lg": "NHL",
     "g": 0,
-    "a": 1,
+    "a": 0,
     "pm": 0,
-    "vs": "förlust 1–7 mot New Jersey"
+    "vs": "förlust 4–5 efter förl. mot New York"
    }
   },
   {
@@ -653,7 +699,7 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 18,
+     "gp": 19,
      "g": 3,
      "a": 1,
      "p": 4,
@@ -666,7 +712,7 @@
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 0–0 mot Utica"
+    "vs": "förlust 2–4 mot Utica"
    }
   },
   {
