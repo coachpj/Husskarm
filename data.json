@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:15:34+01:00",
+ "updated": "2026-12-12T13:20:07+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -602,16 +602,10 @@
  ],
  "top": [
   {
-   "t": "Omröstning i senaten klar – undviker nedstängning",
-   "sum": "Senaten i USA:s kongress har godkänt en budgetfinansiering vilket innebär att det inte blir någon omedelbar nedstängning av den amerikanska statsapparaten.",
-   "url": "https://www.svt.se/nyheter/utrikes/omrostning-i-senaten-klar-undviker-nedstangning",
+   "t": "Explosioner i Serbien – över 1 000 uppges ha skadats",
+   "sum": "Flera kraftiga explosioner har hörts utanför Belgrad i Serbien. Explosionerna misstänks ha skett vid en fabrik som tillverkar sprängämnen. Över 1 000 personer har skadats, enligt RTS. Det finns dödsoffer efter explosionen, uppger Serbiens inrikesdepartement.",
+   "url": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Vittnet om skräckmorgonen: ”Var hemskt – allt sprack”",
-   "sum": "Vid 03.30-tiden väcktes invånarna i Baric av en rad dånande explosioner och kraftiga skakningar.",
-   "url": "https://omni.se/vittnet-om-skrackmorgonen-var-hemskt-allt-sprack/a/pMAozV",
-   "src": "Omni"
   },
   {
    "t": "Svenskt Näringslivs vd vill ha elstöd för företag",
@@ -620,19 +614,25 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Explosionerna registrerades som jordbävningar",
-   "sum": "Explosionerna i sprängmedelsfabriken i Serbien registrerades som jordbävningar, rapporterar serbiska N1 med hänvisning till europeiska seismologiska centret EMSC.",
-   "url": "https://omni.se/explosionerna-registrerades-som-jordbavningar/a/wde72P",
-   "src": "Omni"
-  },
-  {
    "t": "Löfven: Vänsterpartiet gav Socialdemokraterna fingret",
    "sum": "När Vänsterpartiet två veckor efter valet röstade på Moderaternas talmanskandidat i stället för Socialdemokraternas började Stefan Löfven (S) ana oråd inför regeringsförhandlingarna.",
    "url": "https://omni.se/lofven-vansterpartiet-gav-socialdemokraterna-fingret/a/0vKMRJ",
    "src": "Omni"
+  },
+  {
+   "t": "Ådahl om regeringsupproret: ”Mitt livs kamp”",
+   "sum": "Centerns tidigare ekonomisk-politiska talesperson Martin Ådahl ser det interna motståndet mot Centerpartiets vägval i regeringsfrågan som sitt ”livs stora kamp”. Det säger han i en intervju med DN.",
+   "url": "https://omni.se/adahl-om-regeringsupproret-mitt-livs-kamp/a/z0gdyK",
+   "src": "Omni"
+  },
+  {
+   "t": "V: ”Slutbudet” var bara ett bedrägligt luftslott",
+   "sum": "Flera vänsterpartistiska förhandlare, däribland den vice partiledaren Ida Gabrielsson, går hårt åt Centerpartiets Niels Paarup-Petersen i en debattartikel i Dagens Nyheter.",
+   "url": "https://omni.se/v-slutbudet-var-bara-ett-bedragligt-luftslott/a/VxqW84",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T12:15+01:00",
+ "topUpdated": "2026-12-12T13:20+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
