@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:43:14+01:00",
+ "updated": "2026-12-12T10:32:16+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -608,16 +608,10 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "Centerns tidigare ekonomisk-politiska talesperson Martin Ådahl ser det interna motståndet mot Centerpartiets vägval i regeringsfrågan som sitt ”livs stora kamp”. Det säger han till DN.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/j3B6Jz",
+   "t": "Minst 700 skadade i explosion på serbisk sprängfabrik",
+   "sum": "Flera kraftiga explosioner har inträffat på en sprängmedelsanläggning i Baric, utanför Serbiens huvudstad Belgrad, tidigt på lördagsmorgonen, rapporterar flera medier.",
+   "url": "https://omni.se/explosion-vid-serbisk-spranganlaggning-boende-evakueras/a/vkA4KL",
    "src": "Omni"
-  },
-  {
-   "t": "Explosioner i Serbien – evakuering utanför Belgrad",
-   "sum": "Flera kraftiga explosioner har hörts utanför Belgrad i Serbien. Explosionerna misstänks ha skett vid en fabrik som tillverkar sprängämnen. Omkring 300 personer har sökt vård efter explosionen, enligt RTS.",
-   "url": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Svenskt Näringslivs vd vill ha elstöd för företag",
@@ -626,13 +620,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Polisen: Dödskjutningen var ”riktad attack” mot muslimer",
-   "sum": "Det dödliga attentatet mot en moské i Milwaukee var en ”riktad attack” mot muslimer, säger stadens polischef Jeffrey Norman på en pressträff enligt Reuters.",
-   "url": "https://omni.se/polisen-dodskjutningen-var-riktad-attack-mot-muslimer/a/pMAoOR",
+   "t": "Kan Bohlin ”släcka lyset” i Danmark? Därför pyr en ny energikonflikt i Öresund",
+   "sum": "Sverige håller fast vid beslutet att pausa bygget av en ny elkabel till Danmark. Bakom konflikten finns en växande oenighet om vem som tjänar på elhandeln och vem som får betala priset.",
+   "url": "https://omni.se/kan-bohlin-slacka-lyset-i-danmark-darfor-pyr-en-ny-energikonflikt-i-oresund/a/9BOA3E",
+   "src": "Omni"
+  },
+  {
+   "t": "Dödssiffran stiger efter dubbla bussattacker",
+   "sum": "Dödstalet efter fredagens dubbla bussattacker i den ukrainska staden Zaporizjzja har stigit till 27.",
+   "url": "https://omni.se/dodssiffran-stiger-efter-dubbla-bussattacker/a/BrlA99",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T08:43+01:00",
+ "topUpdated": "2026-12-12T10:32+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
