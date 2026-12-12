@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:17:50+01:00",
+ "updated": "2026-12-12T19:09:23+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "28 GP · 15 M · 12 A · 27 P · +5",
-   "l5": "6+2=8",
-   "l5p": 8,
+   "l5": "5+2=7",
+   "l5p": 7,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -620,15 +620,15 @@
  ],
  "top": [
   {
-   "t": "Över 50 uppges döda i attack i Jemen",
-   "sum": "Över 50 personer har dödats i ett flyganfall mot ett fängelse i Jemens huvudstad Sanaa, uppger den Iranstödda huthirörelsen i landet.",
-   "url": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen",
+   "t": "Experten om explosionen: ”Borde aldrig ha hänt”",
+   "sum": "Lördagens serie explosioner på en fabrik i Serbien har hittills krävt 11 liv och över 1 700 har skadats. Henric Östmark, forskningschef på Totalförsvarets forskningsinstitut (FOI), pekar bland annat ut att fabriken ligger för nära civil bebyggelse. – Det är väldigt illa.",
+   "url": "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Vilka stod för veckans citat?",
-   "sum": "Vad är det GW Persson kallar magplask? Vem varnar för en svår vinter? Och varför är Stockholmspolitiker så stolta?",
-   "url": "https://omni.se/vilka-stod-for-veckans-citat/a/vkA0wB",
+   "t": "Uppgifter: Trump anklagade Zelenskyj för att motverka fred",
+   "sum": "Fredagens telefonsamtal mellan Donald Trump och Volodymyr Zelenskyj var ”intensivt”, uppger källor för Financial Times.",
+   "url": "https://omni.se/uppgifter-trump-anklagade-zelenskyj-for-att-motverka-fred/a/vkAv84",
    "src": "Omni"
   },
   {
@@ -638,19 +638,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Explosioner förbryllar: ”Borde vara helt säkert”",
-   "sum": "Mycket är fortfarande oklart efter de förödande explosionerna på en spängämnesfabrik utanför Serbiens huvudstad Belgrad. Händelserna ska nu utredas grundligt.",
-   "url": "https://omni.se/explosioner-forbryllar-borde-vara-helt-sakert/a/R19P9a",
+   "t": "40 000 ryska soldater 30 mil från Sverige – vad är grejen med Kaliningrad?",
+   "sum": "Ungefär 30 mil från Gotland och Sveriges sydkust ligger den ryska exklaven Kaliningrad, inklämd mellan Litauen och Polen.",
+   "url": "https://omni.se/40-000-ryska-soldater-30-mil-fran-sverige-vad-ar-grejen-med-kaliningrad/a/vkAakm",
    "src": "Omni"
   },
   {
-   "t": "Enorm förödelse efter skräckmorgonen: ”Allt sprack”",
-   "sum": "Förödelsen i serbiska Baric är enorm efter nattens explosioner. Vid 03.30-tiden väcktes invånarna av en rad dånande smällar och kraftiga skakningar.",
-   "url": "https://omni.se/vittnet-om-skrackmorgonen-var-hemskt-allt-sprack/a/pMAozV",
+   "t": "Professor: Något liknande kan ske här i Sverige",
+   "sum": "På flera platser i Sverige finns så stora mängder sprängmedel att det som skedde i Serbien skulle kunna ske även här. Det säger Bo Janzon, professor i ballistik, till Svenska Dagbladet.",
+   "url": "https://omni.se/professor-nagot-liknande-kan-ske-har-i-sverige/a/vkAvnV",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T17:17+01:00",
+ "topUpdated": "2026-12-12T19:09+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
