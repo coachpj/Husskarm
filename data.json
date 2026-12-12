@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:14:59+01:00",
+ "updated": "2026-12-12T23:27:18+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -628,9 +628,15 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Experten om explosionen: ”Borde aldrig ha hänt”",
-   "sum": "Lördagens serie explosioner på en fabrik i Serbien har hittills krävt 11 liv och över 1 700 har skadats. Henric Östmark, forskningschef på Totalförsvarets forskningsinstitut (FOI), pekar bland annat ut att fabriken ligger för nära civil bebyggelse. – Det är väldigt illa.",
-   "url": "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant",
+   "t": "Expertens kritik: Fabriken ligger för nära bebyggelse",
+   "sum": "Fabriken med sprängmedel låg alldeles för nära bebyggelse i den lilla serbiska byn Baric. Det säger Henric Östmark vid Totalförsvarets forskningsinstitut till SVT Nyheter.",
+   "url": "https://omni.se/expertens-kritik-fabriken-ligger-for-nara-bebyggelse/a/8P63kd",
+   "src": "Omni"
+  },
+  {
+   "t": "Explosioner i Serbien – över 1 700 uppges ha skadats",
+   "sum": "Flera kraftiga explosioner inträffade vid en sprängämnesfabrik utanför Belgrad i Serbien natten mot lördag. Minst 11 personer är döda och över 1 700 har skadats, rapporterar lokala medier. Serbiens premiärminister Djuro Macut har nu utlyst tre dagars landssorg.",
+   "url": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
    "src": "SVT Nyheter"
   },
   {
@@ -640,19 +646,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Professor: Något liknande kan ske här i Sverige",
-   "sum": "På flera platser i Sverige finns så stora mängder sprängmedel att det som skedde i Serbien skulle kunna ske även här. Det säger Bo Janzon, professor i ballistik, till Svenska Dagbladet.",
-   "url": "https://omni.se/professor-nagot-liknande-kan-ske-har-i-sverige/a/vkAvnV",
-   "src": "Omni"
-  },
-  {
-   "t": "Anna-Katarina: Grät när AFD tog över i Sachsen-Anhalt",
-   "sum": "Anna-Katarina Heuchsen var en av de tiotusentals tyskar som under lördagen visade sitt missnöje med ytterhögerpartiet AFD i samband med de stora protesterna.",
-   "url": "https://omni.se/anna-katarina-grat-nar-afd-tog-over-i-sachsen-anhalt/a/0vKelM",
+   "t": "Boende: Oro i området – det känns jätteläskigt",
+   "sum": "20-åriga Leo blev vittne till hur oroliga människor samlades kring vad han tror är den man som skottskadades i Gävlestadsdelen Sätra på lördagskvällen. Han bor i närheten och säger till Aftonbladet att han från sitt köksfönster har kunnat se poliserna söka i området.",
+   "url": "https://omni.se/boende-oro-i-omradet-det-kanns-jattelaskigt/a/nLA5xB",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T22:14+01:00",
+ "topUpdated": "2026-12-12T23:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
