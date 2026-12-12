@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:39:16+01:00",
+ "updated": "2026-12-12T08:43:14+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -602,21 +602,27 @@
  ],
  "top": [
   {
-   "t": "12 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/12-december-nattens-nyheter-39136b",
+   "t": "Omröstning i senaten klar – undviker nedstängning",
+   "sum": "Senaten i USA:s kongress har godkänt en budgetfinansiering vilket innebär att det inte blir någon omedelbar nedstängning av den amerikanska statsapparaten.",
+   "url": "https://www.svt.se/nyheter/utrikes/omrostning-i-senaten-klar-undviker-nedstangning",
    "src": "SVT Nyheter"
   },
   {
-   "t": "En person saknas efter ”våldsam villabrand”",
-   "sum": "En person saknas efter en ”våldsam villabrand” i Marks kommun i Västra Götaland natten till lördagen. Polisen har sökt igenom närområdet utan resultat.",
-   "url": "https://omni.se/en-person-saknas-efter-valdsam-villabrand/a/OyQG2b",
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Centerns tidigare ekonomisk-politiska talesperson Martin Ådahl ser det interna motståndet mot Centerpartiets vägval i regeringsfrågan som sitt ”livs stora kamp”. Det säger han till DN.",
+   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/j3B6Jz",
    "src": "Omni"
   },
   {
-   "t": "Putin satsar militärt vid Östersjön – hänvisar till fejkat dokument",
-   "sum": "Under sin årliga tv-sändning sa Vladimir Putin att han har beordrat militär förstärkning av Kaliningrad, den ryska enklaven mellan Polen och Litauen. Det var ett svar på vad han beskriver som europeiska planer på att annektera området. Men hans bevis för Europas planer är falskt.",
-   "url": "https://www.svt.se/nyheter/utrikes/putin-satsar-militart-vid-ostersjon-hanvisar-till-fejkat-dokument",
+   "t": "Explosioner i Serbien – evakuering utanför Belgrad",
+   "sum": "Flera kraftiga explosioner har hörts utanför Belgrad i Serbien. Explosionerna misstänks ha skett vid en fabrik som tillverkar sprängämnen. Omkring 300 personer har sökt vård efter explosionen, enligt RTS.",
+   "url": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Svenskt Näringslivs vd vill ha elstöd för företag",
+   "sum": "Jan-Olof Jacke, vd på Svenskt Näringsliv, beskriver de höga elpriserna som tillväxthämmande. Nu vill han använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag.",
+   "url": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
    "src": "SVT Nyheter"
   },
   {
@@ -624,15 +630,9 @@
    "sum": "Det dödliga attentatet mot en moské i Milwaukee var en ”riktad attack” mot muslimer, säger stadens polischef Jeffrey Norman på en pressträff enligt Reuters.",
    "url": "https://omni.se/polisen-dodskjutningen-var-riktad-attack-mot-muslimer/a/pMAoOR",
    "src": "Omni"
-  },
-  {
-   "t": "Elexperten: Så kan politiken agera för att sänka priserna",
-   "sum": "Elpriserna rusar och kraven ökar på regeringen att agera. Energimarknadsanalytikern Christian Holtzser ser tre möjliga åtgärder på kort sikt: elstöd, energieffektivisering och en översyn av elskatten. – I det akuta läget är ett elstöd kanske mer välriktat, säger Holtz.",
-   "url": "https://www.svt.se/nyheter/inrikes/elexperten-sa-kan-politiken-agera-for-att-sanka-priserna",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-12T06:39+01:00",
+ "topUpdated": "2026-12-12T08:43+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
