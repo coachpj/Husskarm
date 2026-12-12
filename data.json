@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:20:07+01:00",
+ "updated": "2026-12-12T15:33:59+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -602,10 +602,16 @@
  ],
  "top": [
   {
-   "t": "Explosioner i Serbien – över 1 000 uppges ha skadats",
-   "sum": "Flera kraftiga explosioner har hörts utanför Belgrad i Serbien. Explosionerna misstänks ha skett vid en fabrik som tillverkar sprängämnen. Över 1 000 personer har skadats, enligt RTS. Det finns dödsoffer efter explosionen, uppger Serbiens inrikesdepartement.",
-   "url": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
+   "t": "Belgiens regering faller –  budgetförhandlingarna  kollapsade",
+   "sum": "Belgiens premiärminister Bart De ​Wever avgår, rapporterar Reuters. Det efter att de flera månader långa budgetförhandlingarna för nästa år har fallit samman.",
+   "url": "https://www.svt.se/nyheter/utrikes/belgiens-premiarminister-avgar-efter-kollapsade-budgetforhandlingar",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Explosioner förbryllar: ”Borde vara helt säkert”",
+   "sum": "Mycket är fortfarande oklart efter de förödande explosionerna på en spängämnesfabrik utanför Serbiens huvudstad Belgrad. Händelserna ska nu utredas grundligt.",
+   "url": "https://omni.se/explosioner-forbryllar-borde-vara-helt-sakert/a/R19P9a",
+   "src": "Omni"
   },
   {
    "t": "Svenskt Näringslivs vd vill ha elstöd för företag",
@@ -614,25 +620,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Löfven: Vänsterpartiet gav Socialdemokraterna fingret",
-   "sum": "När Vänsterpartiet två veckor efter valet röstade på Moderaternas talmanskandidat i stället för Socialdemokraternas började Stefan Löfven (S) ana oråd inför regeringsförhandlingarna.",
-   "url": "https://omni.se/lofven-vansterpartiet-gav-socialdemokraterna-fingret/a/0vKMRJ",
+   "t": "Enorm förödelse efter skräckmorgonen: ”Allt sprack”",
+   "sum": "Förödelsen i serbiska Baric är enorm efter nattens explosioner. Vid 03.30-tiden väcktes invånarna av en rad dånande smällar och kraftiga skakningar.",
+   "url": "https://omni.se/vittnet-om-skrackmorgonen-var-hemskt-allt-sprack/a/pMAozV",
    "src": "Omni"
   },
   {
-   "t": "Ådahl om regeringsupproret: ”Mitt livs kamp”",
-   "sum": "Centerns tidigare ekonomisk-politiska talesperson Martin Ådahl ser det interna motståndet mot Centerpartiets vägval i regeringsfrågan som sitt ”livs stora kamp”. Det säger han i en intervju med DN.",
-   "url": "https://omni.se/adahl-om-regeringsupproret-mitt-livs-kamp/a/z0gdyK",
-   "src": "Omni"
-  },
-  {
-   "t": "V: ”Slutbudet” var bara ett bedrägligt luftslott",
-   "sum": "Flera vänsterpartistiska förhandlare, däribland den vice partiledaren Ida Gabrielsson, går hårt åt Centerpartiets Niels Paarup-Petersen i en debattartikel i Dagens Nyheter.",
-   "url": "https://omni.se/v-slutbudet-var-bara-ett-bedragligt-luftslott/a/VxqW84",
+   "t": "Separatistledaren Puigdemont tillbaka på spansk mark",
+   "sum": "Den katalanske separatistledaren Carles Puigdemont har återvänt till Spanien efter nio år i exil, rapporterar spanska medier.",
+   "url": "https://omni.se/separatistledaren-puigdemont-tillbaka-pa-spansk-mark/a/r8g0W3",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T13:20+01:00",
+ "topUpdated": "2026-12-12T15:33+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
