@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:20:56+01:00",
+ "updated": "2026-12-12T22:14:59+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -8,8 +8,8 @@
    "lg": "WHL",
    "dr": "2025 R3",
    "s": "22 GP · 15 M · 17 A · 32 P · −3",
-   "l5": "2+4=6",
-   "l5p": 6,
+   "l5": "1+4=5",
+   "l5p": 5,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -117,16 +117,16 @@
    "team": "BIK Karlskoga",
    "lg": "HockeyAllsvenskan",
    "dr": "2025 R5 #158",
-   "s": "12 GP · 6-6 · 2.99 GAA · .885",
+   "s": "13 GP · 6-7 · 3.15 GAA · .881",
    "l5": "",
    "l5p": -1,
    "note": "Utlånad från Färjestad hela säsongen. Startade sju matcher när Olof Lindbom var skadad. Lindbom kom tillbaka 30 okt, men Goos stod när BIK slog serieledande AIK 3–2 efter förlängning 13 nov. JVM-guld 2026 som tredjemålvakt.",
    "raw": {
-    "gpi": 12,
-    "svs": 269,
-    "ga": 35,
+    "gpi": 13,
+    "svs": 295,
+    "ga": 40,
     "w": 6,
-    "l": 6
+    "l": 7
    }
   },
   {
@@ -204,6 +204,16 @@
    "title": "Joki inte med när HIFK föll 2–4 mot Kärpät",
    "game": "Kärpät 4–2 HIFK",
    "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-12-Goos-LeksandsIF",
+   "d": "2026-12-12",
+   "who": "Måns Goos",
+   "kind": "news",
+   "title": "Goos stod när Karlskoga föll 2–5 mot Leksands",
+   "game": "Leksands IF 5–2 BIK Karlskoga",
+   "sum": "26 räddningar, 5 insläppta mål.",
    "auto": true
   },
   {
@@ -348,15 +358,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-12T17:00:00Z",
-   "opp": "Leksands IF",
-   "s": "Leksands",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Sharkey",
@@ -621,22 +622,16 @@
  ],
  "top": [
   {
+   "t": "Dataintrång mot Akademibokhandeln och Bokus",
+   "sum": "Bokusgruppen – där både Akademibokhandeln och Bokus ingår – har drabbats av ett dataintrång i sin it-miljö. En obehörig aktör har kommit åt miljontals kunduppgifter, enligt ett pressmeddelande.",
+   "url": "https://www.svt.se/nyheter/inrikes/dataintrang-mot-akademibokhandeln-och-bokus",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Experten om explosionen: ”Borde aldrig ha hänt”",
    "sum": "Lördagens serie explosioner på en fabrik i Serbien har hittills krävt 11 liv och över 1 700 har skadats. Henric Östmark, forskningschef på Totalförsvarets forskningsinstitut (FOI), pekar bland annat ut att fabriken ligger för nära civil bebyggelse. – Det är väldigt illa.",
    "url": "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Skottlossning i Gävle – en person skadad",
-   "sum": "En person har förts till sjukhus efter en skottlossning i stadsdelen Sätra i Gävle, uppger polisen för TV4 Nyheterna.",
-   "url": "https://omni.se/skjutning-i-gavle-en-skadad/a/nLA5nJ",
-   "src": "Omni"
-  },
-  {
-   "t": "Vilka stod för veckans citat?",
-   "sum": "Vad är det GW Persson kallar magplask? Vem varnar för en svår vinter? Och varför är Stockholmspolitiker så stolta?",
-   "url": "https://omni.se/vilka-stod-for-veckans-citat/a/vkA0wB",
-   "src": "Omni"
   },
   {
    "t": "Svenskt Näringslivs vd vill ha elstöd för företag",
@@ -645,13 +640,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Trump anklagade Zelenskyj för att motverka fred",
-   "sum": "Fredagens telefonsamtal mellan Donald Trump och Volodymyr Zelenskyj var ”intensivt”, uppger källor för Financial Times.",
-   "url": "https://omni.se/uppgifter-trump-anklagade-zelenskyj-for-att-motverka-fred/a/vkAv84",
+   "t": "Professor: Något liknande kan ske här i Sverige",
+   "sum": "På flera platser i Sverige finns så stora mängder sprängmedel att det som skedde i Serbien skulle kunna ske även här. Det säger Bo Janzon, professor i ballistik, till Svenska Dagbladet.",
+   "url": "https://omni.se/professor-nagot-liknande-kan-ske-har-i-sverige/a/vkAvnV",
+   "src": "Omni"
+  },
+  {
+   "t": "Anna-Katarina: Grät när AFD tog över i Sachsen-Anhalt",
+   "sum": "Anna-Katarina Heuchsen var en av de tiotusentals tyskar som under lördagen visade sitt missnöje med ytterhögerpartiet AFD i samband med de stora protesterna.",
+   "url": "https://omni.se/anna-katarina-grat-nar-afd-tog-over-i-sachsen-anhalt/a/0vKelM",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-12T20:20+01:00",
+ "topUpdated": "2026-12-12T22:14+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
