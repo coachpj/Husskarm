@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:30:04+01:00",
+ "updated": "2026-12-13T14:32:39+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -200,6 +200,16 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-12-Vaněček-1023419",
+   "d": "2026-12-12",
+   "who": "Jakub Vaněček",
+   "kind": "out",
+   "title": "Vaněček inte med när Tri-City vann 4–2 mot Seattle",
+   "game": "Seattle Thunderbirds 2–4 Tri-City Americans",
+   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
+   "auto": true
+  },
   {
    "id": "2026-12-12-Joki-2701536",
    "d": "2026-12-12",
@@ -606,37 +616,37 @@
  ],
  "top": [
   {
-   "t": "Explosionerna i Serbien: Detta vet vi",
-   "sum": "En massiv kedjereaktion av explosioner på en fabrik strax utanför huvudstaden Belgrad skakade Serbien under lördagen. 13 personer är döda, rapporterar AP. Landets premiärminister Djuro Macut har utlyst tre dagars landssorg. Detta vet vi.",
-   "url": "https://www.svt.se/nyheter/utrikes/explosionerna-i-serbien-detta-vet-vi",
+   "t": "Flera soldater dödade i drönarattack i Colombia",
+   "sum": "Sex soldater har dödats och fyra skadats i en drönarattack i nordöstra Colombia, uppger militära källor.",
+   "url": "https://www.svt.se/nyheter/utrikes/flera-soldater-dodade-i-dronarattack-i-colombia",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Västländerna håller tyst om Trumps förolämpning",
-   "sum": "Att Ukrainas president Volodymyr Zelenskyj stängs ute från G20-mötet i Miami samtidigt som Vladimir Putin bjudits in är en ren förolämpning. Det säger Rysslandsexperten Flemming Splidsboel Hansen vid Danska utrikespolitiska institutet till SvD.",
-   "url": "https://omni.se/expert-vastlanderna-haller-tyst-om-trumps-forolampning/a/VxqOg3",
+   "t": "Netanyahu efter våldsamma protester: ”Har bara börjat”",
+   "sum": "Ett 30-tal personer greps i samband med en våldsam protest mot den nya regeringen i Tel Aviv på lördagskvällen, rapporterar Bloomberg.",
+   "url": "https://omni.se/netanyahu-efter-valdsamma-protester-har-bara-borjat/a/dJlgM1",
    "src": "Omni"
   },
   {
-   "t": "Serber sluter upp – skänker enorma mängder förnödenheter",
-   "sum": "Efter de kraftiga explosionerna vid en sprängämnesfabrik i serbiska Baric har hjälpinsatserna mobiliserats i grannstaden. Röda Korset finns på plats för att stötta de drabbade, samtidigt som civila sluter upp för att bidra med förnödenheter – i väldigt stora mängder.",
-   "url": "https://www.svt.se/nyheter/utrikes/serber-sluter-upp-skanker-enorma-mangder-fornodenheter",
+   "t": "SVT:s team på plats: ”Vartenda ruta är krossad”",
+   "sum": "Minst 13 människor har dött och närmare 1 800 har skadats efter explosionerna vid sprängmedelsfabriken i Baric, sydväst om Belgrad.",
+   "url": "https://www.svt.se/nyheter/utrikes/svts-team-pa-plats-varenda-ruta-ar-krossad",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Ledare: Israel har inte råd att låta Eisenkot misslyckas",
+   "sum": "Båda DN:s och SvD:s ledarsidor handlar på söndagen om Israel.",
+   "url": "https://omni.se/ledare-israel-har-inte-rad-att-lata-eisenkot-misslyckas/a/xJ3xPX",
+   "src": "Omni"
   },
   {
    "t": "Kvinnornas vittnesmål inifrån Onlyfans-huset på Mallorca",
    "sum": "Genom hot, våld och isolering misstänks en grupp män under flera år ha tvingat kvinnor att göra sexfilmer till bland annat Onlyfans. En av männens tidigare flickvänner berättar att hon blev attackerad och svårt misshandlad under en resa till Spanien. – Jag trodde inte jag skulle överleva.",
    "url": "https://www.svt.se/nyheter/inrikes/kvinnornas-vittnesmal-inifran-onlyfans-huset-pa-mallorca",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
-   "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-13T12:30+01:00",
+ "topUpdated": "2026-12-13T14:32+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
