@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:52:54+01:00",
+ "updated": "2026-12-13T12:30:04+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -581,6 +581,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Wilde Larsen",
+   "club": "Linköping HC J20",
+   "t": "2026-12-20T11:00:00Z",
+   "opp": "IF Malmö Redhawks J20",
+   "s": "Malmö Redhawks",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-20T22:00:00Z",
    "opp": "Winnipeg Jets",
@@ -597,37 +606,37 @@
  ],
  "top": [
   {
-   "t": "Putin deltar digitalt vid G20-mötet",
-   "sum": "Rysslands president Vladimir Putin kommer att delta på G20-mötet i Miami – men på distans. Det enligt USA:s president Donald Trump. – President Putin kommer att arbeta och delta via Zoom, säger Trump till reportrar natten mot söndagen svensk tid.",
-   "url": "https://www.svt.se/nyheter/utrikes/putin-deltar-digitalt-vid-g20-motet",
+   "t": "Explosionerna i Serbien: Detta vet vi",
+   "sum": "En massiv kedjereaktion av explosioner på en fabrik strax utanför huvudstaden Belgrad skakade Serbien under lördagen. 13 personer är döda, rapporterar AP. Landets premiärminister Djuro Macut har utlyst tre dagars landssorg. Detta vet vi.",
+   "url": "https://www.svt.se/nyheter/utrikes/explosionerna-i-serbien-detta-vet-vi",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Viktigaste nyheterna på tre minuter",
-   "sum": "Trumpadministrationen försöker pressa Kubas ledarskap till att gå i exil i Turkiet, uppger flera källor för New York Times.",
-   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/ARl463",
+   "t": "Expert: Västländerna håller tyst om Trumps förolämpning",
+   "sum": "Att Ukrainas president Volodymyr Zelenskyj stängs ute från G20-mötet i Miami samtidigt som Vladimir Putin bjudits in är en ren förolämpning. Det säger Rysslandsexperten Flemming Splidsboel Hansen vid Danska utrikespolitiska institutet till SvD.",
+   "url": "https://omni.se/expert-vastlanderna-haller-tyst-om-trumps-forolampning/a/VxqOg3",
    "src": "Omni"
   },
   {
-   "t": "Två svenskar i trafikolycka på Phuket: ”Svårt skadade”",
-   "sum": "Två unga svenska män har skadats svårt i en motorcykelolycka på Phuket i Thailand. Enligt lokal polis ska männen hamnat i en frontalkrock med en lastbil.",
-   "url": "https://www.svt.se/nyheter/utrikes/tva-svenskar-i-trafikolycka-pa-phuket-svart-skadade",
+   "t": "Serber sluter upp – skänker enorma mängder förnödenheter",
+   "sum": "Efter de kraftiga explosionerna vid en sprängämnesfabrik i serbiska Baric har hjälpinsatserna mobiliserats i grannstaden. Röda Korset finns på plats för att stötta de drabbade, samtidigt som civila sluter upp för att bidra med förnödenheter – i väldigt stora mängder.",
+   "url": "https://www.svt.se/nyheter/utrikes/serber-sluter-upp-skanker-enorma-mangder-fornodenheter",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Virus sprids inför julen – 100-procentig ökning av influensan",
-   "sum": "Influensafallen har ökat med 100 procent på en vecka, samtidigt som spridningen av covid-19 har tagit fart. Det rapporterar Expressen.",
-   "url": "https://omni.se/stor-smittspridning-infor-jul-okat-100-procent/a/4E1nq6",
-   "src": "Omni"
+   "t": "Kvinnornas vittnesmål inifrån Onlyfans-huset på Mallorca",
+   "sum": "Genom hot, våld och isolering misstänks en grupp män under flera år ha tvingat kvinnor att göra sexfilmer till bland annat Onlyfans. En av männens tidigare flickvänner berättar att hon blev attackerad och svårt misshandlad under en resa till Spanien. – Jag trodde inte jag skulle överleva.",
+   "url": "https://www.svt.se/nyheter/inrikes/kvinnornas-vittnesmal-inifran-onlyfans-huset-pa-mallorca",
+   "src": "SVT Nyheter"
   },
   {
-   "t": "Turister flockas till lucia: ”Försöker muta sig in”",
-   "sum": "Turister visar ett stort intresse för svenska luciafiranden, skriver SvD. Helgens konserter i Stockholm är slutsålda sedan länge, och tidigare år har en del kyrkopersonal behövt hantera turister som inte kan acceptera att de inte lyckats knipa någon av de åtråvärda platserna.",
-   "url": "https://omni.se/turister-flockas-till-lucia-forsoker-muta-sig-in/a/WmO96g",
-   "src": "Omni"
+   "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
+   "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-13T10:52+01:00",
+ "topUpdated": "2026-12-13T12:30+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
