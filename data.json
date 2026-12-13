@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:17:52+01:00",
+ "updated": "2026-12-13T18:17:17+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -51,9 +51,9 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "28 GP · 3 M · 12 A · 15 P · +10",
-   "l5": "0+4=4",
-   "l5p": 4,
+   "s": "28 GP · 3 M · 11 A · 14 P · +10",
+   "l5": "0+3=3",
+   "l5p": 3,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -321,16 +321,6 @@
    "auto": true
   },
   {
-   "id": "2026-12-11-Cherepanov-1023409",
-   "d": "2026-12-11",
-   "who": "Mikhail Cherepanov",
-   "kind": "hl",
-   "title": "Cherepanov 0+1 när Kamloops vann 4–1 mot Prince George",
-   "game": "Prince George Cougars 1–4 Kamloops Blazers",
-   "sum": "+2 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
    "id": "2026-12-11-Schmidt-1023407",
    "d": "2026-12-11",
    "who": "Cameron Schmidt",
@@ -348,6 +338,16 @@
    "title": "Vaněček poänglös när Tri-City föll 0–4 mot Calgary",
    "game": "Tri-City Americans 0–4 Calgary Hitmen",
    "sum": "−2 i plus/minus, 0 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-11-Cherepanov-1023409",
+   "d": "2026-12-11",
+   "who": "Mikhail Cherepanov",
+   "kind": "news",
+   "title": "Cherepanov poänglös när Kamloops vann 4–1 mot Prince George",
+   "game": "Prince George Cougars 1–4 Kamloops Blazers",
+   "sum": "+2 i plus/minus, 1 skott.",
    "auto": true
   },
   {
@@ -616,9 +616,9 @@
  ],
  "top": [
   {
-   "t": "Flera soldater dödade i drönarattack i Colombia",
-   "sum": "Sex soldater har dödats och fyra skadats i en drönarattack i nordöstra Colombia, uppger militära källor.",
-   "url": "https://www.svt.se/nyheter/utrikes/flera-soldater-dodade-i-dronarattack-i-colombia",
+   "t": "Elon träffades av flera skott när han skyddade sina barn",
+   "sum": "Under drygt sex minuter utspelade sig det dödligaste attentatet i Australiens historia. Elon firade den judiska högtiden chanukkah med sina föräldrar och sina barn när två män plötsligt började skjuta mot firandet. – Jag ville inte att de skulle ha minnet av att se sin pappa dö, berättar Elon i dokumentären Terrordådet på Bondi Beach.",
+   "url": "https://www.svt.se/nyheter/utrikes/elon-traffades-av-flera-skott-nar-han-skyddade-sina-barn",
    "src": "SVT Nyheter"
   },
   {
@@ -628,25 +628,25 @@
    "src": "Omni"
   },
   {
-   "t": "Elon träffades av flera skott när han skyddade sina barn",
-   "sum": "Under drygt sex minuter utspelade sig det dödligaste attentatet i Australiens historia. Elon firade den judiska högtiden chanukkah med sina föräldrar och sina barn när två män plötsligt började skjuta mot firandet. – Jag ville inte att de skulle ha minnet av att se sin pappa dö, berättar Elon i dokumentären Terrordådet på Bondi Beach.",
-   "url": "https://www.svt.se/nyheter/utrikes/elon-traffades-av-flera-skott-nar-han-skyddade-sina-barn",
+   "t": "SVT:s team på plats: ”Vartenda ruta är krossad”",
+   "sum": "Minst 13 människor har dött och närmare 1 800 har skadats efter explosionerna vid sprängmedelsfabriken i Baric, sydväst om Belgrad.",
+   "url": "https://www.svt.se/nyheter/utrikes/svts-team-pa-plats-varenda-ruta-ar-krossad",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Gordana från Göteborg såg sjukhuskaoset: ”Rann blod”",
-   "sum": "Akutmottagningen på universitetssjukhuset i Belgrad fylldes snabbt med allvarligt skadade efter de dödliga explosionerna i en sprängämnesfabrik i helgen. Det säger Gordana Antunovic, som bor i Göteborg men befann sig i den serbiska huvudstaden, till Dagens Nyheter och Göteborgs-Posten.",
-   "url": "https://omni.se/gordana-fran-goteborg-sag-sjukhuskaoset-rann-blod/a/Ebp0EG",
+   "t": "GW Persson: Andersson har fått juridiken om bakfoten",
+   "sum": "Den misstänkte Rönningemördaren Vilma Andersson erkänner i praktiken mord i förhören med polisen, säger kriminologen Leif GW Persson i TV4:s Nyhetsmorgon. Han säger att Andersson visserligen sagt att avsikten var att skada och inte döda offret, men kriminologen påpekar att uppsåtsbegreppet är brett.",
+   "url": "https://omni.se/gw-persson-andersson-har-fatt-juridiken-om-bakfoten/a/JnJP57",
    "src": "Omni"
   },
   {
-   "t": "Kvinnornas vittnesmål inifrån Onlyfans-huset på Mallorca",
-   "sum": "Genom hot, våld och isolering misstänks en grupp män under flera år ha tvingat kvinnor att göra sexfilmer till bland annat Onlyfans. En av männens tidigare flickvänner berättar att hon blev attackerad och svårt misshandlad under en resa till Spanien. – Jag trodde inte jag skulle överleva.",
-   "url": "https://www.svt.se/nyheter/inrikes/kvinnornas-vittnesmal-inifran-onlyfans-huset-pa-mallorca",
+   "t": "Så väljer du den klimatsmartaste julgranen",
+   "sum": "Nu börjar julpyntet dyka upp i hushållen runt om i Sverige. Ljusstakar, julstjärnor – och julgranen förstås. Men vad är bäst för klimatet – engångs-granen från skogen eller en plastgran som kan återanvändas år efter år? – Det är många faktorer som spelar roll, säger forskaren Annelise De Jong.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-valjer-du-den-klimatsmartaste-julgranen",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-13T16:17+01:00",
+ "topUpdated": "2026-12-13T18:17+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
