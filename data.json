@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:19:56+01:00",
+ "updated": "2026-12-13T22:08:26+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -622,31 +622,31 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Vad kan du om lucia?",
-   "sum": "Var bodde Lucia? Vad innebar egentligen luciabeslutet? Och vem blev väckt av en lucia på Grand Hotel 1976?",
-   "url": "https://omni.se/vad-kan-du-om-lucia/a/kMR2mL",
+   "t": "Bohlins: Indexeringen av elskatten ska tas bort",
+   "sum": "Regeringen tar bort indexeringen av elskatten, säger energiminister Carl-Oskar Bohlin i SVT-programmet Agenda. Han säger att regeringen ”så snabbt som möjligt” ska ta initiativ för att den ”ska bort från bordet”.",
+   "url": "https://omni.se/regeringen-indexeringen-av-elskatten-tas-bort/a/1vBQQM",
    "src": "Omni"
   },
   {
-   "t": "Valerija återvänder till sitt förstörda hus",
-   "sum": "Valerija Todorović bor i Baric, som ligger i nära anslutning till den sprängämnesfabrik som drabbades av en serie explosioner under lördagen. Hon beskriver en dramatisk natt. – Precis när jag kom in i rummet kom dörren flygandes.",
-   "url": "https://www.svt.se/nyheter/utrikes/baric-bo-vi-visste-att-det-fanns-farliga-amnen-sa-vi-flydde",
+   "t": "Så påverkas Sverige av de höga elpriserna",
+   "sum": "Skenande elpriser i framför allt södra Sverige slår hårt mot både privatpersoner och företagare och har blivit en hett omdebatterad politisk fråga. Följ SVT:s direktrapportering om utvecklingen här.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Så väljer du den klimatsmartaste julgranen",
-   "sum": "Nu börjar julpyntet dyka upp i hushållen runt om i Sverige. Ljusstakar, julstjärnor – och julgranen förstås. Men vad är bäst för klimatet – engångs-granen från skogen eller en plastgran som kan återanvändas år efter år? – Det är många faktorer som spelar roll, säger forskaren Annelise De Jong.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-valjer-du-den-klimatsmartaste-julgranen",
-   "src": "SVT Nyheter"
+   "t": "”Hade full skyddsutrustning på men de blev ändå sjuka”",
+   "sum": "Byggföretaget NCC avbryter allt arbete på SSAB:s nya stålverk i Luleå, skriver SvD.",
+   "url": "https://omni.se/hade-full-skyddsutrustning-pa-men-de-blev-anda-sjuka/a/ARl885",
+   "src": "Omni"
   },
   {
-   "t": "Serbien stärker beredskapen vid försvarsanläggningar",
-   "sum": "Under söndagen har Serbiens nationella säkerhetsråd träffats för att diskutera förödelsen efter de kraftiga explosionerna utanför Belgrad.",
-   "url": "https://omni.se/serbien-starker-beredskapen-vid-forsvarsanlaggningar/a/wdeyld",
+   "t": "Violeta och familjen ”bara sekunder från att dö” i serbiska explosionerna",
+   "sum": "Violeta Staletovic och hennes familj var nära att dö när deras hem skadades av de kraftiga explosionerna i serbiska Baric under natten mot lördagen. Till AFP säger 49-åringen att hon och dottern ”bara var sekunder från att dö”.",
+   "url": "https://omni.se/mamman-violeta-och-barnen-nara-att-do-i-baric-forstod-inte-vad-som-hande/a/536m9e",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-13T20:19+01:00",
+ "topUpdated": "2026-12-13T22:08+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -721,12 +721,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-12",
+    "d": "2026-12-13",
     "lg": "AHL",
     "g": 0,
     "a": 0,
-    "pm": -1,
-    "vs": "vinst 3–2 mot Belleville"
+    "pm": 0,
+    "vs": "förlust 0–0 mot Toronto"
    }
   },
   {
