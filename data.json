@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:11:16+01:00",
+ "updated": "2026-12-13T09:06:27+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -597,22 +597,16 @@
  ],
  "top": [
   {
-   "t": "13 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/utrikes/13-december-nattens-nyheter-z2ywh2",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Trump uppges hota Kuba: Exil eller invasion i år",
-   "sum": "Trumpadministrationen försöker pressa Kubas ledarskap till att gå i exil i Turkiet, uppger flera källor för New York Times.",
-   "url": "https://omni.se/trump-uppges-hota-kuba-exil-eller-invasion-i-ar/a/GPazoq",
-   "src": "Omni"
-  },
-  {
    "t": "Kvinnornas vittnesmål inifrån Onlyfans-huset på Mallorca",
    "sum": "Genom hot, våld och isolering misstänks en grupp män under flera år ha tvingat kvinnor att göra sexfilmer till bland annat Onlyfans. En av männens tidigare flickvänner berättar att hon blev attackerad och svårt misshandlad under en resa till Spanien. – Jag trodde inte jag skulle överleva.",
    "url": "https://www.svt.se/nyheter/inrikes/kvinnornas-vittnesmal-inifran-onlyfans-huset-pa-mallorca",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Tonårspojke död efter trafikolycka i Motala",
+   "sum": "En pojke i 15-årsåldern har dött efter en trafikolycka utanför Motala på torsdagsmorgonen, uppger polisen.",
+   "url": "https://omni.se/tonarspojke-dod-efter-olycka-i-motala/a/pMA06j",
+   "src": "Omni"
   },
   {
    "t": "Serber sluter upp – skänker enorma mängder förnödenheter",
@@ -621,13 +615,19 @@
    "src": "SVT Nyheter"
   },
   {
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Trumpadministrationen försöker pressa Kubas ledarskap till att gå i exil i Turkiet, uppger flera källor för New York Times.",
+   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/ARl463",
+   "src": "Omni"
+  },
+  {
    "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
    "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
    "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-13T07:11+01:00",
+ "topUpdated": "2026-12-13T09:06+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
