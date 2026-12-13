@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:27:18+01:00",
+ "updated": "2026-12-13T07:11:16+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,9 +7,9 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "22 GP · 15 M · 17 A · 32 P · −3",
-   "l5": "1+4=5",
-   "l5p": 5,
+   "s": "23 GP · 16 M · 18 A · 34 P · −3",
+   "l5": "2+5=7",
+   "l5p": 7,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -40,7 +40,7 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "28 GP · 15 M · 12 A · 27 P · +5",
+   "s": "29 GP · 15 M · 12 A · 27 P · +5",
    "l5": "5+2=7",
    "l5p": 7,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
@@ -51,9 +51,9 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "27 GP · 3 M · 11 A · 14 P · +11",
-   "l5": "0+3=3",
-   "l5p": 3,
+   "s": "28 GP · 3 M · 12 A · 15 P · +10",
+   "l5": "0+4=4",
+   "l5p": 4,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -62,9 +62,9 @@
    "team": "UMass",
    "lg": "NCAA",
    "dr": "2026 R7 #197",
-   "s": "15 GP · 1 M · 4 A · 5 P · −8",
-   "l5": "1+2=3",
-   "l5p": 3,
+   "s": "16 GP · 1 M · 4 A · 5 P · −9",
+   "l5": "1+1=2",
+   "l5p": 2,
    "note": "Freshman i UMass powerplay. Saknades i båda matcherna i Maine 6–7 nov men var tillbaka i uppställningen mot Boston College 13 nov."
   },
   {
@@ -73,9 +73,9 @@
    "team": "Northeastern",
    "lg": "NCAA",
    "dr": "",
-   "s": "15 GP · 6 M · 1 A · 7 P · −2",
-   "l5": "0+1=1",
-   "l5p": 1,
+   "s": "16 GP · 6 M · 1 A · 7 P · −2",
+   "l5": "0+0=0",
+   "l5p": 0,
    "note": "Freshman. Första collegemålet kom mot UMass; två mål (varav det matchavgörande) mot Holy Cross 7 nov."
   },
   {
@@ -84,7 +84,7 @@
    "team": "Lake Superior State",
    "lg": "NCAA",
    "dr": "2024 R7 #222",
-   "s": "15 GP · 1 M · 0 A · 1 P · −5",
+   "s": "16 GP · 1 M · 0 A · 1 P · −5",
    "l5": "0+0=0",
    "l5p": 0,
    "note": "Södertäljekille, son till Mikael Samuelsson. Första NCAA-säsongen efter två år i USHL."
@@ -150,6 +150,33 @@
  ],
  "games": [
   {
+   "team": "dallas",
+   "d": "2026-12-12",
+   "title": "Dallas Stars 8–4 St. Louis Blues",
+   "res": "W",
+   "sc": [
+    "Justin Hryckowian",
+    "Tyler Myers",
+    "Esa Lindell",
+    "Wyatt Johnston 2 (PP)",
+    "Arttu Hyry",
+    "Mikko Rantanen",
+    "Jason Robertson"
+   ],
+   "note": "J. Oettinger 19 räddningar"
+  },
+  {
+   "team": "texas",
+   "d": "2026-12-12",
+   "title": "Texas Stars 2–4 Grand Rapids Griffins",
+   "res": "L",
+   "sc": [
+    "Dylan Hryckowian (PP)",
+    "Artem Shlaine"
+   ],
+   "note": ""
+  },
+  {
    "team": "texas",
    "d": "2026-12-11",
    "title": "Texas Stars 1–3 Grand Rapids Griffins",
@@ -170,29 +197,6 @@
     "Jason Robertson"
    ],
    "note": "J. Oettinger 30 räddningar"
-  },
-  {
-   "team": "texas",
-   "d": "2026-12-05",
-   "title": "Texas Stars 1–4 San Jose Barracuda",
-   "res": "L",
-   "sc": [
-    "Artem Shlaine"
-   ],
-   "note": ""
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-05",
-   "title": "Dallas Stars 5–2 Vancouver Canucks",
-   "res": "W",
-   "sc": [
-    "Miro Heiskanen",
-    "Roope Hintz",
-    "Mikko Rantanen 2",
-    "Justin Hryckowian (PP)"
-   ],
-   "note": "J. Oettinger 10 räddningar"
   }
  ],
  "news": [
@@ -207,6 +211,26 @@
    "auto": true
   },
   {
+   "id": "2026-12-12-Schmidt-1023413",
+   "d": "2026-12-12",
+   "who": "Cameron Schmidt",
+   "kind": "hl",
+   "title": "Schmidt 1+1, matchvinnare när Victoria vann 4–1 mot Kelowna",
+   "game": "Kelowna Rockets 1–4 Victoria Royals",
+   "sum": "0 i plus/minus, 7 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-12-Cherepanov-1023417",
+   "d": "2026-12-12",
+   "who": "Mikhail Cherepanov",
+   "kind": "hl",
+   "title": "Cherepanov 0+1 när Kamloops vann 5–4 mot Prince George",
+   "game": "Prince George Cougars 4–5 Kamloops Blazers",
+   "sum": "−1 i plus/minus, 1 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-12-12-Goos-LeksandsIF",
    "d": "2026-12-12",
    "who": "Måns Goos",
@@ -214,6 +238,46 @@
    "title": "Goos stod när Karlskoga föll 2–5 mot Leksands",
    "game": "Leksands IF 5–2 BIK Karlskoga",
    "sum": "26 räddningar, 5 insläppta mål.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-12-Gorzynski-1023415",
+   "d": "2026-12-12",
+   "who": "Brandon Gorzynski",
+   "kind": "news",
+   "title": "Gorzynski poänglös när Prince Albert vann 3–0 mot Moose Jaw",
+   "game": "Moose Jaw Warriors 0–3 Prince Albert Raiders",
+   "sum": "0 i plus/minus, 3 skott, 2 utvisningsminuter.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-12-Kuhta-Merrimack",
+   "d": "2026-12-12",
+   "who": "Jasper Kuhta",
+   "kind": "news",
+   "title": "Kuhta poänglös när UMass föll 2–6 mot Merrimack",
+   "game": "UMass 2–6 Merrimack",
+   "sum": "−1 i plus/minus, 2 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-12-Sharkey-BostonUniver",
+   "d": "2026-12-12",
+   "who": "Dawson Sharkey",
+   "kind": "news",
+   "title": "Sharkey poänglös när Northeastern föll 5–7 mot Boston University",
+   "game": "Boston University 7–5 Northeastern",
+   "sum": "0 i plus/minus, 0 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-12-Samuelsson-MinnesotaSta",
+   "d": "2026-12-12",
+   "who": "William Samuelsson",
+   "kind": "news",
+   "title": "Samuelsson poänglös när Lake Superior State vann 3–2 mot Minnesota State",
+   "game": "Lake Superior State 3–2 Minnesota State",
+   "sum": "0 i plus/minus, 0 skott.",
    "auto": true
   },
   {
@@ -325,116 +389,9 @@
    "game": "Prince Albert Raiders 6–2 Lethbridge Hurricanes",
    "sum": "+2 i plus/minus, 2 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-08-Joki-2701518",
-   "d": "2026-12-08",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK vann 3–0 mot Sport",
-   "game": "HIFK 3–0 Sport",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-08-Brown-29286",
-   "d": "2026-12-08",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 1+0 när London föll 2–8 mot Windsor",
-   "game": "London Knights 2–8 Windsor Spitfires",
-   "sum": "−3 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-08-Fegaras-HolyCross",
-   "d": "2026-12-08",
-   "who": "George Fegaras",
-   "kind": "hl",
-   "title": "Fegaras 0+1 när Cornell vann 6–1 mot Holy Cross",
-   "game": "Cornell 6–1 Holy Cross",
-   "sum": "+3 i plus/minus, 3 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Sharkey",
-   "club": "Northeastern",
-   "t": "2026-12-12T23:00:00Z",
-   "opp": "Boston University",
-   "s": "Boston",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Samuelsson",
-   "club": "Lake Superior State",
-   "t": "2026-12-12T23:07:00Z",
-   "opp": "Minnesota State",
-   "s": "Minnesota State",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Gorzynski",
-   "club": "Prince Albert Raiders",
-   "t": "2026-12-13T00:00:00Z",
-   "opp": "Moose Jaw Warriors",
-   "s": "Moose Jaw",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Kuhta",
-   "club": "UMass",
-   "t": "2026-12-13T00:00:00Z",
-   "opp": "Merrimack",
-   "s": "Merrimack",
-   "home": true
-  },
-  {
-   "team": "dallas",
-   "t": "2026-12-13T01:00:00Z",
-   "opp": "St. Louis Blues",
-   "s": "St. Louis",
-   "home": true
-  },
-  {
-   "team": "texas",
-   "t": "2026-12-13T01:00:00Z",
-   "opp": "Grand Rapids Griffins",
-   "s": "Grand Rapids",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Cherepanov",
-   "club": "Kamloops Blazers",
-   "t": "2026-12-13T02:00:00Z",
-   "opp": "Prince George Cougars",
-   "s": "Prince George",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-13T02:05:00Z",
-   "opp": "Kelowna Rockets",
-   "s": "Kelowna",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Vaněček",
-   "club": "Tri-City Americans",
-   "t": "2026-12-13T02:05:00Z",
-   "opp": "Seattle Thunderbirds",
-   "s": "Seattle",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -599,11 +556,29 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2026-12-20T00:05:00Z",
+   "opp": "Windsor Spitfires",
+   "s": "Windsor",
+   "home": false
+  },
+  {
    "team": "texas",
    "t": "2026-12-20T01:00:00Z",
    "opp": "Chicago Wolves",
    "s": "Chicago",
    "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Vaněček",
+   "club": "Tri-City Americans",
+   "t": "2026-12-20T02:05:00Z",
+   "opp": "Spokane Chiefs",
+   "s": "Spokane",
+   "home": false
   },
   {
    "team": "dallas",
@@ -622,37 +597,37 @@
  ],
  "top": [
   {
-   "t": "Dataintrång mot Akademibokhandeln och Bokus",
-   "sum": "Bokusgruppen – där både Akademibokhandeln och Bokus ingår – har drabbats av ett dataintrång i sin it-miljö. En obehörig aktör har kommit åt miljontals kunduppgifter, enligt ett pressmeddelande.",
-   "url": "https://www.svt.se/nyheter/inrikes/dataintrang-mot-akademibokhandeln-och-bokus",
+   "t": "13 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/utrikes/13-december-nattens-nyheter-z2ywh2",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expertens kritik: Fabriken ligger för nära bebyggelse",
-   "sum": "Fabriken med sprängmedel låg alldeles för nära bebyggelse i den lilla serbiska byn Baric. Det säger Henric Östmark vid Totalförsvarets forskningsinstitut till SVT Nyheter.",
-   "url": "https://omni.se/expertens-kritik-fabriken-ligger-for-nara-bebyggelse/a/8P63kd",
+   "t": "Trump uppges hota Kuba: Exil eller invasion i år",
+   "sum": "Trumpadministrationen försöker pressa Kubas ledarskap till att gå i exil i Turkiet, uppger flera källor för New York Times.",
+   "url": "https://omni.se/trump-uppges-hota-kuba-exil-eller-invasion-i-ar/a/GPazoq",
    "src": "Omni"
   },
   {
-   "t": "Explosioner i Serbien – över 1 700 uppges ha skadats",
-   "sum": "Flera kraftiga explosioner inträffade vid en sprängämnesfabrik utanför Belgrad i Serbien natten mot lördag. Minst 11 personer är döda och över 1 700 har skadats, rapporterar lokala medier. Serbiens premiärminister Djuro Macut har nu utlyst tre dagars landssorg.",
-   "url": "https://www.svt.se/nyheter/utrikes/explosioner-i-serbien-evakuering-nara-belgrad",
+   "t": "Kvinnornas vittnesmål inifrån Onlyfans-huset på Mallorca",
+   "sum": "Genom hot, våld och isolering misstänks en grupp män under flera år ha tvingat kvinnor att göra sexfilmer till bland annat Onlyfans. En av männens tidigare flickvänner berättar att hon blev attackerad och svårt misshandlad under en resa till Spanien. – Jag trodde inte jag skulle överleva.",
+   "url": "https://www.svt.se/nyheter/inrikes/kvinnornas-vittnesmal-inifran-onlyfans-huset-pa-mallorca",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Svenskt Näringslivs vd vill ha elstöd för företag",
-   "sum": "Jan-Olof Jacke, vd på Svenskt Näringsliv, beskriver de höga elpriserna som tillväxthämmande. Nu vill han använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag.",
-   "url": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
+   "t": "Serber sluter upp – skänker enorma mängder förnödenheter",
+   "sum": "Efter de kraftiga explosionerna vid en sprängämnesfabrik i serbiska Baric har hjälpinsatserna mobiliserats i grannstaden. Röda Korset finns på plats för att stötta de drabbade, samtidigt som civila sluter upp för att bidra med förnödenheter – i väldigt stora mängder.",
+   "url": "https://www.svt.se/nyheter/utrikes/serber-sluter-upp-skanker-enorma-mangder-fornodenheter",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Boende: Oro i området – det känns jätteläskigt",
-   "sum": "20-åriga Leo blev vittne till hur oroliga människor samlades kring vad han tror är den man som skottskadades i Gävlestadsdelen Sätra på lördagskvällen. Han bor i närheten och säger till Aftonbladet att han från sitt köksfönster har kunnat se poliserna söka i området.",
-   "url": "https://omni.se/boende-oro-i-omradet-det-kanns-jattelaskigt/a/nLA5xB",
-   "src": "Omni"
+   "t": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
+   "sum": "Efter rekorddyra elpriser i södra Sverige kommer möjliga lättnader. Ringhals 4 återstartar i helgen – och julledigheten kan minska industrins elanvändning. Men först väntar en köldknäpp som kan hålla priserna uppe.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-12T23:27+01:00",
+ "topUpdated": "2026-12-13T07:11+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -662,20 +637,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 31,
-     "g": 4,
+     "gp": 32,
+     "g": 5,
      "a": 9,
-     "p": 13,
-     "pm": 9
+     "p": 14,
+     "pm": 10
     }
    ],
    "last": {
-    "d": "2026-12-11",
+    "d": "2026-12-12",
     "lg": "NHL",
-    "g": 0,
+    "g": 1,
     "a": 0,
-    "pm": -1,
-    "vs": "förlust 4–5 efter förl. mot New York"
+    "pm": 1,
+    "vs": "förlust 4–5 efter straffar mot Florida"
    }
   },
   {
@@ -686,11 +661,11 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 11,
+     "gp": 12,
      "g": 4,
-     "a": 7,
-     "p": 11,
-     "pm": 5
+     "a": 8,
+     "p": 12,
+     "pm": 6
     },
     {
      "lg": "AHL",
@@ -703,12 +678,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-10",
+    "d": "2026-12-12",
     "lg": "NHL",
     "g": 0,
     "a": 1,
     "pm": 1,
-    "vs": "vinst 4–3 efter förl. mot Montréal"
+    "vs": "förlust 2–3 efter förl. mot Buffalo"
    }
   },
   {
@@ -719,20 +694,20 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 19,
+     "gp": 20,
      "g": 3,
      "a": 1,
      "p": 4,
-     "pm": -3
+     "pm": -4
     }
    ],
    "last": {
-    "d": "2026-12-11",
+    "d": "2026-12-12",
     "lg": "AHL",
     "g": 0,
     "a": 0,
-    "pm": 0,
-    "vs": "förlust 2–4 mot Utica"
+    "pm": -1,
+    "vs": "vinst 3–2 mot Belleville"
    }
   },
   {
