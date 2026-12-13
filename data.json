@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:08:26+01:00",
+ "updated": "2026-12-13T23:18:57+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "26 GP · 11 M · 22 A · 33 P · +9",
-   "l5": "4+1=5",
-   "l5p": 5,
+   "s": "27 GP · 12 M · 22 A · 34 P · +10",
+   "l5": "5+1=6",
+   "l5p": 6,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -616,9 +616,9 @@
  ],
  "top": [
   {
-   "t": "Svensk man död i Bangkok, enligt Thailändska medier",
-   "sum": "En svensk man har hittats död i Thailands huvudstad Bangkok, rapporterar lokala medier. Lokal polis utreder händelsen.",
-   "url": "https://www.svt.se/nyheter/utrikes/svensk-man-dod-i-bangkok-enligt-thailandska-medier",
+   "t": "Så påverkas Sverige av de höga elpriserna",
+   "sum": "Skenande elpriser i framför allt södra Sverige slår hårt mot både privatpersoner och företagare och har blivit en hett omdebatterad politisk fråga. Följ SVT:s direktrapportering om utvecklingen här.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
    "src": "SVT Nyheter"
   },
   {
@@ -628,25 +628,25 @@
    "src": "Omni"
   },
   {
-   "t": "Så påverkas Sverige av de höga elpriserna",
-   "sum": "Skenande elpriser i framför allt södra Sverige slår hårt mot både privatpersoner och företagare och har blivit en hett omdebatterad politisk fråga. Följ SVT:s direktrapportering om utvecklingen här.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
+   "t": "Valerija återvänder till sitt förstörda hus",
+   "sum": "Valerija Todorović bor i Baric, som ligger i nära anslutning till den sprängämnesfabrik som drabbades av en serie explosioner under lördagen. Hon beskriver en dramatisk natt. – Precis när jag kom in i rummet kom dörren flygandes.",
+   "url": "https://www.svt.se/nyheter/utrikes/baric-bo-vi-visste-att-det-fanns-farliga-amnen-sa-vi-flydde",
    "src": "SVT Nyheter"
   },
   {
-   "t": "”Hade full skyddsutrustning på men de blev ändå sjuka”",
-   "sum": "Byggföretaget NCC avbryter allt arbete på SSAB:s nya stålverk i Luleå, skriver SvD.",
-   "url": "https://omni.se/hade-full-skyddsutrustning-pa-men-de-blev-anda-sjuka/a/ARl885",
+   "t": "Ulriksson mållös: ”Mycket besviken på mig själv”",
+   "sum": "Storvreta-spelaren Sakarias Ulriksson hade möjlighet att både vinna VM-guld och slå mästerskapsrekord i antalet mål. Men Tjeckien vann finalen och Ulriksson blev mållös.",
+   "url": "https://omni.se/ulriksson-mallos-mycket-besviken-pa-mig-sjalv/a/KLyEV6",
    "src": "Omni"
   },
   {
-   "t": "Violeta och familjen ”bara sekunder från att dö” i serbiska explosionerna",
-   "sum": "Violeta Staletovic och hennes familj var nära att dö när deras hem skadades av de kraftiga explosionerna i serbiska Baric under natten mot lördagen. Till AFP säger 49-åringen att hon och dottern ”bara var sekunder från att dö”.",
-   "url": "https://omni.se/mamman-violeta-och-barnen-nara-att-do-i-baric-forstod-inte-vad-som-hande/a/536m9e",
+   "t": "Polen rasar mot AFD-ledaren: ”SS-farfar hade varit stolt”",
+   "sum": "Polens utrikesminister Radoslaw Sikorski går till hårt angrepp mot Alice Weidel, partiledare för tyska invandringskritiska AFD. På X skriver han om ett uttalande som Weidel gjorde tidigare i veckan, där hon kallade de allierades bombningar av Tyskland under andra världskriget för ”brott mot mänskligheten”.",
+   "url": "https://omni.se/polen-rasar-mot-afd-ledaren-ss-farfar-hade-varit-stolt/a/0v4j4J",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-13T22:08+01:00",
+ "topUpdated": "2026-12-13T23:18+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -726,7 +726,7 @@
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 0–0 mot Toronto"
+    "vs": "vinst 4–1 mot Toronto"
    }
   },
   {
