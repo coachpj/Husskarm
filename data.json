@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:02:50+01:00",
+ "updated": "2026-12-14T17:46:39+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -51,7 +51,7 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "28 GP · 3 M · 11 A · 14 P · +10",
+   "s": "28 GP · 3 M · 11 A · 14 P · +9",
    "l5": "0+3=3",
    "l5p": 3,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
@@ -247,7 +247,7 @@
    "kind": "hl",
    "title": "Cherepanov 0+1 när Kamloops vann 5–4 mot Prince George",
    "game": "Prince George Cougars 4–5 Kamloops Blazers",
-   "sum": "−1 i plus/minus, 1 skott.",
+   "sum": "−2 i plus/minus, 1 skott.",
    "auto": true
   },
   {
@@ -605,7 +605,7 @@
  "top": [
   {
    "t": "Säsongen för vinterkräksjukan är här",
-   "sum": "Smittspridningen av vinterkräksjukan har tagit fart och virussäsongen är nu här, enligt Folkhälsomyndigheten. – Nu när säsongen är igång förväntar vi oss att antalet fall av vinterkräksjuka kommer att öka under de närmaste veckorna, säger biträdande statsepidemiolog Erik Sturegård i ett pressmeddelande.",
+   "sum": "Smittspridningen av vinterkräksjukan har tagit fart och virussäsongen är nu här, enligt Folkhälsomyndigheten. ”Nu när säsongen är igång förväntar vi oss att antalet fall av vinterkräksjuka kommer att öka under de närmaste veckorna”, säger biträdande statsepidemiolog Erik Sturegård i ett pressmeddelande.",
    "url": "https://www.svt.se/nyheter/inrikes/sasongen-for-vinterkraksjukan-ar-har",
    "src": "SVT Nyheter"
   },
@@ -616,25 +616,25 @@
    "src": "Omni"
   },
   {
-   "t": "SSU:s valanalys klar: S ”fegade ur” i valrörelsen",
-   "sum": "Socialdemokraterna misslyckades med sin valrörelse genom att fokusera för lite på den egna politiken. Det slår partiets ungdomsförbund SSU fast i sin valanalys. – Man fegade ur, säger SSU:s ordförande Moska Hassas.",
-   "url": "https://www.svt.se/nyheter/inrikes/ssus-valanalys-klar-s-fegade-ur-i-valrorelsen",
+   "t": "Hultqvist (S)lämnar: ”Släppa fram någon ny”",
+   "sum": "S-toppen Peter Hultqvist lämnar sitt uppdrag som försvarspolitisk talesperson för Socialdemokraterna. Han lämnar även sin post som vice ordförande i försvarsutskottet. – Jag har hållit på med det här i nästan 16 år och då kan det finnas synpunkter på att man kanske bör göra något annat eller släppa fram någon ny, säger han.",
+   "url": "https://www.svt.se/nyheter/inrikes/hultqvist-s-bor-gora-nagot-annat-eller-slappa-fram-nagon-ny",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Ryssland fick stå utanför familjefotot i Miami",
+   "sum": "Världsledarna på plats vid G20-mötet i Miami har nu tagit den traditionella gruppbilden, som brukar beskrivas som ett ”familjefoto”.",
+   "url": "https://omni.se/ryssland-fick-sta-utanfor-familjefotot-i-miami/a/z0rGKK",
+   "src": "Omni"
   },
   {
    "t": "Bästa tipsen – så sänker du din elräkning",
    "sum": "Elpriserna är åter igen i fokus och många försöker få ner kostnaderna hemma. Men vad är egentligen det bästa att göra för den som vill få ner elkostnaden hemma?",
    "url": "https://www.svt.se/nyheter/ekonomi/basta-tipsen-sa-sanker-du-din-elrakning",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "S-toppen slutar som försvarspolitisk talesperson",
-   "sum": "S-toppen Peter Hultqvist slutar som försvarspolitisk talesperson och blir i stället ledamot i utrikesutskottet, rapporterar DN.",
-   "url": "https://omni.se/s-toppen-hultqvist-slutar-som-forsvarspolitisk-talesperson/a/g307y1",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-14T16:02+01:00",
+ "topUpdated": "2026-12-14T17:46+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
