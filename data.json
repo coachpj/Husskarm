@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:58:40+01:00",
+ "updated": "2026-12-14T09:30:05+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -604,15 +604,15 @@
  ],
  "top": [
   {
-   "t": "14 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/utrikes/14-december-nattens-nyheter-zdnfrc",
+   "t": "SMHI varnar för plötslig ishalka",
+   "sum": "Plötsligt kan det bli halt på vägarna i västra och södra Götaland, varnar SMHI.",
+   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-plotslig-ishalka-twdldp",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Experten: ”Gör ingen större skillnad för företag i kris”",
-   "sum": "Elskatten kommer inte att höjas genom indexering vid årsskiftet, meddelade energiminister Carl-Oskar Bohlin (M) i söndagens Agenda i SVT. För pressade företagare innebär det dock ingen större lättnad på kort sikt, säger Företagarnas näringspolitiske expert André Nilsson till TV4 Nyheterna.",
-   "url": "https://omni.se/experten-gor-ingen-storre-skillnad-for-foretag-i-kris/a/Oy3b01",
+   "t": "E4:an avstängd i timmar efter olycka",
+   "sum": "E4 vid Välsta utanför Hudiksvall är avstängd i båda riktningar på grund av ett bärgningsarbete, rapporterar SR:s trafikredaktion.",
+   "url": "https://omni.se/e4-an-avstangd-i-timmar-efter-olycka/a/z0rLLb",
    "src": "Omni"
   },
   {
@@ -622,19 +622,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Så påverkas Sverige av de höga elpriserna",
-   "sum": "Skenande elpriser i framför allt södra Sverige slår hårt mot både privatpersoner och företagare och har blivit en hett omdebatterad politisk fråga. Följ SVT:s direktrapportering om utvecklingen här.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
-   "src": "SVT Nyheter"
+   "t": "Viktigaste nyheterna på tre minuter",
+   "sum": "Utrikesminister Ebba Busch (KD) välkomnar beskedet om att pausa den automatiska uppräkningen av elskatten, men vill gå ännu längre.",
+   "url": "https://omni.se/viktigaste-nyheterna-pa-tre-minuter/a/Vx1lLp",
+   "src": "Omni"
   },
   {
-   "t": "Burnham: Jag kommer konfrontera Putin under G20",
-   "sum": "Den brittiske premiärministern Andy Burnham lovar att konfrontera Vladimir Putin under veckans G20-toppmöte, rapporterar BBC. Den ryske presidenten har meddelat att han kommer att delta i mötet i Miami via videolänk.",
-   "url": "https://omni.se/burnham-jag-kommer-konfrontera-putin-under-g20/a/6PkwgO",
+   "t": "Analyser: Trump vill glänsa – men kommer han lyckas?",
+   "sum": "Emmanuel Macron, Xi Jinping och Vladimir Putin finns bland världsledarna som deltar i veckans G20-toppmöte. Men trots den imponerande gästlistan är det få bedömare som tror att mötet kommer leda till några större politiska genombrott.",
+   "url": "https://omni.se/analyser-trump-vill-uppratta-sin-heder-men-kommer-han-lyckas/a/PvyrV7",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-14T06:58+01:00",
+ "topUpdated": "2026-12-14T09:30+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
