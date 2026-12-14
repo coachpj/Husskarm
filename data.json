@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:18:57+01:00",
+ "updated": "2026-12-14T06:58:40+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -201,6 +201,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-13-Brown-29308",
+   "d": "2026-12-13",
+   "who": "Ryan Brown",
+   "kind": "hl",
+   "title": "Brown 1+0 när London vann 6–2 mot Erie",
+   "game": "Erie Otters 2–6 London Knights",
+   "sum": "+1 i plus/minus, 4 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-12-12-Vaněček-1023419",
    "d": "2026-12-12",
    "who": "Jakub Vaněček",
@@ -379,38 +389,9 @@
    "game": "Lake Superior State 1–5 Minnesota State",
    "sum": "0 i plus/minus, 0 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-09-Joki-2701520",
-   "d": "2026-12-09",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK föll 3–4 mot Jukurit",
-   "game": "Jukurit 4–3 HIFK",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-09-Gorzynski-1023400",
-   "d": "2026-12-09",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 1+1 när Prince Albert vann 6–2 mot Lethbridge",
-   "game": "Prince Albert Raiders 6–2 Lethbridge Hurricanes",
-   "sum": "+2 i plus/minus, 2 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Brown",
-   "club": "London Knights",
-   "t": "2026-12-13T21:00:00Z",
-   "opp": "Erie Otters",
-   "s": "Erie",
-   "home": false
-  },
   {
    "team": "dallas",
    "t": "2026-12-16T02:30:00Z",
@@ -612,9 +593,34 @@
    "opp": "Calgary Flames",
    "s": "Calgary",
    "home": true
+  },
+  {
+   "team": "dallas",
+   "t": "2026-12-28T00:00:00Z",
+   "opp": "Montréal Canadiens",
+   "s": "Montréal",
+   "home": false
   }
  ],
  "top": [
+  {
+   "t": "14 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/utrikes/14-december-nattens-nyheter-zdnfrc",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Experten: ”Gör ingen större skillnad för företag i kris”",
+   "sum": "Elskatten kommer inte att höjas genom indexering vid årsskiftet, meddelade energiminister Carl-Oskar Bohlin (M) i söndagens Agenda i SVT. För pressade företagare innebär det dock ingen större lättnad på kort sikt, säger Företagarnas näringspolitiske expert André Nilsson till TV4 Nyheterna.",
+   "url": "https://omni.se/experten-gor-ingen-storre-skillnad-for-foretag-i-kris/a/Oy3b01",
+   "src": "Omni"
+  },
+  {
+   "t": "Minst 60 döda efter jordskalv i Kina",
+   "sum": "Minst 60 personer har omkommit i en jordbävning med magnituden 5,8 i provinsen Gansu, nordvästra Kina, rapporterar statliga medier. Dödssiffran kan komma att stiga.",
+   "url": "https://www.svt.se/nyheter/utrikes/minst-14-doda-i-jordbavning-i-kina",
+   "src": "SVT Nyheter"
+  },
   {
    "t": "Så påverkas Sverige av de höga elpriserna",
    "sum": "Skenande elpriser i framför allt södra Sverige slår hårt mot både privatpersoner och företagare och har blivit en hett omdebatterad politisk fråga. Följ SVT:s direktrapportering om utvecklingen här.",
@@ -622,31 +628,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Bohlins: Indexeringen av elskatten ska tas bort",
-   "sum": "Regeringen tar bort indexeringen av elskatten, säger energiminister Carl-Oskar Bohlin i SVT-programmet Agenda. Han säger att regeringen ”så snabbt som möjligt” ska ta initiativ för att den ”ska bort från bordet”.",
-   "url": "https://omni.se/regeringen-indexeringen-av-elskatten-tas-bort/a/1vBQQM",
-   "src": "Omni"
-  },
-  {
-   "t": "Valerija återvänder till sitt förstörda hus",
-   "sum": "Valerija Todorović bor i Baric, som ligger i nära anslutning till den sprängämnesfabrik som drabbades av en serie explosioner under lördagen. Hon beskriver en dramatisk natt. – Precis när jag kom in i rummet kom dörren flygandes.",
-   "url": "https://www.svt.se/nyheter/utrikes/baric-bo-vi-visste-att-det-fanns-farliga-amnen-sa-vi-flydde",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ulriksson mållös: ”Mycket besviken på mig själv”",
-   "sum": "Storvreta-spelaren Sakarias Ulriksson hade möjlighet att både vinna VM-guld och slå mästerskapsrekord i antalet mål. Men Tjeckien vann finalen och Ulriksson blev mållös.",
-   "url": "https://omni.se/ulriksson-mallos-mycket-besviken-pa-mig-sjalv/a/KLyEV6",
-   "src": "Omni"
-  },
-  {
-   "t": "Polen rasar mot AFD-ledaren: ”SS-farfar hade varit stolt”",
-   "sum": "Polens utrikesminister Radoslaw Sikorski går till hårt angrepp mot Alice Weidel, partiledare för tyska invandringskritiska AFD. På X skriver han om ett uttalande som Weidel gjorde tidigare i veckan, där hon kallade de allierades bombningar av Tyskland under andra världskriget för ”brott mot mänskligheten”.",
-   "url": "https://omni.se/polen-rasar-mot-afd-ledaren-ss-farfar-hade-varit-stolt/a/0v4j4J",
+   "t": "Burnham: Jag kommer konfrontera Putin under G20",
+   "sum": "Den brittiske premiärministern Andy Burnham lovar att konfrontera Vladimir Putin under veckans G20-toppmöte, rapporterar BBC. Den ryske presidenten har meddelat att han kommer att delta i mötet i Miami via videolänk.",
+   "url": "https://omni.se/burnham-jag-kommer-konfrontera-putin-under-g20/a/6PkwgO",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-13T23:18+01:00",
+ "topUpdated": "2026-12-14T06:58+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -680,7 +668,7 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 12,
+     "gp": 13,
      "g": 4,
      "a": 8,
      "p": 12,
@@ -697,12 +685,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-12",
+    "d": "2026-12-13",
     "lg": "NHL",
     "g": 0,
-    "a": 1,
-    "pm": 1,
-    "vs": "förlust 2–3 efter förl. mot Buffalo"
+    "a": 0,
+    "pm": 0,
+    "vs": "vinst 4–3 mot Toronto"
    }
   },
   {
@@ -713,20 +701,20 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 20,
-     "g": 3,
+     "gp": 21,
+     "g": 4,
      "a": 1,
-     "p": 4,
+     "p": 5,
      "pm": -4
     }
    ],
    "last": {
     "d": "2026-12-13",
     "lg": "AHL",
-    "g": 0,
+    "g": 1,
     "a": 0,
     "pm": 0,
-    "vs": "vinst 4–1 mot Toronto"
+    "vs": "vinst 8–3 mot Toronto"
    }
   },
   {
