@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:51:55+01:00",
+ "updated": "2026-12-14T16:02:50+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -604,10 +604,16 @@
  ],
  "top": [
   {
-   "t": "Talmannens fru Helena Norlén är död",
-   "sum": "Talmannen Andreas Norléns fru Helena Norlén har dött, skriver riksdagen på sin hemsida.",
-   "url": "https://www.svt.se/nyheter/inrikes/talmannens-fru-ar-dod",
+   "t": "Säsongen för vinterkräksjukan är här",
+   "sum": "Smittspridningen av vinterkräksjukan har tagit fart och virussäsongen är nu här, enligt Folkhälsomyndigheten. – Nu när säsongen är igång förväntar vi oss att antalet fall av vinterkräksjuka kommer att öka under de närmaste veckorna, säger biträdande statsepidemiolog Erik Sturegård i ett pressmeddelande.",
+   "url": "https://www.svt.se/nyheter/inrikes/sasongen-for-vinterkraksjukan-ar-har",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Har du koll på inrikesnyheterna?",
+   "sum": "Vad gjorde kallbadhuset efter den rekordstora elnotan? Vad är speciellt med årets influensavaccin? Och har du koll på det nya vägmärket?",
+   "url": "https://omni.se/har-du-koll-pa-inrikesnyheterna/a/Oy3p3b",
+   "src": "Omni"
   },
   {
    "t": "SSU:s valanalys klar: S ”fegade ur” i valrörelsen",
@@ -622,19 +628,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Fabrikens högste chef efter explosionerna: ”Redo att bära ansvaret”",
-   "sum": "En kedjereaktion av explosioner på en sprängmedelsfabrik skakade Serbien under natten mot lördagen. Orsaken är fortsatt inte fastställd – men fabrikens högste chef säger att han är redo att bära ansvaret.",
-   "url": "https://www.svt.se/nyheter/utrikes/fabrikens-hogste-chef-efter-explosionerna-redo-att-bara-ansvaret",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Här är systemet som kan förändra hela hantverksbranschen",
-   "sum": "Spring mellan bilen och arbetsplatsen, tunga verktyg på höfterna och ständigt letande efter saker som försvinner. Det är klassiska vardagsproblem för många hantverkare.",
-   "url": "https://omni.se/har-ar-systemet-som-kan-forandra-hela-hantverksbranschen/a/0pXlRo",
+   "t": "S-toppen slutar som försvarspolitisk talesperson",
+   "sum": "S-toppen Peter Hultqvist slutar som försvarspolitisk talesperson och blir i stället ledamot i utrikesutskottet, rapporterar DN.",
+   "url": "https://omni.se/s-toppen-hultqvist-slutar-som-forsvarspolitisk-talesperson/a/g307y1",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-14T13:51+01:00",
+ "topUpdated": "2026-12-14T16:02+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
