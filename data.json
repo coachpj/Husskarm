@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:53:32+01:00",
+ "updated": "2026-12-15T09:04:10+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -604,12 +604,6 @@
  ],
  "top": [
   {
-   "t": "15 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/utrikes/15-december-nattens-nyheter-9ub9b0",
-   "src": "SVT Nyheter"
-  },
-  {
    "t": "SVT/Verian: Ny skräcksiffra för Centerpartiet",
    "sum": "Sedan valet i september har varannan C-väljare lämnat partiet visar Verians decembermätning. Stödet för Centerpartiet är nu ett av de lägsta som någonsin uppmätts av opinionsinstitutet. – Centerpartiet tappar väljare åt både vänster och höger, säger Per Söderpalm.",
    "url": "https://www.svt.se/nyheter/inrikes/svtverian-ny-skracksiffra-for-centerpartiet",
@@ -622,19 +616,25 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Gott om techledare på G20 men ingen Huang på middagen",
-   "sum": "En rad techledare dök upp på middagen som hölls i anslutning till G20-toppmötet i Miami, däribland Elon Musk och Tim Cook samt AI-grundarna Sam Altman och Dario Amodei. En som lyste med sin frånvaro var samtidigt Jensen Huang, noterar The Guardian.",
-   "url": "https://omni.se/gott-om-techledare-pa-g20-men-ingen-huang-pa-middagen/a/wd8eld",
-   "src": "Omni"
-  },
-  {
    "t": "Volontär: Inga beboeliga hus – och vintern är på väg",
    "sum": "Hundratals volontärer arbetar med att få ut hjälp till de tusentals Baricbor som fått lämna sina hus efter den stora explosionen i Serbien. Men frågetecknen är många om framtiden. – Förutom det materialla är det också en fråga om att känna trygghet, säger Dragoslav Ljubičić som är med och koordinerar hjälpinsatserna.",
    "url": "https://www.svt.se/nyheter/utrikes/volontar-inga-beboliga-hus-och-vintern-ar-pa-vag",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Dadgostar: Utesluter inte misstroende mot Bohlin",
+   "sum": "Vänsterpartiets partiledare Nooshi Dadgostar utesluter inte en misstroendeförklaring mot energiminister Carl-Oskar Bohlin (M) om regeringen inte lyckas dämpa de skenande elpriserna. Det meddelar hon till TT inför tisdagens möte med Bohlin.",
+   "url": "https://omni.se/dadgostar-utesluter-inte-misstroende-mot-bohlin/a/dJmO0X",
+   "src": "Omni"
+  },
+  {
+   "t": "Flaskhalsmiljarder hamnar i utlandet – trots svenskt nej",
+   "sum": "Det norskägda bolaget Baltic Cable har använt miljarder i flaskhalsintäkter för att investera i en elkabel mellan Irland och Wales – trots att svenska myndigheter sagt nej, skriver Sydsvenskan.",
+   "url": "https://omni.se/flaskhalsmiljarder-hamnar-i-utlandet-trots-svenskt-nej/a/0v4nWJ",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-15T06:53+01:00",
+ "topUpdated": "2026-12-15T09:04+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
