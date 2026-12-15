@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:34:26+01:00",
+ "updated": "2026-12-15T22:20:58+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -604,22 +604,16 @@
  ],
  "top": [
   {
-   "t": "Fackliga debattören: Börja samarbeta med SD i sakfrågor",
-   "sum": "S och SD bör samarbeta – i frågor där man är överens. Det tycker Max Jerneck, chefsekonom på tankesmedjan Katalys. – Lägger man fram förslag måste man också vara beredd på att SD kommer att vilja diskutera detaljerna, säger han.",
-   "url": "https://www.svt.se/nyheter/inrikes/fackliga-debattoren-borja-samarbeta-med-sd-i-sakfragor",
+   "t": "Gränspolis åtalad för dödskjutningen av Alex Pretti i Minneapolis",
+   "sum": "Åklagare i Minnesota har åtalat en federal gränspolis för mord på sjuksköterskan Alex Pretti i Minneapolis, rapporterar Reuters. Pretti sköts ihjäl i samband med de omfattande ICE-protesterna i januari. En efterlysning har utfärdats för den misstänkte.",
+   "url": "https://www.svt.se/nyheter/utrikes/granspolis-atalad-for-dodskjutningen-av-alex-pretti-i-minneapolis",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Har du koll på nöjesnyheterna?",
-   "sum": "Vilken av Michael Jacksons ägodelar såldes för 137 miljoner kronor? Och vad krävs för att bli insläppt i Moderna museets exklusiva krets?",
-   "url": "https://omni.se/har-du-koll-pa-nojesnyheterna/a/yz74yJ",
+   "t": "Ukrainakriget och Brasilien saknas i deklarationen",
+   "sum": "Den gemensamma deklaration som G20-länderna tillsammans enats om efter toppmötet i Miami saknar två viktiga delar: ett uttalande om Ukrainakriget och en underskrift från Brasiliens president Lula da Silva.",
+   "url": "https://omni.se/ukrainakriget-och-brasilien-saknas-i-deklarationen/a/wd8ALM",
    "src": "Omni"
-  },
-  {
-   "t": "Analys: ”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
-   "sum": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
-   "url": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Trump: Vill absolut inte se begränsningar av AI",
@@ -628,13 +622,19 @@
    "src": "Omni"
   },
   {
-   "t": "Volontär: Inga beboeliga hus – och vintern är på väg",
-   "sum": "Hundratals volontärer arbetar med att få ut hjälp till de tusentals Baricbor som fått lämna sina hus efter den stora explosionen i Serbien. Men frågetecknen är många om framtiden. – Förutom det materialla är det också en fråga om att känna trygghet, säger Dragoslav Ljubičić som är med och koordinerar hjälpinsatserna.",
-   "url": "https://www.svt.se/nyheter/utrikes/volontar-inga-beboliga-hus-och-vintern-ar-pa-vag",
+   "t": "Fackliga debattören: Börja samarbeta med SD i sakfrågor",
+   "sum": "S och SD bör samarbeta – i frågor där man är överens. Det tycker Max Jerneck, chefsekonom på tankesmedjan Katalys. – Lägger man fram förslag måste man också vara beredd på att SD kommer att vilja diskutera detaljerna, säger han.",
+   "url": "https://www.svt.se/nyheter/inrikes/fackliga-debattoren-borja-samarbeta-med-sd-i-sakfragor",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Lavrovs utspel: Ukraina styrs av en nazistregim",
+   "sum": "Rysslands utrikesminister Sergej Lavrov påstår att Ukraina styrs av en ”nazistregim”, rapporterar AFP.",
+   "url": "https://omni.se/lavrovs-utspel-ukraina-styrs-av-en-nazistregim/a/0v4GPg",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-15T20:34+01:00",
+ "topUpdated": "2026-12-15T22:20+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
