@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:02:22+01:00",
+ "updated": "2026-12-16T15:56:57+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -519,10 +519,16 @@
  ],
  "top": [
   {
-   "t": "Statsepidemiologen om trippelsmockan: Kan nå sin topp vid jul och nyår",
-   "sum": "I jul finns det risk för en riktig trippelsmocka när säsongsinfluensa, vinterkräksjuka och covid-19 slår till samtidigt. – Det är inte allvarligare än vanligt men det ovanliga är att de slår till samtidigt, säger statsepidemiolog Anders Johansson.",
-   "url": "https://www.svt.se/nyheter/inrikes/statsepidemiologen-om-trippelsmockan-kan-na-sin-topp-vid-jul-och-nyar",
+   "t": "Partitoppens råd till S: Ryck SD-plåstret snabbt",
+   "sum": "Kommer S och SD att börja samarbeta? SD-toppen Magnus Persson tror det – och uppmanar S att rycka ”SD-plåstret” snabbt. Men bland flera S-profiler är motståndet kompakt.",
+   "url": "https://www.svt.se/nyheter/inrikes/partitoppens-rad-till-s-ryck-sd-plastret-snabbt",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Statsministern: “Mycket stora återbetalningar” av elavgifterna",
+   "sum": "Statsminister Ulf Kristersson (M) uppger för Aftonbladet att svenska elkonsumenter ska få ”mycket stora återbetalningar” av elavgifterna. Det är dock oklart när ett sådant stöd kan vara på plats.",
+   "url": "https://omni.se/statsministern-mycket-stora-aterbetalningar/a/M51A7M",
+   "src": "Omni"
   },
   {
    "t": "Sydsverige hukar sig: ”Om det fortsätter kommer våra pengar ta slut”",
@@ -531,9 +537,9 @@
    "src": "Omni"
   },
   {
-   "t": "SMHI varnar för ishalka i stora delar av landet: ”Lurigt”",
-   "sum": "Under morgonen kommer regn och underkylt regn att falla i stora delar av landet vilket kan leda till plötslig ishalka. – Nu på morgonen kan det bli lite lurigt med halkan, säger SVT:s meteorolog Marcus Sjöstedt.",
-   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-ishalka-i-stora-delar-av-landet-lurigt",
+   "t": "Experten om vågen av dataintrång: Så kan du skydda dig",
+   "sum": "Under året har antalet anmälningar av dataläckor ökat explosionsartat. Flera stora företag har under den senaste tiden drabbats av dataintrång. – Med hjälp av AI kan en kriminell människa eller organisation utföra cyberattacker som de inte kunde förut, säger cybersäkerhetsexperten Marcus Murray.",
+   "url": "https://www.svt.se/nyheter/ekonomi/experten-om-vagen-av-dataintrang-sa-kan-du-skydda-dig",
    "src": "SVT Nyheter"
   },
   {
@@ -541,15 +547,9 @@
    "sum": "G20-mötet i Florida gav ingen skjuts åt fredssamtalen om Ukraina. I stället hamnade Donald Trump i centrum, enligt SVT:s USA-korrespondent Sofia Yohannes. – I stället blev G20 ett möte som handlade om Trump, av Trump och för Trump, säger hon i SVT:s Morgonstudion.",
    "url": "https://www.svt.se/nyheter/utrikes/efter-g20-trump-gar-sin-egen-vag",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Elkriser kan mildras – så blockeras ”batteri”-tankar av skatt",
-   "sum": "Det kan finnas ett sätt att lindra elkrisvintrarnas prisrusningar som inte behöver dröja till 2035. Det kräver varken statligt ägande eller stora subventioner och politikerna behöver endast slopa en skatt.",
-   "url": "https://omni.se/elkriser-kan-mildras-sa-blockeras-batteri-tankar-av-skatt/a/Lon28J",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-16T15:02+01:00",
+ "topUpdated": "2026-12-16T15:56+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
