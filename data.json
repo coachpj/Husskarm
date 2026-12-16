@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:00:33+01:00",
+ "updated": "2026-12-16T15:02:22+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -519,27 +519,21 @@
  ],
  "top": [
   {
-   "t": "AI-intrång ökar – ställ dina frågor till experten",
-   "sum": "Antalet läckta personuppgifter till följd av cyberattacker ökar och AI kan ligga bakom utvecklingen. Ställ dina frågor om cyberattacker och AI-utvecklingen till Karl Emil Nikka, IT-säkerhetsspecialist. Frågorna besvaras i livesändning från klockan 11.15 och sedan i chatten.",
-   "url": "https://www.svt.se/nyheter/inrikes/ai-intrang-okar-stall-dina-fragor-till-experten",
+   "t": "Statsepidemiologen om trippelsmockan: Kan nå sin topp vid jul och nyår",
+   "sum": "I jul finns det risk för en riktig trippelsmocka när säsongsinfluensa, vinterkräksjuka och covid-19 slår till samtidigt. – Det är inte allvarligare än vanligt men det ovanliga är att de slår till samtidigt, säger statsepidemiolog Anders Johansson.",
+   "url": "https://www.svt.se/nyheter/inrikes/statsepidemiologen-om-trippelsmockan-kan-na-sin-topp-vid-jul-och-nyar",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Energiminister håller pressträff om elkrisen i Skåne",
-   "sum": "Energiminister Carl-Oskar Bohlin (M) har under onsdagen varit i Skåne med anlening av elkrisen och bland annat träffat drabbade företagare.",
-   "url": "https://omni.se/energiminister-haller-presstraff-om-elkrisen-i-skane/a/bkzO05",
+   "t": "Sydsverige hukar sig: ”Om det fortsätter kommer våra pengar ta slut”",
+   "sum": "De höga elpriserna har skapat en ”reva i samhällskontraktet”, sa energiminister Carl-Oskar Bohlin (M) på onsdagens presskonferens. Den revan är i högsta grad redan kännbar för många människor i södra Sverige, enligt lokala medier.",
+   "url": "https://omni.se/sydsverige-hukar-sig-om-det-fortsatter-kommer-vara-pengar-ta-slut/a/ezP7A4",
    "src": "Omni"
   },
   {
-   "t": "Analyser: Förbluffande likt hur det lät för tio år sedan",
-   "sum": "Katalys-ekonomen Max Jerneck föreslog på tisdagen att S borde närma sig SD genom samarbete i de sakfrågor där samsyn råder. Därmed gick startskottet för den svenska inrikespolitikens nya diskussion, enligt Expressens Viktor Barth-Kron.",
-   "url": "https://omni.se/analyser-forbluffande-likt-hur-det-lat-for-tio-ar-sedan/a/QrxJBA",
-   "src": "Omni"
-  },
-  {
-   "t": "Hells Angels-par köptes ut ur polisens vittnesskydd – för fem miljoner",
-   "sum": "Trots hotbilden från Hells Angels köptes Ebba B. Johannessen och hennes make ut ur polisens vittnesskydd, efter missnöje och konflikter. Nu riktar Ebba B. Johannessen kritik mot polisens hantering av deras fall. – De använde mig för att få min man, säger hon i Dokument inifrån: Vittnet.",
-   "url": "https://www.svt.se/nyheter/inrikes/hells-angels-par-koptes-ut-ur-polisens-vittnesskydd-for-fem-miljoner",
+   "t": "SMHI varnar för ishalka i stora delar av landet: ”Lurigt”",
+   "sum": "Under morgonen kommer regn och underkylt regn att falla i stora delar av landet vilket kan leda till plötslig ishalka. – Nu på morgonen kan det bli lite lurigt med halkan, säger SVT:s meteorolog Marcus Sjöstedt.",
+   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-ishalka-i-stora-delar-av-landet-lurigt",
    "src": "SVT Nyheter"
   },
   {
@@ -547,9 +541,15 @@
    "sum": "G20-mötet i Florida gav ingen skjuts åt fredssamtalen om Ukraina. I stället hamnade Donald Trump i centrum, enligt SVT:s USA-korrespondent Sofia Yohannes. – I stället blev G20 ett möte som handlade om Trump, av Trump och för Trump, säger hon i SVT:s Morgonstudion.",
    "url": "https://www.svt.se/nyheter/utrikes/efter-g20-trump-gar-sin-egen-vag",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Elkriser kan mildras – så blockeras ”batteri”-tankar av skatt",
+   "sum": "Det kan finnas ett sätt att lindra elkrisvintrarnas prisrusningar som inte behöver dröja till 2035. Det kräver varken statligt ägande eller stora subventioner och politikerna behöver endast slopa en skatt.",
+   "url": "https://omni.se/elkriser-kan-mildras-sa-blockeras-batteri-tankar-av-skatt/a/Lon28J",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-16T14:00+01:00",
+ "topUpdated": "2026-12-16T15:02+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
