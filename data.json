@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:45:55+01:00",
+ "updated": "2026-12-16T21:49:26+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -312,15 +312,6 @@
  "next": [
   {
    "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-16T18:00:00Z",
-   "opp": "IK Oskarshamn",
-   "s": "Oskarshamn",
-   "home": true
-  },
-  {
-   "team": "prospect",
    "who": "Gorzynski",
    "club": "Prince Albert Raiders",
    "t": "2026-12-17T01:00:00Z",
@@ -520,37 +511,37 @@
  ],
  "top": [
   {
+   "t": "Uppgifter: Ytterligare officiell utredning mot Nvidia har inletts",
+   "sum": "En delstatsåklagare i New York har inlett en utredning mot företaget Nvidia, rapporterar New York Times. Utredningens fokus kommer vara vad styrelsen visste om vd:n Jensen Huangs relation med den spionmisstänkta affärskvinnan.",
+   "url": "https://www.svt.se/nyheter/utrikes/uppgifter-ytterligare-officiell-utredning-mot-nvidia-har-inletts",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Majoritet i riksdagen vill sänka elskatten – S och C osäkra",
+   "sum": "Sex av åtta riksdagspartier uppger för SVT Nyheter att de vill sänka elskatten. Sverigedemokraterna och Moderaterna vill gå längst och sänka den till EU:s miniminivå, som ligger på cirka ett öre per kilowattimme för hushåll och något lägre för företag.",
+   "url": "https://omni.se/majoritet-i-riksdagen-vill-sanka-elskatten-s-och-c-osakra/a/pMp1zo",
+   "src": "Omni"
+  },
+  {
    "t": "Frankrike vill införa sociala medier-förbud i april",
    "sum": "Den franska regeringen vill införa ett förbud mot sociala medier för barn under 15 år redan den 1 april, meddelar president Emmanuel Macrons kansli.",
    "url": "https://www.svt.se/nyheter/utrikes/frankrike-vill-infora-sociala-medier-forbud-i-april",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nooshi Dadgostar ångrar inte ministerkravet: ”Borde ha varnat för C”",
-   "sum": "Centerpartiets högersväng i regeringsförhandlingarna är det mest bedrägliga Nooshi Dadgostar (V) har upplevt i svensk politik. Det säger hon i en intervju med DN.",
-   "url": "https://omni.se/dadgostar-angrar-inte-ministerkrav-borde-varnat-for-c/a/Qrxg4A",
+   "t": "Elbolagen erbjuder räntefri avbetalning efter prischock",
+   "sum": "Elprischocken gör att många elbolag erbjuder ränte- och avgiftsfria avbetalningsplaner för drabbade kunder, rapporterar Sydsvenskan och TT.",
+   "url": "https://omni.se/elbolagen-erbjuder-rantefri-avbetalning-efter-prischock/a/AR3bBz",
    "src": "Omni"
   },
   {
-   "t": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
-   "sum": "Sex av åtta riksdagspartier vill sänka elskatten, uppger de i SVT:s enkät. Men Socialdemokraterna och Centerpartiet tvekar. – Vi vill ta bort elskatten. Vi tycker inte att man ska behöva betala skatt för att värma upp sitt hus, säger Henrik Vinge (SD).",
-   "url": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Uppgifter: Ryska soldater flyttas till Kaliningrad",
-   "sum": "Ryssland har börjat flytta soldater från Ukraina till Kaliningrad, uppger en källa som bevakar ryska trupprörelser för tankesmedjan ISW. Än så länge ska det bara röra sig om ett mindre antal, men större förflyttningar uppges vara på gång.",
-   "url": "https://omni.se/uppgifter-ryska-soldater-flyttas-till-kaliningrad/a/1v7ozK",
+   "t": "Statsministern lovar: ”Mycket stora återbetalningar av elavgifterna”",
+   "sum": "Statsminister Ulf Kristersson (M) uppger för Aftonbladet att svenska elkonsumenter ska få ”mycket stora återbetalningar” av elavgifterna. Det är dock oklart när stödet kan vara på plats.",
+   "url": "https://omni.se/statsministern-mycket-stora-aterbetalningar/a/M51A7M",
    "src": "Omni"
-  },
-  {
-   "t": "Bohlin (M) om elpriserna: ”Folk har ångest”",
-   "sum": "Regeringen räknar med att kunna återföra flaskhalsintäkterna till elkunderna trots att det fortfarande finns möjlighet att EU motsätter sig planerna. – Annars kommer Sverige att kasta handskarna och då blir det bråk på riktigt, säger energiminister Carl-Oskar Bohlin (M) på en pressträff.",
-   "url": "https://www.svt.se/nyheter/inrikes/bohlin-m-om-elpriserna-folk-har-angest",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-16T20:45+01:00",
+ "topUpdated": "2026-12-16T21:49+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
