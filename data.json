@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:56:57+01:00",
+ "updated": "2026-12-16T16:48:04+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "29 GP · 15 M · 12 A · 27 P · +5",
-   "l5": "5+2=7",
-   "l5p": 7,
+   "l5": "3+2=5",
+   "l5p": 5,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -519,37 +519,37 @@
  ],
  "top": [
   {
+   "t": "EU och Indien har skrivit på frihandelsavtal",
+   "sum": "Europeiska unionen och Indien undertecknade under onsdagen ett frihandelsavtal för att liberalisera marknaden för nästan två miljarder människor. ”Det största av alla avtal”, skriver EU-kommissionens ordförande, Ursula von der Leyen, på X.",
+   "url": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Statsministern lovar: ”Mycket stora återbetalningar av elavgifterna”",
+   "sum": "Statsminister Ulf Kristersson (M) uppger för Aftonbladet att svenska elkonsumenter ska få ”mycket stora återbetalningar” av elavgifterna. Det är dock oklart när stödet kan vara på plats.",
+   "url": "https://omni.se/statsministern-mycket-stora-aterbetalningar/a/M51A7M",
+   "src": "Omni"
+  },
+  {
+   "t": "Bohlin (M) om elpriserna: ”Folk har ångest”",
+   "sum": "Regeringen räknar med att kunna återföra flaskhalsintäkterna till elkunderna trots att det fortfarande finns möjlighet att EU motsätter sig planerna. – Annars kommer Sverige att kasta handskarna och då blir det bråk på riktigt, säger energiminister Carl-Oskar Bohlin (M) på en pressträff.",
+   "url": "https://www.svt.se/nyheter/inrikes/bohlin-m-om-elpriserna-folk-har-angest",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Partitoppens råd till S: Ryck SD-plåstret snabbt",
    "sum": "Kommer S och SD att börja samarbeta? SD-toppen Magnus Persson tror det – och uppmanar S att rycka ”SD-plåstret” snabbt. Men bland flera S-profiler är motståndet kompakt.",
    "url": "https://www.svt.se/nyheter/inrikes/partitoppens-rad-till-s-ryck-sd-plastret-snabbt",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Statsministern: “Mycket stora återbetalningar” av elavgifterna",
-   "sum": "Statsminister Ulf Kristersson (M) uppger för Aftonbladet att svenska elkonsumenter ska få ”mycket stora återbetalningar” av elavgifterna. Det är dock oklart när ett sådant stöd kan vara på plats.",
-   "url": "https://omni.se/statsministern-mycket-stora-aterbetalningar/a/M51A7M",
-   "src": "Omni"
-  },
-  {
-   "t": "Sydsverige hukar sig: ”Om det fortsätter kommer våra pengar ta slut”",
-   "sum": "De höga elpriserna har skapat en ”reva i samhällskontraktet”, sa energiminister Carl-Oskar Bohlin (M) på onsdagens presskonferens. Den revan är i högsta grad redan kännbar för många människor i södra Sverige, enligt lokala medier.",
-   "url": "https://omni.se/sydsverige-hukar-sig-om-det-fortsatter-kommer-vara-pengar-ta-slut/a/ezP7A4",
-   "src": "Omni"
-  },
-  {
    "t": "Experten om vågen av dataintrång: Så kan du skydda dig",
    "sum": "Under året har antalet anmälningar av dataläckor ökat explosionsartat. Flera stora företag har under den senaste tiden drabbats av dataintrång. – Med hjälp av AI kan en kriminell människa eller organisation utföra cyberattacker som de inte kunde förut, säger cybersäkerhetsexperten Marcus Murray.",
    "url": "https://www.svt.se/nyheter/ekonomi/experten-om-vagen-av-dataintrang-sa-kan-du-skydda-dig",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Så var G20-mötet: ”Trump går sin egen väg”",
-   "sum": "G20-mötet i Florida gav ingen skjuts åt fredssamtalen om Ukraina. I stället hamnade Donald Trump i centrum, enligt SVT:s USA-korrespondent Sofia Yohannes. – I stället blev G20 ett möte som handlade om Trump, av Trump och för Trump, säger hon i SVT:s Morgonstudion.",
-   "url": "https://www.svt.se/nyheter/utrikes/efter-g20-trump-gar-sin-egen-vag",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-16T15:56+01:00",
+ "topUpdated": "2026-12-16T16:48+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
