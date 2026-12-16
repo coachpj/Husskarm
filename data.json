@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:02:08+01:00",
+ "updated": "2026-12-16T10:58:19+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -519,10 +519,22 @@
  ],
  "top": [
   {
-   "t": "Riksbanken rör inte räntan",
-   "sum": "Styrräntan lämnas oförändrad på 2,0 procent, det blev Riksbankens sista räntebesked för året. Men 2027 väntar nya räntehöjningar, även om behovet minskat något, enligt Riksbanken.",
-   "url": "https://www.svt.se/nyheter/ekonomi/riksbanken-ror-inte-rantan-r18w95",
+   "t": "AI-intrång ökar – ställ dina frågor till experten",
+   "sum": "Antalet läckta personuppgifter till följd av cyberattacker ökar och AI kan ligga bakom utvecklingen. Ställ dina frågor om cyberattacker och AI-utvecklingen till Karl Emil Nikka, IT-säkerhetsspecialist. Frågorna besvaras i livesändning från klockan 11.15 och sedan i chatten.",
+   "url": "https://www.svt.se/nyheter/inrikes/ai-intrang-okar-stall-dina-fragor-till-experten",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Kvarter spärras av i Stockholm – luktar ”kraftigt” av gas",
+   "sum": "Polis och räddningstjänst har tillkallats till en fastighet i Vasastan i centrala Stockholm eftersom ”det luktar kraftigt av gas”, skriver polisen på sin hemsida.",
+   "url": "https://omni.se/insats-i-centrala-stockholm-efter-gaslarm/a/z0rO54",
+   "src": "Omni"
+  },
+  {
+   "t": "Strandhäll rasar mot fackliga förslaget – kallar SD nyfascister",
+   "sum": "Ekonomen Max Jerneck på fackliga tankesmedjan Katalys uppmanar Socialdemokraterna att börja samarbeta med Sverigedemokraterna i sakfrågor.",
+   "url": "https://omni.se/strandhall-rasar-mot-fackliga-forslaget-kallar-sd-nyfascister/a/dJm45J",
+   "src": "Omni"
   },
   {
    "t": "Hells Angels-par köptes ut ur polisens vittnesskydd – för fem miljoner",
@@ -531,25 +543,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Eleverna besöker skolan för första gången sedan dådet",
-   "sum": "I dag besöker eleverna Brinellskolan i Fagersta för första gången sedan skoldådet i augusti, där en 17-årig flicka dödades och ytterligare tre personer skadades. Det rapporterar P4 Västmanland.",
-   "url": "https://omni.se/eleverna-besoker-skolan-for-forsta-gangen-sedan-dadet/a/yz7EAA",
+   "t": "Suhonen besviken: ”Dålig hantering av episk valförlust”",
+   "sum": "S-debattören Daniel Suhonen är besviken över att Socialdemokraternas toppnamn sitter säkert efter Magdalena Anderssons ommöblering. Bland annat får både Lena Hallengren, Anders Ygeman och Mikael Damberg behålla sina utskottsplatser.",
+   "url": "https://omni.se/suhonen-besviken-dalig-hantering-av-episk-valforlust/a/bkzgLv",
    "src": "Omni"
-  },
-  {
-   "t": "Så var G20-mötet: ”Trump går sin egen väg”",
-   "sum": "G20-mötet i Florida gav ingen skjuts åt fredssamtalen om Ukraina. I stället hamnade Donald Trump i centrum, enligt SVT:s USA-korrespondent Sofia Yohannes. – I stället blev G20 ett möte som handlade om Trump, av Trump och för Trump, säger hon i SVT:s Morgonstudion.",
-   "url": "https://www.svt.se/nyheter/utrikes/efter-g20-trump-gar-sin-egen-vag",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Professorn: Varnade redan för tio år sedan",
-   "sum": "Flera världsledare ställde sig kritiska till den snabba AI-utvecklingen och bristen på regleringar under toppmötet i Miami. Max Tegmark, professor i fysik vid MIT, lyfte liknande varningar redan för tio år sedan – när AI-industrin såg helt annorlunda ut. – Det känns lite surrealistiskt, säger professorn i Aktuellt.",
-   "url": "https://www.svt.se/nyheter/inrikes/professorn-varnade-redan-for-tio-ar-sedan",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-16T10:02+01:00",
+ "topUpdated": "2026-12-16T10:58+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
