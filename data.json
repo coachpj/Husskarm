@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:51:42+01:00",
+ "updated": "2026-12-16T06:49:02+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -151,6 +151,16 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-15",
+   "title": "Dallas Stars 1–3 Washington Capitals",
+   "res": "L",
+   "sc": [
+    "Mikko Rantanen (PP)"
+   ],
+   "note": "J. Oettinger 19 räddningar"
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-12",
    "title": "Dallas Stars 8–4 St. Louis Blues",
    "res": "W",
@@ -185,18 +195,6 @@
     "Harrison Scott"
    ],
    "note": ""
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-09",
-   "title": "Dallas Stars 3–0 Toronto Maple Leafs",
-   "res": "W",
-   "sc": [
-    "Tyler Seguin (PP)",
-    "Nils Lundkvist",
-    "Jason Robertson"
-   ],
-   "note": "J. Oettinger 30 räddningar"
   }
  ],
  "news": [
@@ -302,13 +300,6 @@
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-16T02:30:00Z",
-   "opp": "Washington Capitals",
-   "s": "Washington",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -534,6 +525,18 @@
    "src": "SVT Nyheter"
   },
   {
+   "t": "Rubio minglade med Lavrov – försvarar skratt-bilderna",
+   "sum": "USA:s utrikesminister Marco Rubio försvarar samtalet med sin ryska motsvarighet Sergej Lavrov på Mar-a-Lago under G20-mötet i Florida, enligt Reuters.",
+   "url": "https://omni.se/rubio-minglade-med-lavrov-forsvarar-skratt-bilderna/a/9BE3b9",
+   "src": "Omni"
+  },
+  {
+   "t": "Hells Angels-par köptes ut ur polisens vittnesskydd – för fem miljoner",
+   "sum": "Trots hotbilden från Hells Angels köptes Ebba B. Johannessen och hennes make ut ur polisens vittnesskydd, efter missnöje och konflikter. Nu riktar Ebba B. Johannessen kritik mot polisens hantering av deras fall. – De använde mig för att få min man, säger hon i Dokument inifrån: Vittnet.",
+   "url": "https://www.svt.se/nyheter/inrikes/hells-angels-par-koptes-ut-ur-polisens-vittnesskydd-for-fem-miljoner",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Uppgifter: Trump och Xi överens om chip-samarbete",
    "sum": "USA och Kina har enats om att samarbeta inom chipsektorn för att ”uppnå ömsesidig nytta”. Det rapporterar Reuters med hänvisning till kinesiska statliga medier.",
    "url": "https://omni.se/uppgifter-trump-och-xi-overens-om-chip-samarbete/a/3B6MMe",
@@ -544,21 +547,9 @@
    "sum": "Ryssland och Ukraina genomför det största fångutbytet hittills, enligt president Zelenskyj. SVT är på plats vid den belarusiska gränsen. – Jag har fått en dotter. Jag väntade länge och nu är hon här. Mitt liv sattes på paus, men nu är jag hemma, berättar Andriy.",
    "url": "https://www.svt.se/nyheter/utrikes/storsta-fangutvaxlingen-hittills-fangslad-i-nastan-28-manader",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Professorn: Varnade redan för tio år sedan",
-   "sum": "Flera världsledare ställde sig kritiska till den snabba AI-utvecklingen och bristen på regleringar under toppmötet i Miami. Max Tegmark, professor i fysik vid MIT, lyfte liknande varningar redan för tio år sedan – när AI-industrin såg helt annorlunda ut. – Det känns lite surrealistiskt, säger professorn i Aktuellt.",
-   "url": "https://www.svt.se/nyheter/inrikes/professorn-varnade-redan-for-tio-ar-sedan",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Putin, AI och tullar – därför kan Trumps G20-möte bli extra intressant",
-   "sum": "En omstridd gästlista och flera laddade konfliktfrågor bäddar för att årets G20-möte kan bli ett av de hetaste på länge.",
-   "url": "https://omni.se/putin-ai-och-tullar-darfor-kan-trumps-g20-mote-bli-extra-intressant/a/z0rLE4",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-16T05:51+01:00",
+ "topUpdated": "2026-12-16T06:49+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
