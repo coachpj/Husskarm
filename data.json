@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:26:58+01:00",
+ "updated": "2026-12-16T05:51:42+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -299,96 +299,6 @@
    "game": "Lake Superior State 3–2 Minnesota State",
    "sum": "0 i plus/minus, 0 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-11-Goos-AlmtunaIS",
-   "d": "2026-12-11",
-   "who": "Måns Goos",
-   "kind": "hl",
-   "title": "Goos stod när Karlskoga vann 4–2 mot Almtuna",
-   "game": "BIK Karlskoga 4–2 Almtuna IS",
-   "sum": "19 räddningar, 2 insläppta mål.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Brown-29299",
-   "d": "2026-12-11",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 0+1 när London vann 6–0 mot Ottawa",
-   "game": "London Knights 6–0 Ottawa 67's",
-   "sum": "+1 i plus/minus, 4 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Gorzynski-1023408",
-   "d": "2026-12-11",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 1+0, matchvinnare när Prince Albert vann 5–2 mot Red Deer",
-   "game": "Prince Albert Raiders 5–2 Red Deer Rebels",
-   "sum": "0 i plus/minus, 5 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Schmidt-1023407",
-   "d": "2026-12-11",
-   "who": "Cameron Schmidt",
-   "kind": "news",
-   "title": "Schmidt poänglös när Victoria föll 2–3 mot Penticton",
-   "game": "Penticton Vees 3–2 Victoria Royals",
-   "sum": "0 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Vaněček-1023411",
-   "d": "2026-12-11",
-   "who": "Jakub Vaněček",
-   "kind": "news",
-   "title": "Vaněček poänglös när Tri-City föll 0–4 mot Calgary",
-   "game": "Tri-City Americans 0–4 Calgary Hitmen",
-   "sum": "−2 i plus/minus, 0 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Cherepanov-1023409",
-   "d": "2026-12-11",
-   "who": "Mikhail Cherepanov",
-   "kind": "news",
-   "title": "Cherepanov poänglös när Kamloops vann 4–1 mot Prince George",
-   "game": "Prince George Cougars 1–4 Kamloops Blazers",
-   "sum": "+2 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Kuhta-Merrimack",
-   "d": "2026-12-11",
-   "who": "Jasper Kuhta",
-   "kind": "news",
-   "title": "Kuhta poänglös när UMass föll 3–5 mot Merrimack",
-   "game": "Merrimack 5–3 UMass",
-   "sum": "−1 i plus/minus, 0 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Sharkey-BostonUniver",
-   "d": "2026-12-11",
-   "who": "Dawson Sharkey",
-   "kind": "news",
-   "title": "Sharkey poänglös när Northeastern vann 4–1 mot Boston University",
-   "game": "Boston University 1–4 Northeastern",
-   "sum": "+1 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-11-Samuelsson-MinnesotaSta",
-   "d": "2026-12-11",
-   "who": "William Samuelsson",
-   "kind": "news",
-   "title": "Samuelsson poänglös när Lake Superior State föll 1–5 mot Minnesota State",
-   "game": "Lake Superior State 1–5 Minnesota State",
-   "sum": "0 i plus/minus, 0 skott.",
-   "auto": true
   }
  ],
  "next": [
@@ -600,20 +510,40 @@
    "opp": "Montréal Canadiens",
    "s": "Montréal",
    "home": false
+  },
+  {
+   "team": "dallas",
+   "t": "2026-12-30T00:00:00Z",
+   "opp": "Ottawa Senators",
+   "s": "Ottawa",
+   "home": false
+  },
+  {
+   "team": "texas",
+   "t": "2026-12-30T00:00:00Z",
+   "opp": "Iowa Wild",
+   "s": "Iowa",
+   "home": false
   }
  ],
  "top": [
   {
-   "t": "Gränspolis åtalad för dödskjutningen av Alex Pretti i Minneapolis",
-   "sum": "Åklagare i Minnesota har åtalat en federal gränspolis för mord på sjuksköterskan Alex Pretti i Minneapolis, rapporterar Reuters. Pretti sköts ihjäl i samband med de omfattande ICE-protesterna i januari. En efterlysning har utfärdats för den misstänkte.",
-   "url": "https://www.svt.se/nyheter/utrikes/granspolis-atalad-for-dodskjutningen-av-alex-pretti-i-minneapolis",
+   "t": "16 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/utrikes/16-december-nattens-nyheter-q78a3l",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Trumps förhandlare duckar frågor om ryska invasionen: ”Vi är bara medlare”",
-   "sum": "Donald Trumps fredsförhandlare Steve Witkoff och Jared Kushner vill inte svara på om Ryssland olagligt invaderade Ukraina.",
-   "url": "https://omni.se/trumps-forhandlare-duckar-fragor-om-ryska-invasionen-vi-ar-bara-medlare/a/kM3E9j",
+   "t": "Uppgifter: Trump och Xi överens om chip-samarbete",
+   "sum": "USA och Kina har enats om att samarbeta inom chipsektorn för att ”uppnå ömsesidig nytta”. Det rapporterar Reuters med hänvisning till kinesiska statliga medier.",
+   "url": "https://omni.se/uppgifter-trump-och-xi-overens-om-chip-samarbete/a/3B6MMe",
    "src": "Omni"
+  },
+  {
+   "t": "Största fångutväxlingen hittills: ”Fängslad i nästan 28 månader”",
+   "sum": "Ryssland och Ukraina genomför det största fångutbytet hittills, enligt president Zelenskyj. SVT är på plats vid den belarusiska gränsen. – Jag har fått en dotter. Jag väntade länge och nu är hon här. Mitt liv sattes på paus, men nu är jag hemma, berättar Andriy.",
+   "url": "https://www.svt.se/nyheter/utrikes/storsta-fangutvaxlingen-hittills-fangslad-i-nastan-28-manader",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Professorn: Varnade redan för tio år sedan",
@@ -622,19 +552,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Kristersson stämmer in i kritiken: ”Bra sagt”",
-   "sum": "Sveriges statsminister Ulf Kristersson (M) ställer sig bakom Tysklands förbundskansler Friedrich Merz, som konfronterade den ryske utrikesministern Sergej Lavrov under måndagens G20-möte.",
-   "url": "https://omni.se/kristersson-stammer-in-i-kritiken-bra-sagt/a/j3zlpe",
+   "t": "Putin, AI och tullar – därför kan Trumps G20-möte bli extra intressant",
+   "sum": "En omstridd gästlista och flera laddade konfliktfrågor bäddar för att årets G20-möte kan bli ett av de hetaste på länge.",
+   "url": "https://omni.se/putin-ai-och-tullar-darfor-kan-trumps-g20-mote-bli-extra-intressant/a/z0rLE4",
    "src": "Omni"
-  },
-  {
-   "t": "Fackliga debattören: Börja samarbeta med SD i sakfrågor",
-   "sum": "S och SD bör samarbeta – i frågor där man är överens. Det tycker Max Jerneck, chefsekonom på tankesmedjan Katalys. – Lägger man fram förslag måste man också vara beredd på att SD kommer att vilja diskutera detaljerna, säger han.",
-   "url": "https://www.svt.se/nyheter/inrikes/fackliga-debattoren-borja-samarbeta-med-sd-i-sakfragor",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-16T00:26+01:00",
+ "topUpdated": "2026-12-16T05:51+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -644,20 +568,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 32,
+     "gp": 33,
      "g": 5,
      "a": 9,
      "p": 14,
-     "pm": 10
+     "pm": 11
     }
    ],
    "last": {
-    "d": "2026-12-12",
+    "d": "2026-12-15",
     "lg": "NHL",
-    "g": 1,
+    "g": 0,
     "a": 0,
     "pm": 1,
-    "vs": "förlust 4–5 efter straffar mot Florida"
+    "vs": "vinst 3–0 mot Los Angeles"
    }
   },
   {
