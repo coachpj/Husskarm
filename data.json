@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:49:23+01:00",
+ "updated": "2026-12-16T18:42:50+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -525,21 +525,21 @@
    "src": "SVT Nyheter"
   },
   {
+   "t": "Elbolagen erbjuder räntefri avbetalning efter prischock",
+   "sum": "Elprischocken gör att många elbolag erbjuder ränte- och avgiftsfria avbetalningsplaner för drabbade kunder, rapporterar Sydsvenskan och TT.",
+   "url": "https://omni.se/elbolagen-erbjuder-rantefri-avbetalning-efter-prischock/a/AR3bBz",
+   "src": "Omni"
+  },
+  {
    "t": "Statsministern lovar: ”Mycket stora återbetalningar av elavgifterna”",
    "sum": "Statsminister Ulf Kristersson (M) uppger för Aftonbladet att svenska elkonsumenter ska få ”mycket stora återbetalningar” av elavgifterna. Det är dock oklart när stödet kan vara på plats.",
    "url": "https://omni.se/statsministern-mycket-stora-aterbetalningar/a/M51A7M",
    "src": "Omni"
   },
   {
-   "t": "Sydsverige hukar sig: ”Om det fortsätter kommer våra pengar ta slut”",
-   "sum": "De höga elpriserna har skapat en ”reva i samhällskontraktet”, sa energiminister Carl-Oskar Bohlin (M) på onsdagens presskonferens. Den revan är i högsta grad redan kännbar för många människor i södra Sverige, enligt lokala medier.",
-   "url": "https://omni.se/sydsverige-hukar-sig-om-det-fortsatter-kommer-vara-pengar-ta-slut/a/ezP7A4",
-   "src": "Omni"
-  },
-  {
-   "t": "Experten: ”Vi måste använda AI för att bekämpa AI”",
-   "sum": "I samband med att antalet läckta personuppgifter ökar varnar IT-säkerhetsspecialisten Karl Emil Nikka för att nätbedrägerierna blir mer träffsäkra. – Då är risken stor att vi luras, säger han.",
-   "url": "https://www.svt.se/nyheter/inrikes/experten-vi-maste-anvanda-ai-for-att-bekampa-ai",
+   "t": "Bohlin (M) om elpriserna: ”Folk har ångest”",
+   "sum": "Regeringen räknar med att kunna återföra flaskhalsintäkterna till elkunderna trots att det fortfarande finns möjlighet att EU motsätter sig planerna. – Annars kommer Sverige att kasta handskarna och då blir det bråk på riktigt, säger energiminister Carl-Oskar Bohlin (M) på en pressträff.",
+   "url": "https://www.svt.se/nyheter/inrikes/bohlin-m-om-elpriserna-folk-har-angest",
    "src": "SVT Nyheter"
   },
   {
@@ -549,7 +549,7 @@
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-16T17:49+01:00",
+ "topUpdated": "2026-12-16T18:42+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
