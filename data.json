@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:03:12+01:00",
+ "updated": "2026-12-16T09:03:42+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -519,9 +519,9 @@
  ],
  "top": [
   {
-   "t": "16 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/utrikes/16-december-nattens-nyheter-q78a3l",
+   "t": "Så var G20-mötet: ”Trump går sin egen väg”",
+   "sum": "G20-mötet i Florida gav ingen skjuts åt fredssamtalen om Ukraina. I stället hamnade Donald Trump i centrum, enligt SVT:s USA-korrespondent Sofia Yohannes. – I stället blev G20 ett möte som handlade om Trump, av Trump och för Trump, säger hon i SVT:s Morgonstudion.",
+   "url": "https://www.svt.se/nyheter/utrikes/efter-g20-trump-gar-sin-egen-vag",
    "src": "SVT Nyheter"
   },
   {
@@ -531,16 +531,16 @@
    "src": "Omni"
   },
   {
-   "t": "Hells Angels-par köptes ut ur polisens vittnesskydd – för fem miljoner",
-   "sum": "Trots hotbilden från Hells Angels köptes Ebba B. Johannessen och hennes make ut ur polisens vittnesskydd, efter missnöje och konflikter. Nu riktar Ebba B. Johannessen kritik mot polisens hantering av deras fall. – De använde mig för att få min man, säger hon i Dokument inifrån: Vittnet.",
-   "url": "https://www.svt.se/nyheter/inrikes/hells-angels-par-koptes-ut-ur-polisens-vittnesskydd-for-fem-miljoner",
+   "t": "Professorn: Varnade redan för tio år sedan",
+   "sum": "Flera världsledare ställde sig kritiska till den snabba AI-utvecklingen och bristen på regleringar under toppmötet i Miami. Max Tegmark, professor i fysik vid MIT, lyfte liknande varningar redan för tio år sedan – när AI-industrin såg helt annorlunda ut. – Det känns lite surrealistiskt, säger professorn i Aktuellt.",
+   "url": "https://www.svt.se/nyheter/inrikes/professorn-varnade-redan-for-tio-ar-sedan",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Trump ville kohandla – alla andra ville prata om AI",
-   "sum": "För USA:s president Donald Trump handlade veckans G20-möte på hans golfklubb i Florida framförallt om lukrativ kohandel. Det skriver The Guardians Patrick Wintour som beskriver mötet som en ”avtalsbazaar” där de 20 ländernas gemensamma överenskommelser spelade betydligt mindre roll än vad som kunde köpas och säljas i bakgrunden.",
-   "url": "https://omni.se/analyser-trump-ville-kohandla-alla-andra-ville-prata-om-ai/a/vkOg8V",
-   "src": "Omni"
+   "t": "SMHI varnar för ishalka i stora delar av landet: ”Lurigt”",
+   "sum": "Under morgonen kommer regn och underkylt regn att falla i stora delar av landet vilket kan leda till plötslig ishalka. – Nu på morgonen kan det bli lite lurigt med halkan, säger SVT:s meteorolog Marcus Sjöstedt.",
+   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-ishalka-i-stora-delar-av-landet-lurigt",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Största fångutväxlingen hittills: ”Fängslad i nästan 28 månader”",
@@ -549,7 +549,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-16T08:03+01:00",
+ "topUpdated": "2026-12-16T09:03+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
