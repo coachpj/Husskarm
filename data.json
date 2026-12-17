@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:58:18+01:00",
+ "updated": "2026-12-17T15:03:35+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -40,9 +40,9 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "30 GP · 15 M · 14 A · 29 P · +4",
-   "l5": "3+4=7",
-   "l5p": 7,
+   "s": "30 GP · 15 M · 15 A · 30 P · +4",
+   "l5": "3+5=8",
+   "l5p": 8,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -213,7 +213,7 @@
    "d": "2026-12-16",
    "who": "Brandon Gorzynski",
    "kind": "hl",
-   "title": "Gorzynski 0+2 när Prince Albert vann 4–3 efter förlängning mot Brandon",
+   "title": "Gorzynski 0+3 när Prince Albert vann 4–3 efter förlängning mot Brandon",
    "game": "Brandon Wheat Kings 3–4 Prince Albert Raiders",
    "sum": "−1 i plus/minus, 3 skott.",
    "auto": true
@@ -423,37 +423,37 @@
  ],
  "top": [
   {
-   "t": "Burnham vill ersätta ”House of Lords” med folkvald senat",
-   "sum": "Storbritanniens premiärminister Andy Burnham vill avskaffa överhuset House of Lords – och ersätta det med en folkvald senat, enligt Sky News.",
-   "url": "https://www.svt.se/nyheter/utrikes/burnham-vill-ersatta-house-of-lords-med-folkvald-senat",
+   "t": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
+   "sum": "Vilma Andersson, åtalad för styckmordet i Rönninge, ska genomgå en ny rättspsykiatrisk undersökning. – Det kommer att göras en ny undersökning, säger domaren Dan Sjåstad till DN på torsdagen.",
+   "url": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Källor: Volvo Cars har större problem med EX60",
-   "sum": "Problemen med Volvo Cars modell EX60 är större än vad som tidigare varit känt, uppger källor för EFN.",
-   "url": "https://omni.se/kallor-volvo-cars-har-storre-problem-med-ex60/a/KLpPvo",
+   "t": "Polisen varnar för kryptorån – 60-tal gripna",
+   "sum": "Kriminella nätverk har under hösten genomfört flera grova brott för att komma över kryptovaluta. Ett 60-tal personer har gripits i samband med misstänkta kryptorån, enligt polisen.",
+   "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-for-kryptoran-60-tal-gripna",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Analyser: Radikalt, enormt och lite esoteriskt förslag från Burnham",
+   "sum": "Beskedet att premiärminister Andy Burnham vill skrota det brittiska överhuset är ”massivt och radikalt”, säger Sky News politiska redaktör Beth Rigby i en analys för den egna kanalen.",
+   "url": "https://omni.se/analyser-radikalt-enormt-och-lite-esoteriskt-forslag-fran-burnham/a/nLwv1d",
    "src": "Omni"
   },
   {
-   "t": "EU bötfäller TikTok med 1,9 miljarder euro: ”Enarmad bandit”",
-   "sum": "EU bötfäller TikTok med 1,9 miljarder euro, motsvarande omkring 21,5 miljarder kronor, uppger nyhetsbyrån Reuters.",
-   "url": "https://www.svt.se/nyheter/utrikes/eu-botfaller-tiktok-med-19-miljarder-euro",
+   "t": "Vittnen från dödszonen: ”Ryssland siktar på flyktingtransporter”",
+   "sum": "Ukraina evakuerar städer i det strategiskt viktiga fästningsbältet. Där har attackerna från ryska drönare, glidbomber och robotar mot civila ökat – och hjälptransporter är särskilt utsatta. – De attackerar för att folk inte ska ta sig ut, säger chauffören Vjatjeslav, vars flyktingbuss träffades av en drönare.",
+   "url": "https://www.svt.se/nyheter/utrikes/vittnen-fran-dodszonen-ryssland-siktar-pa-flyktingtransporter",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nytt vinterpaket till Ukraina",
-   "sum": "Regeringen tog på torsdagen beslut om ett nytt paket med stöd till Ukraina inför vintern. Sammanlagt ska 534 miljoner kronor användas för energistöd och humanitära insatser.",
-   "url": "https://www.svt.se/nyheter/inrikes/nytt-vinterpaket-till-ukraina-idag",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Politikhösten som skakade om – SVT svarar på dina frågor",
-   "sum": "I dag är det sista dagen i riksdagen 2026. SVT:s inrikespolitiska kommentator Elisabeth Marmorstein svarar på publikens frågor klockan 16 och ger sina analyser efter en minst sagt händelserik höst i politiken. Skicka in din fråga redan nu. Elisabeth Marmorstein svarar sedan även i en efterföljande chatt.",
-   "url": "https://www.svt.se/nyheter/inrikes/politikhosten-som-skakade-om-svt-svarar-pa-dina-fragor",
+   "t": "SVT i Hormuzsundet: ”Man är på helspänn”",
+   "sum": "Situationen i Hormuzsundet beskrivs som ett ”dödläge”. Något som Iran är missnöjt med. – Därför kan Iran komma att eskalera kriget för att försöka få till en förändring, säger Samir Abu Eid på plats i Hormuzsundet.",
+   "url": "https://www.svt.se/nyheter/utrikes/svt-i-hormuzsundet-man-ar-pa-helspann",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T13:58+01:00",
+ "topUpdated": "2026-12-17T15:03+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
