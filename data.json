@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:52:08+01:00",
+ "updated": "2026-12-17T23:47:37+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -423,37 +423,37 @@
  ],
  "top": [
   {
-   "t": "Allra-grundare döms till fängelse på nytt",
-   "sum": "En av medgrundarna till Allra gav bort åtta miljoner till sin sambo under den pågående Allra-rättsprocessen. Nu döms han till ett års fängelse för grov oredlighet mot borgenärer, enligt ett domslut på torsdagen som SVT Nyheter tagit del av.",
-   "url": "https://www.svt.se/nyheter/inrikes/allra-grundare-doms-till-fangelse-pa-nytt",
+   "t": "USA-kännaren om Trumps veto: Politiskt är det hål i huvudet",
+   "sum": "Kongressen har med stor majoritet hävt president Donald Trumps veto mot lagförslaget som kan offentliggöra fler Epsteinfiler. – Politiskt är det hål i huvudet, säger USA-kännaren Jakob Stenberg.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-kannaren-om-trumps-veto-politiskt-ar-det-hal-i-huvudet",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Senaten röstar ja – hela kongressen kör över Trumps Epsteinveto",
-   "sum": "USA:s senat röstar ja till att upphäva Trumps veto mot en lag som tvingar justitiedepartementet att släppa fler dokument från Epsteinutredningen. Det innebär att lagen träder i kraft.",
-   "url": "https://omni.se/trumps-veto-overkort-i-representanthuset-han-verkar-vilja-dolja-nagot/a/2v3PQr",
+   "t": "Uppgifter: Rånarna kan ha varit hemma hos fel person",
+   "sum": "Gärningspersonerna som rånade ett par i 60-årsåldern i Tyresö söder om Stockholm på torsdagen kan ha varit hemma hos fel person, enligt uppgifter till Aftonbladet.",
+   "url": "https://omni.se/uppgifter-ranarna-kan-ha-varit-hemma-hos-fel-person/a/6PkXMo",
    "src": "Omni"
   },
   {
-   "t": "Spänt läge i Polen – svenskarna har gått upp i beredskap",
-   "sum": "Sveriges insats längs Natos östgräns är igång sedan tio dagar. Redan nu har luftvärnsförbandet gått upp i höjd beredskap vid flera tillfällen efter rysk aktivitet i luften. – Det är klart att det är en allvarlig situation, säger statsminister Ulf Kristersson (M), som besöker insatsen under torsdagen.",
-   "url": "https://www.svt.se/nyheter/utrikes/spant-lage-i-polen-svenskarna-har-gatt-upp-i-beredskap",
+   "t": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
+   "sum": "USA fortsätter att blockera iranska skepp och Iran försöker kontrollera övriga fartyg i sundet. Nu hoppas den iranska befolkningen på att kriget ska ta slut.",
+   "url": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Toppar rasar mot ministerns utspel: ”Nyttig idiot åt hedersförtryck”",
-   "sum": "Den nya landsbygdsministern Hanna Mattsson Wagenius (C) får kritik från både höger och vänster efter en rad kontroversiella uttalanden. C-toppen har bland annat sagt att hon vill legalisera månggifte och sexköp.",
-   "url": "https://omni.se/toppar-rasar-mot-ministerns-utspel-nyttig-idiot-at-hedersfortryck/a/3B6mJd",
+   "t": "Polisen: Håll tyst om dina kryptovalutor – 60 rån stoppade under hösten",
+   "sum": "Polisen uppmanar den som äger kryptovalutor att vidta säkerhetsåtgärder. Det innebär framför allt att hålla tyst.",
+   "url": "https://omni.se/polisen-hall-tyst-om-dina-kryptovalutor-60-ran-stoppade-under-hosten/a/ezP55O",
    "src": "Omni"
   },
   {
-   "t": "Thand Ringqvist säger att flykten från C var väntad",
-   "sum": "Elisabeth Thand Ringqvist är inte förvånad över att hennes parti tappat kraftigt i opinionsmätningar sedan valet. Det säger hon i P1 Morgon.",
-   "url": "https://omni.se/thand-ringqvist-sager-att-flykten-fran-c-var-vantad/a/2v39Or",
-   "src": "Omni"
+   "t": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
+   "sum": "Ett brev från den danska EU-kommissionären Dan Jørgensen gör att regeringen anser sig ha ”tolkningsutrymmet” att återföra delar av flaskhalsintäkterna till svenska hushåll och företag. SVT Nyheter har tagit del av brevet i sin helhet.",
+   "url": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T19:52+01:00",
+ "topUpdated": "2026-12-17T23:47+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -544,7 +544,7 @@
     {
      "lg": "SHL",
      "team": "Malmö",
-     "gp": 20,
+     "gp": 21,
      "g": 7,
      "a": 2,
      "p": 9,
@@ -552,12 +552,12 @@
     }
    ],
    "last": {
-    "d": "2026-11-28",
+    "d": "2026-12-17",
     "lg": "SHL",
     "g": 0,
     "a": 0,
     "pm": null,
-    "vs": "förlust 1–2 mot Djurgårdens"
+    "vs": "förlust 2–3 mot Timrå"
    },
    "c2": {
     "1109942": [
@@ -689,6 +689,12 @@
     "1110091": [
      "2026-12-05",
      0,
+     0,
+     0
+    ],
+    "1110100": [
+     "2026-12-17",
+     1,
      0,
      0
     ]
