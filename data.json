@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:55:38+01:00",
+ "updated": "2026-12-17T16:48:00+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -8,8 +8,8 @@
    "lg": "WHL",
    "dr": "2025 R3",
    "s": "23 GP · 16 M · 18 A · 34 P · −3",
-   "l5": "2+5=7",
-   "l5p": 7,
+   "l5": "2+2=4",
+   "l5p": 4,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -429,9 +429,9 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Möjligt terrormotiv till skoldådet i raderade filer",
-   "sum": "Raderade filer som återställts på den misstänkte 18-åringen Liam Nebels dator har lett till de nya misstankarna om terrormotiv bakom skoldådet i Fagersta. Det skriver Aftonbladet med hänvisning till uppgifter.",
-   "url": "https://omni.se/uppgifter-mojligt-terrormotiv-till-skoldadet-i-raderade-filer/a/bkzLWe",
+   "t": "Källa: Kreml utreder attityden till kärnvapen",
+   "sum": "Kreml har instruerat ett statligt opinionsinstitut att undersöka ryssarnas attityder till att använda kärnvapen i Ukraina, uppger en källa med insyn för Bloomberg.",
+   "url": "https://omni.se/uppgifter-kreml-utreder-attityden-till-karnvapen/a/vkO3oB",
    "src": "Omni"
   },
   {
@@ -441,10 +441,10 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Vittnen från dödszonen: ”Ryssland siktar på flyktingtransporter”",
-   "sum": "Ukraina evakuerar städer i det strategiskt viktiga fästningsbältet. Där har attackerna från ryska drönare, glidbomber och robotar mot civila ökat – och hjälptransporter är särskilt utsatta. – De attackerar för att folk inte ska ta sig ut, säger chauffören Vjatjeslav, vars flyktingbuss träffades av en drönare.",
-   "url": "https://www.svt.se/nyheter/utrikes/vittnen-fran-dodszonen-ryssland-siktar-pa-flyktingtransporter",
-   "src": "SVT Nyheter"
+   "t": "Uppgifter: Möjligt terrormotiv till skoldådet i raderade filer",
+   "sum": "Raderade filer som återställts på den misstänkte 18-åringen Liam Nebels dator har lett till de nya misstankarna om terrormotiv bakom skoldådet i Fagersta. Det skriver Aftonbladet med hänvisning till uppgifter.",
+   "url": "https://omni.se/uppgifter-mojligt-terrormotiv-till-skoldadet-i-raderade-filer/a/bkzLWe",
+   "src": "Omni"
   },
   {
    "t": "SVT i Hormuzsundet: ”Man är på helspänn”",
@@ -453,7 +453,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T15:55+01:00",
+ "topUpdated": "2026-12-17T16:48+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
