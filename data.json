@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:54:27+01:00",
+ "updated": "2026-12-17T06:50:40+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -429,9 +429,9 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Zelenskyj: Donald Trump tar Rysslands sida",
-   "sum": "Ukrainas president Volodymyr Zelenskyj anklagar Donald Trump för att ta Rysslands sida.",
-   "url": "https://omni.se/zelenskyj-trump-tar-rysslands-sida/a/Ebwbva",
+   "t": "Moderaterna största parti i ny mätning: ”Besvikelse på S”",
+   "sum": "Moderaterna växer förbi Socialdemokraterna och är riksdagens största parti i den senaste väljarbarometern från Demoskop. M får 27 procent av väljarstödet i undersökningen.",
+   "url": "https://omni.se/moderaterna-storsta-parti-i-ny-matning-besvikelse-pa-s/a/AR3RQj",
    "src": "Omni"
   },
   {
@@ -441,19 +441,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Väst sätter sitt hopp till Indien i AI-racet",
-   "sum": "Maktkampen mellan stormakterna handlar allt mer om att kontrollera AI – och de avancerade chip som tekniken kräver. När västvärlden nu försöker minska sitt beroende av Taiwan och Kina riktas blickarna mot Indien.",
-   "url": "https://www.svt.se/nyheter/utrikes/vast-satter-sitt-hopp-till-indien-i-ai-racet",
+   "t": "Trump stoppar Epsteinlag – kort innan deadline",
+   "sum": "Donald Trump stoppar lagförslaget om att släppa fler dokument ur Epsteinutredningen. Presidenten lade sitt veto kort innan lagen skulle träda i kraft. ”Det är gårdagens nyheter”, skriver Trump.",
+   "url": "https://www.svt.se/nyheter/utrikes/trump-stoppar-epsteinlag-kort-innan-deadline",
    "src": "SVT Nyheter"
   },
   {
-   "t": "40 000 ryska soldater 30 mil från Sverige – vad är grejen med Kaliningrad?",
-   "sum": "Ungefär 30 mil från Gotland och Sveriges sydkust ligger den ryska exklaven Kaliningrad, inklämd mellan Litauen och Polen.",
-   "url": "https://omni.se/40-000-ryska-soldater-30-mil-fran-sverige-vad-ar-grejen-med-kaliningrad/a/vkAakm",
+   "t": "USA röstar igenom omstridd övervakningslag",
+   "sum": "På onsdagen röstade USA:s representanthus ja till en kortvarig förlängning av den omstridda övervakningslagen Fisa, skriver flera internationella medier.",
+   "url": "https://omni.se/usa-rostar-igenom-omstridd-overvakningslag/a/lMzMrk",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-17T05:54+01:00",
+ "topUpdated": "2026-12-17T06:50+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -487,11 +487,11 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 13,
+     "gp": 14,
      "g": 4,
-     "a": 8,
-     "p": 12,
-     "pm": 6
+     "a": 9,
+     "p": 13,
+     "pm": 7
     },
     {
      "lg": "AHL",
@@ -504,12 +504,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-13",
+    "d": "2026-12-16",
     "lg": "NHL",
     "g": 0,
-    "a": 0,
-    "pm": 0,
-    "vs": "vinst 4–3 mot Toronto"
+    "a": 1,
+    "pm": 1,
+    "vs": "vinst 4–2 mot Vancouver"
    }
   },
   {
