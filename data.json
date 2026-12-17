@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:50:29+01:00",
+ "updated": "2026-12-17T18:43:31+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -423,22 +423,16 @@
  ],
  "top": [
   {
-   "t": "Trumps veto röstas ned av representanthuset",
-   "sum": "Nu har representanthuset röstat för att upphäva presidentvetot mot lagförslaget Epstein Files Transparency Act II . Under torsdagskvällen väntas senaten göra det samma, och på så sätt upphävs vetot.",
-   "url": "https://www.svt.se/nyheter/utrikes/trumps-veto-rostas-ned-av-representanthuset",
+   "t": "Allra-grundare döms till fängelse på nytt",
+   "sum": "En av medgrundarna till Allra gav bort åtta miljoner till sin sambo under den pågående Allra-rättsprocessen. Nu döms han till ett års fängelse för grov oredlighet mot borgenärer, enligt ett domslut på torsdagen som SVT Nyheter tagit del av.",
+   "url": "https://www.svt.se/nyheter/inrikes/allra-grundare-doms-till-fangelse-pa-nytt",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Nu vill Trump bara bränna ner allt",
-   "sum": "Donald Trumps politiska radar har inte fungerat så bra under hans andra mandatperiod. Han har gjort vad han vill och struntat i hur det speglar honom och partiet, vilket ledde till den svidande förlusten i mellanårsvalet, skriver Aaron Blake för CNN.",
-   "url": "https://omni.se/analyser-nu-vill-trump-bara-branna-ner-allt/a/4EzLng",
+   "t": "Toppar rasar mot ministerns utspel: ”Nyttig idiot åt hedersförtryck”",
+   "sum": "Den nya landsbygdsministern Hanna Mattsson Wagenius (C) får kritik från både höger och vänster efter en rad kontroversiella uttalanden. C-toppen har bland annat sagt att hon vill legalisera månggifte och sexköp.",
+   "url": "https://omni.se/toppar-rasar-mot-ministerns-utspel-nyttig-idiot-at-hedersfortryck/a/3B6mJd",
    "src": "Omni"
-  },
-  {
-   "t": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
-   "sum": "Vilma Andersson, åtalad för styckmordet i Rönninge, ska genomgå en ny rättspsykiatrisk undersökning. – Det kommer att göras en ny undersökning, säger domaren Dan Sjåstad på torsdagen.",
-   "url": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Spänt läge i Polen – svenskarna har gått upp i beredskap",
@@ -447,13 +441,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Serviceelektrikern om nya modulära systemet: ”Positiv utveckling”",
-   "sum": "Piké och ett par arbetsbyxor med stretch från Blåkläder har varit Tommy Johanssons favoriter sedan han började arbeta i elbranschen för 19 år sedan. Men nu är en ny produkt på väg upp mot toppen. Det handlar om det modulära systemet ToolRig.",
-   "url": "https://omni.se/serviceelektrikern-om-nya-modulara-systemet-positiv-utveckling/a/k0b32A",
+   "t": "Thand Ringqvist säger att flykten från C var väntad",
+   "sum": "Elisabeth Thand Ringqvist är inte förvånad över att hennes parti tappat kraftigt i opinionsmätningar sedan valet. Det säger hon i P1 Morgon.",
+   "url": "https://omni.se/thand-ringqvist-sager-att-flykten-fran-c-var-vantad/a/2v39Or",
    "src": "Omni"
+  },
+  {
+   "t": "Trumps veto röstas ned av representanthuset",
+   "sum": "Nu har representanthuset röstat för att upphäva presidentvetot mot lagförslaget Epstein Files Transparency Act II . Under torsdagskvällen väntas senaten göra det samma, och på så sätt upphävs vetot.",
+   "url": "https://www.svt.se/nyheter/utrikes/trumps-veto-rostas-ned-av-representanthuset",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T17:50+01:00",
+ "topUpdated": "2026-12-17T18:43+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
