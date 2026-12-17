@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:42:35+01:00",
+ "updated": "2026-12-17T05:54:27+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -40,9 +40,9 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "29 GP · 15 M · 12 A · 27 P · +5",
-   "l5": "3+2=5",
-   "l5p": 5,
+   "s": "30 GP · 15 M · 14 A · 29 P · +4",
+   "l5": "3+4=7",
+   "l5p": 7,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -51,7 +51,7 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "28 GP · 3 M · 11 A · 14 P · +9",
+   "s": "29 GP · 3 M · 11 A · 14 P · +8",
    "l5": "0+3=3",
    "l5p": 3,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
@@ -209,6 +209,26 @@
    "auto": true
   },
   {
+   "id": "2026-12-16-Gorzynski-1023431",
+   "d": "2026-12-16",
+   "who": "Brandon Gorzynski",
+   "kind": "hl",
+   "title": "Gorzynski 0+2 när Prince Albert vann 4–3 efter förlängning mot Brandon",
+   "game": "Brandon Wheat Kings 3–4 Prince Albert Raiders",
+   "sum": "−1 i plus/minus, 3 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-16-Cherepanov-1023434",
+   "d": "2026-12-16",
+   "who": "Mikhail Cherepanov",
+   "kind": "news",
+   "title": "Cherepanov poänglös när Kamloops föll 3–7 mot Medicine Hat",
+   "game": "Medicine Hat Tigers 7–3 Kamloops Blazers",
+   "sum": "−1 i plus/minus, 3 skott, 6 utvisningsminuter.",
+   "auto": true
+  },
+  {
    "id": "2026-12-13-Brown-29308",
    "d": "2026-12-13",
    "who": "Ryan Brown",
@@ -217,117 +237,9 @@
    "game": "Erie Otters 2–6 London Knights",
    "sum": "+1 i plus/minus, 4 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-12-Vaněček-1023419",
-   "d": "2026-12-12",
-   "who": "Jakub Vaněček",
-   "kind": "out",
-   "title": "Vaněček inte med när Tri-City vann 4–2 mot Seattle",
-   "game": "Seattle Thunderbirds 2–4 Tri-City Americans",
-   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Joki-2701536",
-   "d": "2026-12-12",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK föll 2–4 mot Kärpät",
-   "game": "Kärpät 4–2 HIFK",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Schmidt-1023413",
-   "d": "2026-12-12",
-   "who": "Cameron Schmidt",
-   "kind": "hl",
-   "title": "Schmidt 1+1, matchvinnare när Victoria vann 4–1 mot Kelowna",
-   "game": "Kelowna Rockets 1–4 Victoria Royals",
-   "sum": "0 i plus/minus, 7 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Cherepanov-1023417",
-   "d": "2026-12-12",
-   "who": "Mikhail Cherepanov",
-   "kind": "hl",
-   "title": "Cherepanov 0+1 när Kamloops vann 5–4 mot Prince George",
-   "game": "Prince George Cougars 4–5 Kamloops Blazers",
-   "sum": "−2 i plus/minus, 1 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Goos-LeksandsIF",
-   "d": "2026-12-12",
-   "who": "Måns Goos",
-   "kind": "news",
-   "title": "Goos stod när Karlskoga föll 2–5 mot Leksands",
-   "game": "Leksands IF 5–2 BIK Karlskoga",
-   "sum": "26 räddningar, 5 insläppta mål.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Gorzynski-1023415",
-   "d": "2026-12-12",
-   "who": "Brandon Gorzynski",
-   "kind": "news",
-   "title": "Gorzynski poänglös när Prince Albert vann 3–0 mot Moose Jaw",
-   "game": "Moose Jaw Warriors 0–3 Prince Albert Raiders",
-   "sum": "0 i plus/minus, 3 skott, 2 utvisningsminuter.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Kuhta-Merrimack",
-   "d": "2026-12-12",
-   "who": "Jasper Kuhta",
-   "kind": "news",
-   "title": "Kuhta poänglös när UMass föll 2–6 mot Merrimack",
-   "game": "UMass 2–6 Merrimack",
-   "sum": "−1 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Sharkey-BostonUniver",
-   "d": "2026-12-12",
-   "who": "Dawson Sharkey",
-   "kind": "news",
-   "title": "Sharkey poänglös när Northeastern föll 5–7 mot Boston University",
-   "game": "Boston University 7–5 Northeastern",
-   "sum": "0 i plus/minus, 0 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-12-Samuelsson-MinnesotaSta",
-   "d": "2026-12-12",
-   "who": "William Samuelsson",
-   "kind": "news",
-   "title": "Samuelsson poänglös när Lake Superior State vann 3–2 mot Minnesota State",
-   "game": "Lake Superior State 3–2 Minnesota State",
-   "sum": "0 i plus/minus, 0 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Gorzynski",
-   "club": "Prince Albert Raiders",
-   "t": "2026-12-17T01:00:00Z",
-   "opp": "Brandon Wheat Kings",
-   "s": "Brandon",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Cherepanov",
-   "club": "Kamloops Blazers",
-   "t": "2026-12-17T02:00:00Z",
-   "opp": "Medicine Hat Tigers",
-   "s": "Medicine Hat",
-   "home": false
-  },
   {
    "team": "dallas",
    "t": "2026-12-18T01:00:00Z",
@@ -511,22 +423,22 @@
  ],
  "top": [
   {
-   "t": "Bohlin (M): Öppen för att diskutera sänkt elskatt",
-   "sum": "Energiminister Carl-Oskar Bohlin (M) är öppen för att diskutera sänkt elskatt med de andra partierna, det säger han i Aktuellt under onsdagskvällen. – Sluta inte hoppas på det, säger Bohlin.",
-   "url": "https://www.svt.se/nyheter/inrikes/bohlin-m-oppen-for-att-diskutera-sankt-elskatt",
+   "t": "17 december: Nattens nyheter",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/17-december-nattens-nyheter-j2gogr",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Majoritet i riksdagen vill sänka elskatten – S och C osäkra",
-   "sum": "Sex av åtta riksdagspartier uppger för SVT Nyheter att de vill sänka elskatten. Sverigedemokraterna vill gå längst och sänka den till EU:s miniminivå, som ligger på cirka ett öre per kilowattimme för hushåll och något lägre för företag.",
-   "url": "https://omni.se/majoritet-i-riksdagen-vill-sanka-elskatten-s-och-c-osakra/a/pMp1zo",
+   "t": "Zelenskyj: Donald Trump tar Rysslands sida",
+   "sum": "Ukrainas president Volodymyr Zelenskyj anklagar Donald Trump för att ta Rysslands sida.",
+   "url": "https://omni.se/zelenskyj-trump-tar-rysslands-sida/a/Ebwbva",
    "src": "Omni"
   },
   {
-   "t": "Elbolagen erbjuder räntefri avbetalning efter prischock",
-   "sum": "Elprischocken gör att många elbolag erbjuder ränte- och avgiftsfria avbetalningsplaner för drabbade kunder, rapporterar Sydsvenskan och TT.",
-   "url": "https://omni.se/elbolagen-erbjuder-rantefri-avbetalning-efter-prischock/a/AR3bBz",
-   "src": "Omni"
+   "t": "Rysk olja når Europa – trots EU:s förbud",
+   "sum": "Trots EU:s skärpta importförbud fortsätter rysk olja för miljarder att nå Europa. Samtidigt är ursprunget okänt för drygt hälften av all fossil bensin och diesel som säljs i Sverige, enligt Energimyndigheten. – Det finns risk att vi tankar ryskt på macken, säger hållbarhetsexperten Per Östborn.",
+   "url": "https://www.svt.se/nyheter/inrikes/rysk-olja-nar-europa-trots-eus-forbud",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Väst sätter sitt hopp till Indien i AI-racet",
@@ -535,13 +447,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Statsministern lovar: ”Mycket stora återbetalningar av elavgifterna”",
-   "sum": "Statsminister Ulf Kristersson (M) uppger för Aftonbladet att svenska elkonsumenter ska få ”mycket stora återbetalningar” av elavgifterna. Det är dock oklart när stödet kan vara på plats.",
-   "url": "https://omni.se/statsministern-mycket-stora-aterbetalningar/a/M51A7M",
+   "t": "40 000 ryska soldater 30 mil från Sverige – vad är grejen med Kaliningrad?",
+   "sum": "Ungefär 30 mil från Gotland och Sveriges sydkust ligger den ryska exklaven Kaliningrad, inklämd mellan Litauen och Polen.",
+   "url": "https://omni.se/40-000-ryska-soldater-30-mil-fran-sverige-vad-ar-grejen-med-kaliningrad/a/vkAakm",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-16T23:42+01:00",
+ "topUpdated": "2026-12-17T05:54+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -608,7 +520,7 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 21,
+     "gp": 22,
      "g": 4,
      "a": 1,
      "p": 5,
@@ -616,12 +528,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-13",
+    "d": "2026-12-16",
     "lg": "AHL",
-    "g": 1,
+    "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "vinst 8–3 mot Toronto"
+    "vs": "förlust 1–4 mot Rochester"
    }
   },
   {
