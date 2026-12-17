@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:04:46+01:00",
+ "updated": "2026-12-17T09:05:43+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -423,9 +423,9 @@
  ],
  "top": [
   {
-   "t": "17 december: Nattens nyheter",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/17-december-nattens-nyheter-j2gogr",
+   "t": "Rysk olja når Europa – trots EU:s förbud",
+   "sum": "Trots EU:s skärpta importförbud fortsätter rysk olja för miljarder att nå Europa. Samtidigt är ursprunget okänt för drygt hälften av all fossil bensin och diesel som säljs i Sverige, enligt Energimyndigheten. – Det finns risk att vi tankar ryskt på macken, säger hållbarhetsexperten Per Östborn.",
+   "url": "https://www.svt.se/nyheter/inrikes/rysk-olja-nar-europa-trots-eus-forbud",
    "src": "SVT Nyheter"
   },
   {
@@ -435,16 +435,16 @@
    "src": "Omni"
   },
   {
-   "t": "Rysk olja når Europa – trots EU:s förbud",
-   "sum": "Trots EU:s skärpta importförbud fortsätter rysk olja för miljarder att nå Europa. Samtidigt är ursprunget okänt för drygt hälften av all fossil bensin och diesel som säljs i Sverige, enligt Energimyndigheten. – Det finns risk att vi tankar ryskt på macken, säger hållbarhetsexperten Per Östborn.",
-   "url": "https://www.svt.se/nyheter/inrikes/rysk-olja-nar-europa-trots-eus-forbud",
-   "src": "SVT Nyheter"
+   "t": "Paret i Tyresö larmade själva polisen",
+   "sum": "Det par i 60-årsåldern som blivit bundna och misshandlade i sitt hem i Tyresö i Stockholm under natten larmade själva polisen, rapporterar flera medier.",
+   "url": "https://omni.se/paret-i-tyreso-larmade-sjalva-polisen/a/GPQPA6",
+   "src": "Omni"
   },
   {
-   "t": "Polisen jagar rånarna – tros ha stulit parets bil",
-   "sum": "Just nu pågår en polisjakt efter de gärningsmän som rånade och misshandlade ett par i 60-årsåldern i Tyresö i Stockholm. Polisen tror att rånarna försvann från villan i parets bil, enligt SVT Nyheter.",
-   "url": "https://omni.se/polisen-jagar-ranarna-tros-ha-stulit-parets-bil/a/Lo1oG9",
-   "src": "Omni"
+   "t": "Bohlin (M): Öppen för att diskutera sänkt elskatt",
+   "sum": "Energiminister Carl-Oskar Bohlin (M) är öppen för att diskutera sänkt elskatt med de andra partierna, det säger han i Aktuellt under onsdagskvällen. – Sluta inte hoppas på det, säger Bohlin.",
+   "url": "https://www.svt.se/nyheter/inrikes/bohlin-m-oppen-for-att-diskutera-sankt-elskatt",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Experten om vågen av dataintrång: Så kan du skydda dig",
@@ -453,7 +453,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T08:04+01:00",
+ "topUpdated": "2026-12-17T09:05+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
