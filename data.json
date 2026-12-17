@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:03:35+01:00",
+ "updated": "2026-12-17T15:55:38+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -424,21 +424,21 @@
  "top": [
   {
    "t": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
-   "sum": "Vilma Andersson, åtalad för styckmordet i Rönninge, ska genomgå en ny rättspsykiatrisk undersökning. – Det kommer att göras en ny undersökning, säger domaren Dan Sjåstad till DN på torsdagen.",
+   "sum": "Vilma Andersson, åtalad för styckmordet i Rönninge, ska genomgå en ny rättspsykiatrisk undersökning. – Det kommer att göras en ny undersökning, säger domaren Dan Sjåstad på torsdagen.",
    "url": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Uppgifter: Möjligt terrormotiv till skoldådet i raderade filer",
+   "sum": "Raderade filer som återställts på den misstänkte 18-åringen Liam Nebels dator har lett till de nya misstankarna om terrormotiv bakom skoldådet i Fagersta. Det skriver Aftonbladet med hänvisning till uppgifter.",
+   "url": "https://omni.se/uppgifter-mojligt-terrormotiv-till-skoldadet-i-raderade-filer/a/bkzLWe",
+   "src": "Omni"
   },
   {
    "t": "Polisen varnar för kryptorån – 60-tal gripna",
    "sum": "Kriminella nätverk har under hösten genomfört flera grova brott för att komma över kryptovaluta. Ett 60-tal personer har gripits i samband med misstänkta kryptorån, enligt polisen.",
    "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-for-kryptoran-60-tal-gripna",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Analyser: Radikalt, enormt och lite esoteriskt förslag från Burnham",
-   "sum": "Beskedet att premiärminister Andy Burnham vill skrota det brittiska överhuset är ”massivt och radikalt”, säger Sky News politiska redaktör Beth Rigby i en analys för den egna kanalen.",
-   "url": "https://omni.se/analyser-radikalt-enormt-och-lite-esoteriskt-forslag-fran-burnham/a/nLwv1d",
-   "src": "Omni"
   },
   {
    "t": "Vittnen från dödszonen: ”Ryssland siktar på flyktingtransporter”",
@@ -453,7 +453,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T15:03+01:00",
+ "topUpdated": "2026-12-17T15:55+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
