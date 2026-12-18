@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:47:37+01:00",
+ "updated": "2026-12-18T11:30:30+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,7 +7,7 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "23 GP · 16 M · 18 A · 34 P · −3",
+   "s": "24 GP · 16 M · 18 A · 34 P · −2",
    "l5": "2+2=4",
    "l5p": 4,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
@@ -151,6 +151,16 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-17",
+   "title": "Dallas Stars 1–5 Edmonton Oilers",
+   "res": "L",
+   "sc": [
+    "Jason Robertson"
+   ],
+   "note": "C. DeSmith 22 räddningar"
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-15",
    "title": "Dallas Stars 1–3 Washington Capitals",
    "res": "L",
@@ -185,19 +195,19 @@
     "Artem Shlaine"
    ],
    "note": ""
-  },
-  {
-   "team": "texas",
-   "d": "2026-12-11",
-   "title": "Texas Stars 1–3 Grand Rapids Griffins",
-   "res": "L",
-   "sc": [
-    "Harrison Scott"
-   ],
-   "note": ""
   }
  ],
  "news": [
+  {
+   "id": "2026-12-17-Schmidt-1023437",
+   "d": "2026-12-17",
+   "who": "Cameron Schmidt",
+   "kind": "news",
+   "title": "Schmidt poänglös när Victoria vann 8–4 mot Vancouver",
+   "game": "Victoria Royals 8–4 Vancouver Giants",
+   "sum": "+1 i plus/minus, 3 skott, 2 utvisningsminuter.",
+   "auto": true
+  },
   {
    "id": "2026-12-16-Joki-2701544",
    "d": "2026-12-16",
@@ -227,35 +237,9 @@
    "game": "Medicine Hat Tigers 7–3 Kamloops Blazers",
    "sum": "−1 i plus/minus, 3 skott, 6 utvisningsminuter.",
    "auto": true
-  },
-  {
-   "id": "2026-12-13-Brown-29308",
-   "d": "2026-12-13",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 1+0 när London vann 6–2 mot Erie",
-   "game": "Erie Otters 2–6 London Knights",
-   "sum": "+1 i plus/minus, 4 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-18T01:00:00Z",
-   "opp": "Edmonton Oilers",
-   "s": "Edmonton",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-18T03:05:00Z",
-   "opp": "Vancouver Giants",
-   "s": "Vancouver",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -419,20 +403,40 @@
    "opp": "Iowa Wild",
    "s": "Iowa",
    "home": false
+  },
+  {
+   "team": "texas",
+   "t": "2027-01-01T00:00:00Z",
+   "opp": "Iowa Wild",
+   "s": "Iowa",
+   "home": false
+  },
+  {
+   "team": "dallas",
+   "t": "2027-01-01T02:00:00Z",
+   "opp": "New York Rangers",
+   "s": "New York",
+   "home": true
   }
  ],
  "top": [
   {
-   "t": "USA-kännaren om Trumps veto: Politiskt är det hål i huvudet",
-   "sum": "Kongressen har med stor majoritet hävt president Donald Trumps veto mot lagförslaget som kan offentliggöra fler Epsteinfiler. – Politiskt är det hål i huvudet, säger USA-kännaren Jakob Stenberg.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-kannaren-om-trumps-veto-politiskt-ar-det-hal-i-huvudet",
+   "t": "Så är läget i trafiken inför jul – vägarna som är mest trafikerade",
+   "sum": "Många möjliga resdagar fram till julafton kan leda till att det inte blir lika trångt på vägarna, spår Trafikverket. Men trots det så krävs det att bilisterna kör försiktigt. – Vi tror att många kommer åka redan i helgen, säger Daniel Mossberg, pressekreterare på Trafikverket.",
+   "url": "https://www.svt.se/nyheter/inrikes/sa-ar-laget-i-trafiken-infor-jul-vagarna-som-ar-mest-trafikerade",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Rånarna kan ha varit hemma hos fel person",
-   "sum": "Gärningspersonerna som rånade ett par i 60-årsåldern i Tyresö söder om Stockholm på torsdagen kan ha varit hemma hos fel person, enligt uppgifter till Aftonbladet.",
-   "url": "https://omni.se/uppgifter-ranarna-kan-ha-varit-hemma-hos-fel-person/a/6PkXMo",
+   "t": "Bistod vid hemförlossningar trots Ivo-förbud – döms",
+   "sum": "Den tidigare barnmorskan Agneta Bergenheim döms för brott mot patientsäkerhetslagen, meddelar Alingsås tingsrätt på fredagen.",
+   "url": "https://omni.se/fortsatte-med-hemforlossningar-doms/a/6Pkl2z",
    "src": "Omni"
+  },
+  {
+   "t": "Smittspridningen av covid-19 och influensa ökar",
+   "sum": "Antalet fall av både influensa och covid-19 ökar i Sverige, visar Folkhälsomyndighetens senaste lägesrapport. Smittspridningen av covid-19 ligger redan på högre nivåer än toppnoteringarna från förra vintern.",
+   "url": "https://www.svt.se/nyheter/inrikes/smittpridningen-av-covid-19-och-influensa-okar",
+   "src": "SVT Nyheter"
   },
   {
    "t": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
@@ -441,19 +445,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Polisen: Håll tyst om dina kryptovalutor – 60 rån stoppade under hösten",
-   "sum": "Polisen uppmanar den som äger kryptovalutor att vidta säkerhetsåtgärder. Det innebär framför allt att hålla tyst.",
-   "url": "https://omni.se/polisen-hall-tyst-om-dina-kryptovalutor-60-ran-stoppade-under-hosten/a/ezP55O",
-   "src": "Omni"
-  },
-  {
-   "t": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
-   "sum": "Ett brev från den danska EU-kommissionären Dan Jørgensen gör att regeringen anser sig ha ”tolkningsutrymmet” att återföra delar av flaskhalsintäkterna till svenska hushåll och företag. SVT Nyheter har tagit del av brevet i sin helhet.",
-   "url": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+   "t": "USA-kännaren om Trumps veto: Politiskt är det hål i huvudet",
+   "sum": "Kongressen har med stor majoritet hävt president Donald Trumps veto mot lagförslaget som kan offentliggöra fler Epsteinfiler. – Politiskt är det hål i huvudet, säger USA-kännaren Jakob Stenberg.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-kannaren-om-trumps-veto-politiskt-ar-det-hal-i-huvudet",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-17T23:47+01:00",
+ "topUpdated": "2026-12-18T11:30+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -463,20 +461,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 33,
-     "g": 5,
+     "gp": 34,
+     "g": 6,
      "a": 9,
-     "p": 14,
-     "pm": 11
+     "p": 15,
+     "pm": 13
     }
    ],
    "last": {
-    "d": "2026-12-15",
+    "d": "2026-12-17",
     "lg": "NHL",
-    "g": 0,
+    "g": 1,
     "a": 0,
-    "pm": 1,
-    "vs": "vinst 3–0 mot Los Angeles"
+    "pm": 2,
+    "vs": "vinst 4–1 mot Washington"
    }
   },
   {
