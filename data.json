@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:30:30+01:00",
+ "updated": "2026-12-18T17:45:36+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -51,7 +51,7 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "29 GP · 3 M · 11 A · 14 P · +8",
+   "s": "29 GP · 3 M · 11 A · 14 P · +9",
    "l5": "0+3=3",
    "l5p": 3,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
@@ -235,7 +235,7 @@
    "kind": "news",
    "title": "Cherepanov poänglös när Kamloops föll 3–7 mot Medicine Hat",
    "game": "Medicine Hat Tigers 7–3 Kamloops Blazers",
-   "sum": "−1 i plus/minus, 3 skott, 6 utvisningsminuter.",
+   "sum": "0 i plus/minus, 3 skott, 6 utvisningsminuter.",
    "auto": true
   }
  ],
@@ -421,37 +421,37 @@
  ],
  "top": [
   {
-   "t": "Så är läget i trafiken inför jul – vägarna som är mest trafikerade",
-   "sum": "Många möjliga resdagar fram till julafton kan leda till att det inte blir lika trångt på vägarna, spår Trafikverket. Men trots det så krävs det att bilisterna kör försiktigt. – Vi tror att många kommer åka redan i helgen, säger Daniel Mossberg, pressekreterare på Trafikverket.",
-   "url": "https://www.svt.se/nyheter/inrikes/sa-ar-laget-i-trafiken-infor-jul-vagarna-som-ar-mest-trafikerade",
+   "t": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
+   "sum": "I oktober opererades förre partiledaren Annie Lööf (C) för bröstcancer, skriver hon i ett inlägg på sociala medier. ”När hösten går mot sitt slut får jag säga orden jag har längtat efter. Cancerfri.”",
+   "url": "https://www.svt.se/nyheter/inrikes/tidigare-c-ledaren-annie-loof-opererad-for-brostcancer",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Bistod vid hemförlossningar trots Ivo-förbud – döms",
-   "sum": "Den tidigare barnmorskan Agneta Bergenheim döms för brott mot patientsäkerhetslagen, meddelar Alingsås tingsrätt på fredagen.",
-   "url": "https://omni.se/fortsatte-med-hemforlossningar-doms/a/6Pkl2z",
+   "t": "Lokala SD-toppens krav på regeringen: ”Går åt skogen här nere”",
+   "sum": "Niclas Nilsson, SD:s gruppledare i Region Skåne, kräver att regeringen agerar snabbt för att få ner de skenande elpriserna som slår hårt bland annat mot Skåne.",
+   "url": "https://omni.se/lokala-sd-toppens-uppmaning-till-regeringen-det-gar-at-skogen-har-nere/a/wd89O4",
    "src": "Omni"
   },
   {
-   "t": "Smittspridningen av covid-19 och influensa ökar",
-   "sum": "Antalet fall av både influensa och covid-19 ökar i Sverige, visar Folkhälsomyndighetens senaste lägesrapport. Smittspridningen av covid-19 ligger redan på högre nivåer än toppnoteringarna från förra vintern.",
-   "url": "https://www.svt.se/nyheter/inrikes/smittpridningen-av-covid-19-och-influensa-okar",
+   "t": "Brasilien beställer ytterligare 16 Gripen-plan",
+   "sum": "Saab har tecknat ett tilläggsavtal med Brasilien som omfattar ytterligare 16 Gripen E för 22,6 miljarder kronor. – Det skickar en stark signal till marknaden att det här är en väldigt kapabel förmåga som vi har i Gripen E, säger Saabs vd Micael Johansson till SVT.",
+   "url": "https://www.svt.se/nyheter/utrikes/brasilien-bestaller-16-gripen-plan",
    "src": "SVT Nyheter"
   },
   {
-   "t": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
-   "sum": "USA fortsätter att blockera iranska skepp och Iran försöker kontrollera övriga fartyg i sundet. Nu hoppas den iranska befolkningen på att kriget ska ta slut.",
-   "url": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet",
-   "src": "SVT Nyheter"
+   "t": "EU-brevet till Sverige: ”Är medveten om den särskilda situationen”",
+   "sum": "Den nytillträdde energiministern Carl-Oskar Bohlin (M) har i upprepade intervjuer hänvisat till ett EU-brev som ska ge Sverige rätt att använda flaskhalsintäkter för att kompensera elkunder ekonomiskt.",
+   "url": "https://omni.se/eu-brevet-som-regeringen-lutar-sig-mot-i-krisen-medveten-om-sveriges-situation/a/7P5mqV",
+   "src": "Omni"
   },
   {
-   "t": "USA-kännaren om Trumps veto: Politiskt är det hål i huvudet",
-   "sum": "Kongressen har med stor majoritet hävt president Donald Trumps veto mot lagförslaget som kan offentliggöra fler Epsteinfiler. – Politiskt är det hål i huvudet, säger USA-kännaren Jakob Stenberg.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-kannaren-om-trumps-veto-politiskt-ar-det-hal-i-huvudet",
+   "t": "Trippelsmocka till jul – chatta med professor Gisslén",
+   "sum": "Blir det en god jul – eller en trippelsmocka?! Antalet smittade fall av covid, influensa och vinterkräksjuka ökar i landet. Magnus Gisslén, professor i infektionssjukdomar vid Sahlgrenska akademin, svarar på dina frågor i vår chatt 15.00.",
+   "url": "https://www.svt.se/nyheter/inrikes/trippelsmocka-till-jul-chatta-med-professor-gisslen",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-18T11:30+01:00",
+ "topUpdated": "2026-12-18T17:45+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
