@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:45:36+01:00",
+ "updated": "2026-12-18T22:08:16+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "30 GP · 15 M · 15 A · 30 P · +4",
-   "l5": "3+5=8",
-   "l5p": 8,
+   "l5": "2+4=6",
+   "l5p": 6,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -52,8 +52,8 @@
    "lg": "WHL",
    "dr": "2026 R7 #219",
    "s": "29 GP · 3 M · 11 A · 14 P · +9",
-   "l5": "0+3=3",
-   "l5p": 3,
+   "l5": "0+2=2",
+   "l5p": 2,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -199,6 +199,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-18-Joki-2701552",
+   "d": "2026-12-18",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK vann 5–4 mot Lukko",
+   "game": "HIFK 5–4 Lukko",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2026-12-17-Schmidt-1023437",
    "d": "2026-12-17",
    "who": "Cameron Schmidt",
@@ -240,24 +250,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-12-18T16:30:00Z",
-   "opp": "Lukko",
-   "s": "Lukko",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-18T18:00:00Z",
-   "opp": "MoDo Hockey",
-   "s": "MoDo",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -421,37 +413,37 @@
  ],
  "top": [
   {
-   "t": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
-   "sum": "I oktober opererades förre partiledaren Annie Lööf (C) för bröstcancer, skriver hon i ett inlägg på sociala medier. ”När hösten går mot sitt slut får jag säga orden jag har längtat efter. Cancerfri.”",
-   "url": "https://www.svt.se/nyheter/inrikes/tidigare-c-ledaren-annie-loof-opererad-for-brostcancer",
+   "t": "Dataintrång hos Bianca Ingrossos sminkbolag",
+   "sum": "Ett dataintrång hos en extern leverantör har lett till att kunders uppgifter hos Caia Cosmetics läckt. Bianca Ingrossos sminkmärke har informerat sina kunder – hur många som berörs är oklart.",
+   "url": "https://www.svt.se/nyheter/inrikes/dataintrang-hos-bianca-ingrossos-sminkbolag",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Lokala SD-toppens krav på regeringen: ”Går åt skogen här nere”",
-   "sum": "Niclas Nilsson, SD:s gruppledare i Region Skåne, kräver att regeringen agerar snabbt för att få ner de skenande elpriserna som slår hårt bland annat mot Skåne.",
-   "url": "https://omni.se/lokala-sd-toppens-uppmaning-till-regeringen-det-gar-at-skogen-har-nere/a/wd89O4",
+   "t": "Mangione: Det var svagt av mig att mörda honom",
+   "sum": "Luigi Mangione har intagit talarstolen i domstolen där han snart ska få sin dom för mordet på sjukförsäkrings-vd:n Brian Thompson.",
+   "url": "https://omni.se/mangione-det-var-svagt-av-mig-att-morda-honom/a/R1y40W",
    "src": "Omni"
   },
   {
-   "t": "Brasilien beställer ytterligare 16 Gripen-plan",
-   "sum": "Saab har tecknat ett tilläggsavtal med Brasilien som omfattar ytterligare 16 Gripen E för 22,6 miljarder kronor. – Det skickar en stark signal till marknaden att det här är en väldigt kapabel förmåga som vi har i Gripen E, säger Saabs vd Micael Johansson till SVT.",
-   "url": "https://www.svt.se/nyheter/utrikes/brasilien-bestaller-16-gripen-plan",
+   "t": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
+   "sum": "AI har blivit ett allt viktigare inslag i krigen i Ukraina, Gaza och Iran. Nu efterlyses tydligare regler för hur artificiell intelligens används på slagfältet.",
+   "url": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig",
    "src": "SVT Nyheter"
   },
   {
-   "t": "EU-brevet till Sverige: ”Är medveten om den särskilda situationen”",
-   "sum": "Den nytillträdde energiministern Carl-Oskar Bohlin (M) har i upprepade intervjuer hänvisat till ett EU-brev som ska ge Sverige rätt att använda flaskhalsintäkter för att kompensera elkunder ekonomiskt.",
-   "url": "https://omni.se/eu-brevet-som-regeringen-lutar-sig-mot-i-krisen-medveten-om-sveriges-situation/a/7P5mqV",
-   "src": "Omni"
+   "t": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
+   "sum": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
+   "url": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
+   "src": "SVT Nyheter"
   },
   {
-   "t": "Trippelsmocka till jul – chatta med professor Gisslén",
-   "sum": "Blir det en god jul – eller en trippelsmocka?! Antalet smittade fall av covid, influensa och vinterkräksjuka ökar i landet. Magnus Gisslén, professor i infektionssjukdomar vid Sahlgrenska akademin, svarar på dina frågor i vår chatt 15.00.",
-   "url": "https://www.svt.se/nyheter/inrikes/trippelsmocka-till-jul-chatta-med-professor-gisslen",
+   "t": "Dödsmisshandeln i New York – kocken Liang Jie Cai begravs",
+   "sum": "Den 42-årige kinesiske kocken Liang Jie Cai, eller Jacky som han kallades, var på väg hem från jobbet när han på kvällen den 25 november angreps av tre ungdomar i New Yorks tunnelbana. Misshandeln som följde skulle sluta i Liangs död.",
+   "url": "https://www.svt.se/nyheter/utrikes/dodsmisshandeln-i-new-york-kocken-liang-jie-cai-begravs",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-18T17:45+01:00",
+ "topUpdated": "2026-12-18T22:08+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
