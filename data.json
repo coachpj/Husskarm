@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:08:16+01:00",
+ "updated": "2026-12-19T01:27:41+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -30,8 +30,8 @@
    "lg": "OHL",
    "dr": "2026 R5 #155",
    "s": "27 GP · 12 M · 22 A · 34 P · +10",
-   "l5": "5+1=6",
-   "l5p": 6,
+   "l5": "4+1=5",
+   "l5p": 5,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -413,21 +413,9 @@
  ],
  "top": [
   {
-   "t": "Dataintrång hos Bianca Ingrossos sminkbolag",
-   "sum": "Ett dataintrång hos en extern leverantör har lett till att kunders uppgifter hos Caia Cosmetics läckt. Bianca Ingrossos sminkmärke har informerat sina kunder – hur många som berörs är oklart.",
-   "url": "https://www.svt.se/nyheter/inrikes/dataintrang-hos-bianca-ingrossos-sminkbolag",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Mangione: Det var svagt av mig att mörda honom",
-   "sum": "Luigi Mangione har intagit talarstolen i domstolen där han snart ska få sin dom för mordet på sjukförsäkrings-vd:n Brian Thompson.",
-   "url": "https://omni.se/mangione-det-var-svagt-av-mig-att-morda-honom/a/R1y40W",
-   "src": "Omni"
-  },
-  {
-   "t": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
-   "sum": "AI har blivit ett allt viktigare inslag i krigen i Ukraina, Gaza och Iran. Nu efterlyses tydligare regler för hur artificiell intelligens används på slagfältet.",
-   "url": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig",
+   "t": "Luigi Mangione döms för mord på vd i New York",
+   "sum": "Luigi Mangione döms till över 35 års fängelse efter mordet på United Healthcares vd Brian Thompson, rapporterar CNN. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten.",
+   "url": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
    "src": "SVT Nyheter"
   },
   {
@@ -437,13 +425,25 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Dödsmisshandeln i New York – kocken Liang Jie Cai begravs",
-   "sum": "Den 42-årige kinesiske kocken Liang Jie Cai, eller Jacky som han kallades, var på väg hem från jobbet när han på kvällen den 25 november angreps av tre ungdomar i New Yorks tunnelbana. Misshandeln som följde skulle sluta i Liangs död.",
-   "url": "https://www.svt.se/nyheter/utrikes/dodsmisshandeln-i-new-york-kocken-liang-jie-cai-begravs",
+   "t": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
+   "sum": "Ett brev från den danska EU-kommissionären Dan Jørgensen gör att regeringen anser sig ha ”tolkningsutrymmet” att återföra delar av flaskhalsintäkterna till svenska hushåll och företag. SVT Nyheter har tagit del av brevet i sin helhet.",
+   "url": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
+   "sum": "AI har blivit ett allt viktigare inslag i krigen i Ukraina, Gaza och Iran. Nu efterlyses tydligare regler för hur artificiell intelligens används på slagfältet.",
+   "url": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Stabil elproduktion i södra Sverige kan dröja till 2040",
+   "sum": "Det kan dröja länge innan södra Sverige har stabil energiproduktion på plats. Det säger Rikard Henriksson, sälj- och marknadschef på energibolaget Öresundskraft, till HD. Någon gång mellan 2035 och 2040 är troligt, menar han.",
+   "url": "https://omni.se/stabil-elproduktion-i-sodra-sverige-kan-droja-till-2040/a/EbwB75",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-18T22:08+01:00",
+ "topUpdated": "2026-12-19T01:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -518,12 +518,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-16",
+    "d": "2026-12-18",
     "lg": "AHL",
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 1–4 mot Rochester"
+    "vs": "vinst 2–0 mot Cleveland"
    }
   },
   {
