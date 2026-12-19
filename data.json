@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:49:37+01:00",
+ "updated": "2026-12-19T23:59:51+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -30,8 +30,8 @@
    "lg": "OHL",
    "dr": "2026 R5 #155",
    "s": "28 GP · 12 M · 22 A · 34 P · +10",
-   "l5": "4+1=5",
-   "l5p": 5,
+   "l5": "2+1=3",
+   "l5p": 3,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -411,37 +411,37 @@
  ],
  "top": [
   {
-   "t": "Fransk polis skingrar demonstranter i Paris",
-   "sum": "Runt 70 000 poliser och gendarmer har satts in i Frankrike för att stävja eventuellt våld i samband med väntade massprotester.",
-   "url": "https://www.svt.se/nyheter/utrikes/fransk-polis-skingrar-demonstranter-i-paris",
+   "t": "Åtta döda i israeliska attacker i Gaza",
+   "sum": "Åtta personer dödades i israeliska attacker i Gaza på lördagen, däribland en kvinna och en tonårig flicka.",
+   "url": "https://www.svt.se/nyheter/utrikes/atta-doda-i-israeliska-attacker-i-gaza",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Efter tio år börjar Trump tappa greppet",
-   "sum": "Donald Trump har dominerat amerikansk politik i tio år, men efter det svidande nederlaget i mellanårsvalet börjar han tappa greppet på riktigt. Det skriver Dan Diamond och Cat Zakrzewski i Washington Post.",
-   "url": "https://omni.se/analyser-efter-tio-ar-borjar-trump-tappa-greppet/a/Oy3m31",
+   "t": "Expert: Slå ut hissar och bankomater i Moskva",
+   "sum": "Europa måste sätta hårt mot hårt som svar på Rysslands hybridkrigföring. Det säger Carlo Masala, professor i internationell politik vid den tyska försvarsmaktens universitet i München, till DN.",
+   "url": "https://omni.se/expert-sla-ut-hissar-och-bankomater-i-moskva/a/bkze4d",
    "src": "Omni"
   },
   {
-   "t": "USA:s underrättelsetjänst: Ryssland bakom explosionen i Serbien",
-   "sum": "USA:s underrättelsetjänst misstänker den ryska militära underrättelsetjänsten GRU för explosionen i en sprängämnesfabrik i Baric i Serbien förra helgen. Det uppger källor med insyn i utredningen för tidningen New York Times.",
-   "url": "https://www.svt.se/nyheter/utrikes/usas-underrattelsetjanst-ryssland-bakom-explosionen-i-serbien",
+   "t": "Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt”",
+   "sum": "Tusentals har tagit sig ut på gatorna i Israels huvudstad för att demonstrera mot den nya regeringen. Flera poliser har skadats. – Jag är stolt över er, säger tidigare premiärminister Benjamin Netanyahu till folkmassan.",
+   "url": "https://www.svt.se/nyheter/utrikes/tusentals-demonstrerar-i-tel-aviv-netanyahu-stolt",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Facket: Tufft kontorskrav kan bli kostsamt för företag",
-   "sum": "Närvarokrav från arbetsgivare bör utgå från vad verksamheten faktiskt behöver och från medarbetarens kompetens. Det skriver Pelle Ahlin Olofsson, sakkunnig på fackförbundet Akavia, i en debattartikel i SvD.",
-   "url": "https://omni.se/facket-tufft-kontorskrav-kan-bli-kostsamt-for-foretag/a/4EzVEV",
+   "t": "Rumänien: Ryssland angrep fartyg på Natos vatten",
+   "sum": "Ryssland ligger bakom fredagens tre drönarattacker mot fraktfartyg på rumänskt vatten. Det säger Natolandets president Nicusor Dan enligt BBC.",
+   "url": "https://omni.se/rumanien-ryssland-angrep-fartyg-pa-natos-vatten/a/ezP6jQ",
    "src": "Omni"
   },
   {
-   "t": "Kryptoprofil: Sverige är farligast i världen",
-   "sum": "Sverige är det farligaste landet i världen för ägare av kryptovaluta. Det säger Frank Schuil, vd för kryptobörsen Safello, efter den senaste rånvågen. Enligt honom beror det på den utbredda organiserade brottsligheten, internationella läckor och att det i Sverige är lätt att komma över personuppgifter.",
-   "url": "https://omni.se/kryptoprofil-sverige-ar-farligast-i-varlden/a/0v4gaG",
+   "t": "Ciggballonger krockade med Ryanair-plan i Litauen",
+   "sum": "Två luftballonger med smuggelcigaretter svävade tidigt på lördagsmorgonen in och krockade med ett Ryanair-plan på flygplatsen i Kaunas i Litauen, skriver Kyiv Post. Säkerhetspersonal har inspekterat ballongerna och konstaterat att de bar på 3 000 cigarettpaket.",
+   "url": "https://omni.se/ciggballonger-krockade-med-ryanair-plan-i-litauen/a/8PBxAQ",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-19T20:49+01:00",
+ "topUpdated": "2026-12-19T23:59+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -516,12 +516,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-18",
+    "d": "2026-12-19",
     "lg": "AHL",
     "g": 0,
     "a": 0,
-    "pm": 1,
-    "vs": "vinst 6–1 mot Cleveland"
+    "pm": 0,
+    "vs": "förlust 0–0 mot Cleveland"
    }
   },
   {
