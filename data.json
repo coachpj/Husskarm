@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:59:59+01:00",
+ "updated": "2026-12-19T16:27:44+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -198,6 +198,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-18-Vaněček-1023442",
+   "d": "2026-12-18",
+   "who": "Jakub Vaněček",
+   "kind": "out",
+   "title": "Vaněček inte med när Tri-City föll 1–2 mot Portland",
+   "game": "Portland Winterhawks 2–1 Tri-City Americans",
+   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2026-12-18-Joki-2701552",
    "d": "2026-12-18",
    "who": "Atte Joki",
@@ -363,6 +373,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-26T15:00:00Z",
+   "opp": "KalPa",
+   "s": "KalPa",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-28T00:00:00Z",
    "opp": "Montréal Canadiens",
@@ -400,37 +419,37 @@
  ],
  "top": [
   {
+   "t": "Stigande dödstal efter haveri nära Lampedusa",
+   "sum": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit.",
+   "url": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Generaler förvränger Putins verklighetsbild allt mer",
+   "sum": "Vladimir Putin har i åratal överdrivit de ryska framgångarna i Ukrainakriget, men i år har överdrifterna nått extrema nivåer, visar en analys som New York Times gjort av hans uttalanden.",
+   "url": "https://omni.se/generaler-forvranger-putins-verklighetsbild-allt-mer/a/z0rVKq",
+   "src": "Omni"
+  },
+  {
+   "t": "Polisen varnar personer på läckta kryptolistor",
+   "sum": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning.",
+   "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Luigi Mangione döms efter mord på vd i New York",
    "sum": "Luigi Mangione döms till över 35 års fängelse för förföljelse i samband med mordet på United Healthcares vd Brian Thompson, rapporterar amerikanska medier. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten. En separat rättegång ska senare behandla själva mordet och Mangione riskerar fortfarande livstids fängelse.",
    "url": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Upprustning i Kaliningrad oroar: ”Vet inte vad Putin kommer göra”",
-   "sum": "Spänningarna ökar i Östersjön efter rapporterna om ryska militärövningar i Kaliningrad. Om detta skriver både ETC och The Telegraph i dag.",
-   "url": "https://omni.se/upprustning-i-kaliningrad-oroar-vet-inte-vad-putin-kommer-gora/a/JnEL74",
-   "src": "Omni"
-  },
-  {
-   "t": "Nyhetsåret 2026",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Vittnen från dödszonen: ”Ryssland siktar på flyktingtransporter”",
-   "sum": "Ukraina evakuerar städer i det strategiskt viktiga fästningsbältet. Där har attackerna från ryska drönare, glidbomber och robotar mot civila ökat – och hjälptransporter är särskilt utsatta. – De attackerar för att folk inte ska ta sig ut, säger chauffören Vjatjeslav, vars flyktingbuss träffades av en drönare.",
-   "url": "https://www.svt.se/nyheter/utrikes/vittnen-fran-dodszonen-ryssland-siktar-pa-flyktingtransporter",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Kristersson: ”Det finns inga ointagliga försprång”",
-   "sum": "Statsminister Ulf Kristersson (M) säger i en längre intervju med Aftonbladet att det hade varit kontraproduktivt av honom att ”deppa ihop” när opinionsläget såg som mörkast ut för hans parti och regeringsalternativ.",
-   "url": "https://omni.se/kristersson-det-finns-inga-ointagliga-forsprang/a/ezP6aQ",
+   "t": "C-debattör tror på V-teori: ”Ville alltid gå högerut”",
+   "sum": "Ledarskribenten och C-debattören Karin Källström tror att vänsterpartister har rätt när de säger att C-ledaren Elisabeth Thand Ringqvist hela tiden har velat föra partiet tillbaka till högersidan, säger hon i en intervju med DN.",
+   "url": "https://omni.se/c-debattor-tror-pa-v-teori-ville-alltid-ga-hogerut/a/kM3BkQ",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-19T10:59+01:00",
+ "topUpdated": "2026-12-19T16:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
