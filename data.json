@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:27:44+01:00",
+ "updated": "2026-12-19T20:49:37+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -198,6 +198,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-19-Joki-2701554",
+   "d": "2026-12-19",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK vann 3–2 mot HPK",
+   "game": "HPK 2–3 HIFK",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2026-12-18-Vaněček-1023442",
    "d": "2026-12-18",
    "who": "Jakub Vaněček",
@@ -300,24 +310,6 @@
  ],
  "next": [
   {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-12-19T15:00:00Z",
-   "opp": "HPK",
-   "s": "HPK",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Wilde Larsen",
-   "club": "Linköping HC J20",
-   "t": "2026-12-19T15:00:00Z",
-   "opp": "Rögle BK J20",
-   "s": "Rögle",
-   "home": false
-  },
-  {
    "team": "dallas",
    "t": "2026-12-20T00:00:00Z",
    "opp": "Winnipeg Jets",
@@ -419,37 +411,37 @@
  ],
  "top": [
   {
-   "t": "Stigande dödstal efter haveri nära Lampedusa",
-   "sum": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit.",
-   "url": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
+   "t": "Fransk polis skingrar demonstranter i Paris",
+   "sum": "Runt 70 000 poliser och gendarmer har satts in i Frankrike för att stävja eventuellt våld i samband med väntade massprotester.",
+   "url": "https://www.svt.se/nyheter/utrikes/fransk-polis-skingrar-demonstranter-i-paris",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Generaler förvränger Putins verklighetsbild allt mer",
-   "sum": "Vladimir Putin har i åratal överdrivit de ryska framgångarna i Ukrainakriget, men i år har överdrifterna nått extrema nivåer, visar en analys som New York Times gjort av hans uttalanden.",
-   "url": "https://omni.se/generaler-forvranger-putins-verklighetsbild-allt-mer/a/z0rVKq",
+   "t": "Analyser: Efter tio år börjar Trump tappa greppet",
+   "sum": "Donald Trump har dominerat amerikansk politik i tio år, men efter det svidande nederlaget i mellanårsvalet börjar han tappa greppet på riktigt. Det skriver Dan Diamond och Cat Zakrzewski i Washington Post.",
+   "url": "https://omni.se/analyser-efter-tio-ar-borjar-trump-tappa-greppet/a/Oy3m31",
    "src": "Omni"
   },
   {
-   "t": "Polisen varnar personer på läckta kryptolistor",
-   "sum": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning.",
-   "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
+   "t": "USA:s underrättelsetjänst: Ryssland bakom explosionen i Serbien",
+   "sum": "USA:s underrättelsetjänst misstänker den ryska militära underrättelsetjänsten GRU för explosionen i en sprängämnesfabrik i Baric i Serbien förra helgen. Det uppger källor med insyn i utredningen för tidningen New York Times.",
+   "url": "https://www.svt.se/nyheter/utrikes/usas-underrattelsetjanst-ryssland-bakom-explosionen-i-serbien",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Luigi Mangione döms efter mord på vd i New York",
-   "sum": "Luigi Mangione döms till över 35 års fängelse för förföljelse i samband med mordet på United Healthcares vd Brian Thompson, rapporterar amerikanska medier. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten. En separat rättegång ska senare behandla själva mordet och Mangione riskerar fortfarande livstids fängelse.",
-   "url": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
-   "src": "SVT Nyheter"
+   "t": "Facket: Tufft kontorskrav kan bli kostsamt för företag",
+   "sum": "Närvarokrav från arbetsgivare bör utgå från vad verksamheten faktiskt behöver och från medarbetarens kompetens. Det skriver Pelle Ahlin Olofsson, sakkunnig på fackförbundet Akavia, i en debattartikel i SvD.",
+   "url": "https://omni.se/facket-tufft-kontorskrav-kan-bli-kostsamt-for-foretag/a/4EzVEV",
+   "src": "Omni"
   },
   {
-   "t": "C-debattör tror på V-teori: ”Ville alltid gå högerut”",
-   "sum": "Ledarskribenten och C-debattören Karin Källström tror att vänsterpartister har rätt när de säger att C-ledaren Elisabeth Thand Ringqvist hela tiden har velat föra partiet tillbaka till högersidan, säger hon i en intervju med DN.",
-   "url": "https://omni.se/c-debattor-tror-pa-v-teori-ville-alltid-ga-hogerut/a/kM3BkQ",
+   "t": "Kryptoprofil: Sverige är farligast i världen",
+   "sum": "Sverige är det farligaste landet i världen för ägare av kryptovaluta. Det säger Frank Schuil, vd för kryptobörsen Safello, efter den senaste rånvågen. Enligt honom beror det på den utbredda organiserade brottsligheten, internationella läckor och att det i Sverige är lätt att komma över personuppgifter.",
+   "url": "https://omni.se/kryptoprofil-sverige-ar-farligast-i-varlden/a/0v4gaG",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-19T16:27+01:00",
+ "topUpdated": "2026-12-19T20:49+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -540,7 +532,7 @@
     {
      "lg": "SHL",
      "team": "Malmö",
-     "gp": 21,
+     "gp": 22,
      "g": 7,
      "a": 2,
      "p": 9,
@@ -548,12 +540,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-17",
+    "d": "2026-12-19",
     "lg": "SHL",
     "g": 0,
     "a": 0,
     "pm": null,
-    "vs": "förlust 2–3 mot Timrå"
+    "vs": "förlust 0–4 mot Skellefteå AIK"
    },
    "c2": {
     "1109942": [
@@ -690,6 +682,12 @@
     ],
     "1110100": [
      "2026-12-17",
+     1,
+     0,
+     0
+    ],
+    "1110107": [
+     "2026-12-19",
      1,
      0,
      0
