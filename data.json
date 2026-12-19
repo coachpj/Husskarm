@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:27:41+01:00",
+ "updated": "2026-12-19T10:59:59+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,9 +7,9 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "24 GP · 16 M · 18 A · 34 P · −2",
-   "l5": "2+2=4",
-   "l5p": 4,
+   "s": "25 GP · 16 M · 19 A · 35 P · −2",
+   "l5": "2+3=5",
+   "l5p": 5,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -29,7 +29,7 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "27 GP · 12 M · 22 A · 34 P · +10",
+   "s": "28 GP · 12 M · 22 A · 34 P · +10",
    "l5": "4+1=5",
    "l5p": 5,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
@@ -40,9 +40,9 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "30 GP · 15 M · 15 A · 30 P · +4",
-   "l5": "2+4=6",
-   "l5p": 6,
+   "s": "31 GP · 16 M · 15 A · 31 P · +6",
+   "l5": "3+4=7",
+   "l5p": 7,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -51,7 +51,7 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "29 GP · 3 M · 11 A · 14 P · +9",
+   "s": "30 GP · 3 M · 11 A · 14 P · +7",
    "l5": "0+2=2",
    "l5p": 2,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
@@ -150,6 +150,16 @@
  ],
  "games": [
   {
+   "team": "texas",
+   "d": "2026-12-18",
+   "title": "Texas Stars 1–4 Chicago Wolves",
+   "res": "L",
+   "sc": [
+    "Matthew Seminoff"
+   ],
+   "note": ""
+  },
+  {
    "team": "dallas",
    "d": "2026-12-17",
    "title": "Dallas Stars 1–5 Edmonton Oilers",
@@ -184,17 +194,6 @@
     "Jason Robertson"
    ],
    "note": "J. Oettinger 19 räddningar"
-  },
-  {
-   "team": "texas",
-   "d": "2026-12-12",
-   "title": "Texas Stars 2–4 Grand Rapids Griffins",
-   "res": "L",
-   "sc": [
-    "Dylan Hryckowian (PP)",
-    "Artem Shlaine"
-   ],
-   "note": ""
   }
  ],
  "news": [
@@ -206,6 +205,46 @@
    "title": "Joki inte med när HIFK vann 5–4 mot Lukko",
    "game": "HIFK 5–4 Lukko",
    "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-18-Schmidt-1023447",
+   "d": "2026-12-18",
+   "who": "Cameron Schmidt",
+   "kind": "hl",
+   "title": "Schmidt 0+1 när Victoria vann 3–2 mot Vancouver",
+   "game": "Vancouver Giants 2–3 Victoria Royals",
+   "sum": "0 i plus/minus, 8 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-18-Gorzynski-1023443",
+   "d": "2026-12-18",
+   "who": "Brandon Gorzynski",
+   "kind": "hl",
+   "title": "Gorzynski 1+0, matchvinnare när Prince Albert vann 4–3 efter förlängning mot Swift Current",
+   "game": "Prince Albert Raiders 4–3 Swift Current Broncos",
+   "sum": "+2 i plus/minus, 2 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-18-Brown-29325",
+   "d": "2026-12-18",
+   "who": "Ryan Brown",
+   "kind": "news",
+   "title": "Brown poänglös när London föll 0–1 mot Sault Ste. Marie",
+   "game": "London Knights 0–1 Soo Greyhounds",
+   "sum": "0 i plus/minus, 0 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-18-Cherepanov-1023440",
+   "d": "2026-12-18",
+   "who": "Mikhail Cherepanov",
+   "kind": "news",
+   "title": "Cherepanov poänglös när Kamloops föll 2–3 mot Lethbridge",
+   "game": "Lethbridge Hurricanes 3–2 Kamloops Blazers",
+   "sum": "−2 i plus/minus, 1 skott.",
    "auto": true
   },
   {
@@ -250,58 +289,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Brown",
-   "club": "London Knights",
-   "t": "2026-12-19T00:00:00Z",
-   "opp": "Soo Greyhounds",
-   "s": "Sault Ste. Marie",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Gorzynski",
-   "club": "Prince Albert Raiders",
-   "t": "2026-12-19T01:00:00Z",
-   "opp": "Swift Current Broncos",
-   "s": "Swift Current",
-   "home": true
-  },
-  {
-   "team": "texas",
-   "t": "2026-12-19T01:00:00Z",
-   "opp": "Chicago Wolves",
-   "s": "Chicago",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Cherepanov",
-   "club": "Kamloops Blazers",
-   "t": "2026-12-19T02:00:00Z",
-   "opp": "Lethbridge Hurricanes",
-   "s": "Lethbridge",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-19T03:00:00Z",
-   "opp": "Vancouver Giants",
-   "s": "Vancouver",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Vaněček",
-   "club": "Tri-City Americans",
-   "t": "2026-12-19T03:00:00Z",
-   "opp": "Portland Winterhawks",
-   "s": "Portland",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -413,37 +400,37 @@
  ],
  "top": [
   {
-   "t": "Luigi Mangione döms för mord på vd i New York",
-   "sum": "Luigi Mangione döms till över 35 års fängelse efter mordet på United Healthcares vd Brian Thompson, rapporterar CNN. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten.",
+   "t": "Luigi Mangione döms efter mord på vd i New York",
+   "sum": "Luigi Mangione döms till över 35 års fängelse för förföljelse i samband med mordet på United Healthcares vd Brian Thompson, rapporterar amerikanska medier. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten. En separat rättegång ska senare behandla själva mordet och Mangione riskerar fortfarande livstids fängelse.",
    "url": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
-   "sum": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
-   "url": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
+   "t": "Upprustning i Kaliningrad oroar: ”Vet inte vad Putin kommer göra”",
+   "sum": "Spänningarna ökar i Östersjön efter rapporterna om ryska militärövningar i Kaliningrad. Om detta skriver både ETC och The Telegraph i dag.",
+   "url": "https://omni.se/upprustning-i-kaliningrad-oroar-vet-inte-vad-putin-kommer-gora/a/JnEL74",
+   "src": "Omni"
+  },
+  {
+   "t": "Nyhetsåret 2026",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
-   "sum": "Ett brev från den danska EU-kommissionären Dan Jørgensen gör att regeringen anser sig ha ”tolkningsutrymmet” att återföra delar av flaskhalsintäkterna till svenska hushåll och företag. SVT Nyheter har tagit del av brevet i sin helhet.",
-   "url": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+   "t": "Vittnen från dödszonen: ”Ryssland siktar på flyktingtransporter”",
+   "sum": "Ukraina evakuerar städer i det strategiskt viktiga fästningsbältet. Där har attackerna från ryska drönare, glidbomber och robotar mot civila ökat – och hjälptransporter är särskilt utsatta. – De attackerar för att folk inte ska ta sig ut, säger chauffören Vjatjeslav, vars flyktingbuss träffades av en drönare.",
+   "url": "https://www.svt.se/nyheter/utrikes/vittnen-fran-dodszonen-ryssland-siktar-pa-flyktingtransporter",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
-   "sum": "AI har blivit ett allt viktigare inslag i krigen i Ukraina, Gaza och Iran. Nu efterlyses tydligare regler för hur artificiell intelligens används på slagfältet.",
-   "url": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Stabil elproduktion i södra Sverige kan dröja till 2040",
-   "sum": "Det kan dröja länge innan södra Sverige har stabil energiproduktion på plats. Det säger Rikard Henriksson, sälj- och marknadschef på energibolaget Öresundskraft, till HD. Någon gång mellan 2035 och 2040 är troligt, menar han.",
-   "url": "https://omni.se/stabil-elproduktion-i-sodra-sverige-kan-droja-till-2040/a/EbwB75",
+   "t": "Kristersson: ”Det finns inga ointagliga försprång”",
+   "sum": "Statsminister Ulf Kristersson (M) säger i en längre intervju med Aftonbladet att det hade varit kontraproduktivt av honom att ”deppa ihop” när opinionsläget såg som mörkast ut för hans parti och regeringsalternativ.",
+   "url": "https://omni.se/kristersson-det-finns-inga-ointagliga-forsprang/a/ezP6aQ",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-19T01:27+01:00",
+ "topUpdated": "2026-12-19T10:59+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -453,20 +440,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 34,
+     "gp": 35,
      "g": 6,
      "a": 9,
      "p": 15,
-     "pm": 13
+     "pm": 12
     }
    ],
    "last": {
-    "d": "2026-12-17",
+    "d": "2026-12-18",
     "lg": "NHL",
-    "g": 1,
+    "g": 0,
     "a": 0,
-    "pm": 2,
-    "vs": "vinst 4–1 mot Washington"
+    "pm": -1,
+    "vs": "förlust 2–5 mot Philadelphia"
    }
   },
   {
@@ -477,7 +464,7 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 14,
+     "gp": 15,
      "g": 4,
      "a": 9,
      "p": 13,
@@ -494,12 +481,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-16",
+    "d": "2026-12-18",
     "lg": "NHL",
     "g": 0,
-    "a": 1,
-    "pm": 1,
-    "vs": "vinst 4–2 mot Vancouver"
+    "a": 0,
+    "pm": 0,
+    "vs": "förlust 2–3 mot Minnesota"
    }
   },
   {
@@ -510,11 +497,11 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 22,
+     "gp": 23,
      "g": 4,
      "a": 1,
      "p": 5,
-     "pm": -4
+     "pm": -3
     }
    ],
    "last": {
@@ -522,8 +509,8 @@
     "lg": "AHL",
     "g": 0,
     "a": 0,
-    "pm": 0,
-    "vs": "vinst 2–0 mot Cleveland"
+    "pm": 1,
+    "vs": "vinst 6–1 mot Cleveland"
    }
   },
   {
