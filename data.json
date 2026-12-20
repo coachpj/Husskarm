@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:59:51+01:00",
+ "updated": "2026-12-20T11:06:09+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,9 +29,9 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "28 GP · 12 M · 22 A · 34 P · +10",
-   "l5": "2+1=3",
-   "l5p": 3,
+   "s": "29 GP · 12 M · 23 A · 35 P · +10",
+   "l5": "2+2=4",
+   "l5p": 4,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -150,6 +150,27 @@
  ],
  "games": [
   {
+   "team": "dallas",
+   "d": "2026-12-19",
+   "title": "Dallas Stars 2–4 Winnipeg Jets",
+   "res": "L",
+   "sc": [
+    "Wyatt Johnston 2 (PP)"
+   ],
+   "note": "J. Oettinger 24 räddningar"
+  },
+  {
+   "team": "texas",
+   "d": "2026-12-19",
+   "title": "Texas Stars 2–3 Chicago Wolves",
+   "res": "L",
+   "sc": [
+    "Ben Gleason",
+    "Cameron Hughes"
+   ],
+   "note": ""
+  },
+  {
    "team": "texas",
    "d": "2026-12-18",
    "title": "Texas Stars 1–4 Chicago Wolves",
@@ -168,32 +189,6 @@
     "Jason Robertson"
    ],
    "note": "C. DeSmith 22 räddningar"
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-15",
-   "title": "Dallas Stars 1–3 Washington Capitals",
-   "res": "L",
-   "sc": [
-    "Mikko Rantanen (PP)"
-   ],
-   "note": "J. Oettinger 19 räddningar"
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-12",
-   "title": "Dallas Stars 8–4 St. Louis Blues",
-   "res": "W",
-   "sc": [
-    "Justin Hryckowian",
-    "Tyler Myers",
-    "Esa Lindell",
-    "Wyatt Johnston 2 (PP)",
-    "Arttu Hyry",
-    "Mikko Rantanen",
-    "Jason Robertson"
-   ],
-   "note": "J. Oettinger 19 räddningar"
   }
  ],
  "news": [
@@ -205,6 +200,16 @@
    "title": "Joki inte med när HIFK vann 3–2 mot HPK",
    "game": "HPK 2–3 HIFK",
    "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-19-Brown-29335",
+   "d": "2026-12-19",
+   "who": "Ryan Brown",
+   "kind": "hl",
+   "title": "Brown 0+1 när London föll 1–3 mot Windsor",
+   "game": "Windsor Spitfires 3–1 London Knights",
+   "sum": "0 i plus/minus, 2 skott.",
    "auto": true
   },
   {
@@ -310,38 +315,6 @@
  ],
  "next": [
   {
-   "team": "dallas",
-   "t": "2026-12-20T00:00:00Z",
-   "opp": "Winnipeg Jets",
-   "s": "Winnipeg",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Brown",
-   "club": "London Knights",
-   "t": "2026-12-20T00:05:00Z",
-   "opp": "Windsor Spitfires",
-   "s": "Windsor",
-   "home": false
-  },
-  {
-   "team": "texas",
-   "t": "2026-12-20T01:00:00Z",
-   "opp": "Chicago Wolves",
-   "s": "Chicago",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Vaněček",
-   "club": "Tri-City Americans",
-   "t": "2026-12-20T02:05:00Z",
-   "opp": "Spokane Chiefs",
-   "s": "Spokane",
-   "home": false
-  },
-  {
    "team": "prospect",
    "who": "Wilde Larsen",
    "club": "Linköping HC J20",
@@ -407,41 +380,55 @@
    "opp": "New York Rangers",
    "s": "New York",
    "home": true
+  },
+  {
+   "team": "dallas",
+   "t": "2027-01-03T01:00:00Z",
+   "opp": "Chicago Blackhawks",
+   "s": "Chicago",
+   "home": true
+  },
+  {
+   "team": "texas",
+   "t": "2027-01-03T01:00:00Z",
+   "opp": "Rockford IceHogs",
+   "s": "Rockford",
+   "home": true
   }
  ],
  "top": [
   {
-   "t": "Åtta döda i israeliska attacker i Gaza",
-   "sum": "Åtta personer dödades i israeliska attacker i Gaza på lördagen, däribland en kvinna och en tonårig flicka.",
-   "url": "https://www.svt.se/nyheter/utrikes/atta-doda-i-israeliska-attacker-i-gaza",
+   "t": "Efter låsningen – FN väntas tillsätta tillfällig efterträdare",
+   "sum": "Vid årsskiftet lämnar FN:s generalsekreterare António Guterres – men ännu finns ingen efterträdare. Nu kommer sannolikt organisationen att utse diplomaten Catherine Pollard från Guyana till övergångsgeneralsekreterare, enligt mediekällor.",
+   "url": "https://www.svt.se/nyheter/utrikes/efter-lasningen-fn-vantas-tillsatta-tillfallig-eftertradare",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Slå ut hissar och bankomater i Moskva",
-   "sum": "Europa måste sätta hårt mot hårt som svar på Rysslands hybridkrigföring. Det säger Carlo Masala, professor i internationell politik vid den tyska försvarsmaktens universitet i München, till DN.",
-   "url": "https://omni.se/expert-sla-ut-hissar-och-bankomater-i-moskva/a/bkze4d",
+   "t": "Analys: Det straffar sig att slarva bort Rosenbad",
+   "sum": "Det är uppenbart att väljarna straffar Magdalena Andersson för att hon slarvade bort nycklarna till Rosenbad. Det skriver Aftonbladets Oisín Cantwell i en analys efter att tidningen han arbetar för och Demoskops senaste mätning visar att väljarnas förtroende för S-ledaren rasat till 27 procent.",
+   "url": "https://omni.se/analys-det-straffar-sig-att-slarva-bort-rosenbad/a/Lo1m74",
    "src": "Omni"
+  },
+  {
+   "t": "Mätningar av virus i avloppsvattnet stoppas",
+   "sum": "Vid årsskiftet slutar forskare mäta virusnivån i avloppsvatten, något som infördes under covid 19-pandemin.",
+   "url": "https://www.svt.se/nyheter/inrikes/matningar-av-virus-i-avloppsvattnet-stoppas",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+   "sum": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
+   "url": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt”",
-   "sum": "Tusentals har tagit sig ut på gatorna i Israels huvudstad för att demonstrera mot den nya regeringen. Flera poliser har skadats. – Jag är stolt över er, säger tidigare premiärminister Benjamin Netanyahu till folkmassan.",
+   "sum": "Tusentals har tagit sig ut på gatorna i Israels huvudstad för att demonstrera mot den nya regeringen under lördagskvällen. Flera poliser har skadats. – Jag är stolt över er, säger tidigare premiärminister Benjamin Netanyahu till folkmassan.",
    "url": "https://www.svt.se/nyheter/utrikes/tusentals-demonstrerar-i-tel-aviv-netanyahu-stolt",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Rumänien: Ryssland angrep fartyg på Natos vatten",
-   "sum": "Ryssland ligger bakom fredagens tre drönarattacker mot fraktfartyg på rumänskt vatten. Det säger Natolandets president Nicusor Dan enligt BBC.",
-   "url": "https://omni.se/rumanien-ryssland-angrep-fartyg-pa-natos-vatten/a/ezP6jQ",
-   "src": "Omni"
-  },
-  {
-   "t": "Ciggballonger krockade med Ryanair-plan i Litauen",
-   "sum": "Två luftballonger med smuggelcigaretter svävade tidigt på lördagsmorgonen in och krockade med ett Ryanair-plan på flygplatsen i Kaunas i Litauen, skriver Kyiv Post. Säkerhetspersonal har inspekterat ballongerna och konstaterat att de bar på 3 000 cigarettpaket.",
-   "url": "https://omni.se/ciggballonger-krockade-med-ryanair-plan-i-litauen/a/8PBxAQ",
-   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-19T23:59+01:00",
+ "topUpdated": "2026-12-20T11:06+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -508,11 +495,11 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 23,
+     "gp": 24,
      "g": 4,
      "a": 1,
      "p": 5,
-     "pm": -3
+     "pm": -4
     }
    ],
    "last": {
@@ -520,8 +507,8 @@
     "lg": "AHL",
     "g": 0,
     "a": 0,
-    "pm": 0,
-    "vs": "förlust 0–0 mot Cleveland"
+    "pm": -1,
+    "vs": "förlust 2–3 mot Cleveland"
    }
   },
   {
