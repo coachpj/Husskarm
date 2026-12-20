@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:06:09+01:00",
+ "updated": "2026-12-20T16:41:09+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -135,16 +135,16 @@
    "team": "Linköping HC J20",
    "lg": "U20 Nationell",
    "dr": "2026 R6 #187",
-   "s": "17 GP · 8-9 · 3.02 GAA · .883",
+   "s": "18 GP · 8-10 · 3.24 GAA · .877",
    "l5": "",
    "l5p": -1,
    "note": "Dansk målvakt som flyttade från Frederikshavn till Linköping i somras.",
    "raw": {
-    "gpi": 17,
-    "svs": 384,
-    "ga": 51,
+    "gpi": 18,
+    "svs": 415,
+    "ga": 58,
     "w": 8,
-    "l": 9
+    "l": 10
    }
   }
  ],
@@ -192,6 +192,26 @@
   }
  ],
  "news": [
+  {
+   "id": "2026-12-20-Wilde Larsen-IFMalmRedh",
+   "d": "2026-12-20",
+   "who": "Anton Emil Wilde Larsen",
+   "kind": "news",
+   "title": "Wilde Larsen stod när Linköping föll 5–8 mot Malmö Redhawks",
+   "game": "IF Malmö Redhawks 8–5 Linköping HC",
+   "sum": "31 räddningar, 7 insläppta mål.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-19-Vaněček-1023452",
+   "d": "2026-12-19",
+   "who": "Jakub Vaněček",
+   "kind": "out",
+   "title": "Vaněček inte med när Tri-City föll 4–7 mot Spokane",
+   "game": "Spokane Chiefs 7–4 Tri-City Americans",
+   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
+   "auto": true
+  },
   {
    "id": "2026-12-19-Joki-2701554",
    "d": "2026-12-19",
@@ -314,15 +334,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Wilde Larsen",
-   "club": "Linköping HC J20",
-   "t": "2026-12-20T11:00:00Z",
-   "opp": "IF Malmö Redhawks J20",
-   "s": "Malmö Redhawks",
-   "home": false
-  },
   {
    "team": "dallas",
    "t": "2026-12-20T22:00:00Z",
