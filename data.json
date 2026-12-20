@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:01:03+01:00",
+ "updated": "2026-12-21T00:30:14+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -367,6 +367,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2026-12-27T22:00:00Z",
+   "opp": "Saskatoon Blades",
+   "s": "Saskatoon",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-28T00:00:00Z",
    "opp": "Montréal Canadiens",
@@ -414,21 +423,16 @@
    "opp": "Rockford IceHogs",
    "s": "Rockford",
    "home": true
+  },
+  {
+   "team": "texas",
+   "t": "2027-01-03T23:00:00Z",
+   "opp": "Rockford IceHogs",
+   "s": "Rockford",
+   "home": true
   }
  ],
  "top": [
-  {
-   "t": "Oro i Iran efter upprepade attacker: ”Vi blir rädda”",
-   "sum": "Rädslan för ett nytt krigsutbrott präglar vardagen på den iranska ön Qeshm i Hormuzsundet. Efter flera attacker under kriget mellan USA och Iran lever invånarna med en ständig oro för att konflikten ska trappas upp. Samtidigt hoppas många på fred.",
-   "url": "https://www.svt.se/nyheter/utrikes/oro-i-iran-efter-upprepade-attacker-vi-blir-radda",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Ung person skadad efter explosion i Norrtälje",
-   "sum": "En ung person har skadats allvarligt efter en explosion på Väddö i Norrtälje, skriver polisen på sin hemsida.",
-   "url": "https://omni.se/en-skadad-efter-explosion-i-norrtalje/a/GPQn2J",
-   "src": "Omni"
-  },
   {
    "t": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
    "sum": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
@@ -436,19 +440,31 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Kampanjmannen: Låt det göra lite ont i deras vardag",
-   "sum": "Kampanjen för sänkt elskatt har lett till att svenska politiker tagit emot omkring 28 000 mejl, skriver Aftonbladet. 35-årige Jonathan Olsson, som står bakom initiativet, säger att elräkningarna skapar hål i svenskarnas plånböcker.",
-   "url": "https://omni.se/kampanjmannen-lat-det-gora-lite-ont-i-deras-vardag/a/M51pXJ",
+   "t": "Mellanösternexpert: Risk att Israel slits itu",
+   "sum": "Extremhögerns våldsamma protester mot den nya regeringen i Israel kan eskalera, och i värsta fall leda till politiskt våld och terrorattacker. Det säger Mellanösternexperten Anders Persson till TV4 Nyheterna.",
+   "url": "https://omni.se/mellanosternexpert-risk-att-israel-slits-itu/a/EbwLqa",
    "src": "Omni"
   },
   {
-   "t": "V: Måste gå att laga mat utan att man blir ruinerad",
-   "sum": "I sitt jultal i Örebro upprepar partiledaren Nooshi Dadgostar Vänsterpartiets krav på ett förstatligande av elnäten. V vill att det hon kallar ”Sverigepriser” ska nås bland annat genom statlig kontroll.",
-   "url": "https://omni.se/v-maste-ga-att-laga-mat-utan-att-man-blir-ruinerad/a/nLwOL5",
+   "t": "Oro i Iran efter upprepade attacker: ”Vi blir rädda”",
+   "sum": "Rädslan för ett nytt krigsutbrott präglar vardagen på den iranska ön Qeshm i Hormuzsundet. Efter flera attacker under kriget mellan USA och Iran lever invånarna med en ständig oro för att konflikten ska trappas upp. Samtidigt hoppas många på fred.",
+   "url": "https://www.svt.se/nyheter/utrikes/oro-i-iran-efter-upprepade-attacker-vi-blir-radda",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "”Pappa finns kvar här”  – dödade musikerns son fortsätter att spela på operan",
+   "sum": "Andrij Melnyk sitter på sin pappas plats i orkesterdiket på Ukrainas nationalopera. Båda är kontrabasister och hade skilda repetitioner dagen då operan attackerades. Andrij gick hem. Sedan fick han ett samtal från sin syster.",
+   "url": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Skjutning i Upplands-Bro – polisen söker gärningsmän",
+   "sum": "Skott har avlossats genom en fönsterruta till en bostad i Upplands-Bro norr om Stockholm, skriver polisen på sin hemsida. Ingen person har skadats och polisen har inte lyckats gripa någon gärningsman.",
+   "url": "https://omni.se/skjutning-i-upplands-bro-polisen-soker-garningsman/a/Vx1en6",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-20T21:01+01:00",
+ "topUpdated": "2026-12-21T00:30+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
