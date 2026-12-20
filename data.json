@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:41:09+01:00",
+ "updated": "2026-12-20T21:01:03+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -358,6 +358,15 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-27T17:00:00Z",
+   "opp": "Mora IK",
+   "s": "Mora",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-28T00:00:00Z",
    "opp": "Montréal Canadiens",
@@ -409,22 +418,16 @@
  ],
  "top": [
   {
-   "t": "Efter låsningen – FN väntas tillsätta tillfällig efterträdare",
-   "sum": "Vid årsskiftet lämnar FN:s generalsekreterare António Guterres – men ännu finns ingen efterträdare. Nu kommer sannolikt organisationen att utse diplomaten Catherine Pollard från Guyana till övergångsgeneralsekreterare, enligt mediekällor.",
-   "url": "https://www.svt.se/nyheter/utrikes/efter-lasningen-fn-vantas-tillsatta-tillfallig-eftertradare",
+   "t": "Oro i Iran efter upprepade attacker: ”Vi blir rädda”",
+   "sum": "Rädslan för ett nytt krigsutbrott präglar vardagen på den iranska ön Qeshm i Hormuzsundet. Efter flera attacker under kriget mellan USA och Iran lever invånarna med en ständig oro för att konflikten ska trappas upp. Samtidigt hoppas många på fred.",
+   "url": "https://www.svt.se/nyheter/utrikes/oro-i-iran-efter-upprepade-attacker-vi-blir-radda",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analys: Det straffar sig att slarva bort Rosenbad",
-   "sum": "Det är uppenbart att väljarna straffar Magdalena Andersson för att hon slarvade bort nycklarna till Rosenbad. Det skriver Aftonbladets Oisín Cantwell i en analys efter att tidningen han arbetar för och Demoskops senaste mätning visar att väljarnas förtroende för S-ledaren rasat till 27 procent.",
-   "url": "https://omni.se/analys-det-straffar-sig-att-slarva-bort-rosenbad/a/Lo1m74",
+   "t": "Ung person skadad efter explosion i Norrtälje",
+   "sum": "En ung person har skadats allvarligt efter en explosion på Väddö i Norrtälje, skriver polisen på sin hemsida.",
+   "url": "https://omni.se/en-skadad-efter-explosion-i-norrtalje/a/GPQn2J",
    "src": "Omni"
-  },
-  {
-   "t": "Mätningar av virus i avloppsvattnet stoppas",
-   "sum": "Vid årsskiftet slutar forskare mäta virusnivån i avloppsvatten, något som infördes under covid 19-pandemin.",
-   "url": "https://www.svt.se/nyheter/inrikes/matningar-av-virus-i-avloppsvattnet-stoppas",
-   "src": "SVT Nyheter"
   },
   {
    "t": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
@@ -433,13 +436,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt”",
-   "sum": "Tusentals har tagit sig ut på gatorna i Israels huvudstad för att demonstrera mot den nya regeringen under lördagskvällen. Flera poliser har skadats. – Jag är stolt över er, säger tidigare premiärminister Benjamin Netanyahu till folkmassan.",
-   "url": "https://www.svt.se/nyheter/utrikes/tusentals-demonstrerar-i-tel-aviv-netanyahu-stolt",
-   "src": "SVT Nyheter"
+   "t": "Kampanjmannen: Låt det göra lite ont i deras vardag",
+   "sum": "Kampanjen för sänkt elskatt har lett till att svenska politiker tagit emot omkring 28 000 mejl, skriver Aftonbladet. 35-årige Jonathan Olsson, som står bakom initiativet, säger att elräkningarna skapar hål i svenskarnas plånböcker.",
+   "url": "https://omni.se/kampanjmannen-lat-det-gora-lite-ont-i-deras-vardag/a/M51pXJ",
+   "src": "Omni"
+  },
+  {
+   "t": "V: Måste gå att laga mat utan att man blir ruinerad",
+   "sum": "I sitt jultal i Örebro upprepar partiledaren Nooshi Dadgostar Vänsterpartiets krav på ett förstatligande av elnäten. V vill att det hon kallar ”Sverigepriser” ska nås bland annat genom statlig kontroll.",
+   "url": "https://omni.se/v-maste-ga-att-laga-mat-utan-att-man-blir-ruinerad/a/nLwOL5",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-20T11:06+01:00",
+ "topUpdated": "2026-12-20T21:01+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
