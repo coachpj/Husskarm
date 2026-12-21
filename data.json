@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:30:14+01:00",
+ "updated": "2026-12-21T12:45:32+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -151,6 +151,19 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-20",
+   "title": "Dallas Stars 5–3 Winnipeg Jets",
+   "res": "W",
+   "sc": [
+    "Jamie Benn 2 (PP)",
+    "Sam Steel",
+    "Colin Blackwell",
+    "Wyatt Johnston (EN)"
+   ],
+   "note": "C. DeSmith 23 räddningar"
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-19",
    "title": "Dallas Stars 2–4 Winnipeg Jets",
    "res": "L",
@@ -179,16 +192,6 @@
     "Matthew Seminoff"
    ],
    "note": ""
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-17",
-   "title": "Dallas Stars 1–5 Edmonton Oilers",
-   "res": "L",
-   "sc": [
-    "Jason Robertson"
-   ],
-   "note": "C. DeSmith 22 räddningar"
   }
  ],
  "news": [
@@ -301,46 +304,9 @@
    "game": "Victoria Royals 8–4 Vancouver Giants",
    "sum": "+1 i plus/minus, 3 skott, 2 utvisningsminuter.",
    "auto": true
-  },
-  {
-   "id": "2026-12-16-Joki-2701544",
-   "d": "2026-12-16",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK föll 3–4 mot Pelicans",
-   "game": "HIFK 3–4 Pelicans",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-16-Gorzynski-1023431",
-   "d": "2026-12-16",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 0+3 när Prince Albert vann 4–3 efter förlängning mot Brandon",
-   "game": "Brandon Wheat Kings 3–4 Prince Albert Raiders",
-   "sum": "−1 i plus/minus, 3 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-16-Cherepanov-1023434",
-   "d": "2026-12-16",
-   "who": "Mikhail Cherepanov",
-   "kind": "news",
-   "title": "Cherepanov poänglös när Kamloops föll 3–7 mot Medicine Hat",
-   "game": "Medicine Hat Tigers 7–3 Kamloops Blazers",
-   "sum": "0 i plus/minus, 3 skott, 6 utvisningsminuter.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-20T22:00:00Z",
-   "opp": "Winnipeg Jets",
-   "s": "Winnipeg",
-   "home": false
-  },
   {
    "team": "dallas",
    "t": "2026-12-23T01:00:00Z",
@@ -376,11 +342,38 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Vaněček",
+   "club": "Tri-City Americans",
+   "t": "2026-12-28T00:00:00Z",
+   "opp": "Portland Winterhawks",
+   "s": "Portland",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Cherepanov",
+   "club": "Kamloops Blazers",
+   "t": "2026-12-28T00:00:00Z",
+   "opp": "Vancouver Giants",
+   "s": "Vancouver",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-28T00:00:00Z",
    "opp": "Montréal Canadiens",
    "s": "Montréal",
    "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Schmidt",
+   "club": "Victoria Royals",
+   "t": "2026-12-28T00:05:00Z",
+   "opp": "Prince George Cougars",
+   "s": "Prince George",
+   "home": true
   },
   {
    "team": "dallas",
@@ -434,37 +427,37 @@
  ],
  "top": [
   {
-   "t": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-   "sum": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
-   "url": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+   "t": "Åkesson: Därför svängde SD om kravet på ministerposter",
+   "sum": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
+   "url": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Mellanösternexpert: Risk att Israel slits itu",
-   "sum": "Extremhögerns våldsamma protester mot den nya regeringen i Israel kan eskalera, och i värsta fall leda till politiskt våld och terrorattacker. Det säger Mellanösternexperten Anders Persson till TV4 Nyheterna.",
-   "url": "https://omni.se/mellanosternexpert-risk-att-israel-slits-itu/a/EbwLqa",
+   "t": "Statsministern: Pågår intensivt arbete med elstödet",
+   "sum": "Statsminister Ulf Kristersson (M) säger till Aftonbladet att regeringen tar de höga elpriserna på ”mycket stort allvar” och att det pågår ett intensivt arbete.",
+   "url": "https://omni.se/kristersson-pagar-intensivt-arbete-med-elstodet/a/vkObLw",
    "src": "Omni"
   },
   {
-   "t": "Oro i Iran efter upprepade attacker: ”Vi blir rädda”",
-   "sum": "Rädslan för ett nytt krigsutbrott präglar vardagen på den iranska ön Qeshm i Hormuzsundet. Efter flera attacker under kriget mellan USA och Iran lever invånarna med en ständig oro för att konflikten ska trappas upp. Samtidigt hoppas många på fred.",
-   "url": "https://www.svt.se/nyheter/utrikes/oro-i-iran-efter-upprepade-attacker-vi-blir-radda",
+   "t": "Kampanjmannen: Låt det göra lite ont i deras vardag",
+   "sum": "Kampanjen för sänkt elskatt har lett till att svenska politiker tagit emot omkring 28 000 mejl, skriver Aftonbladet. 35-årige Jonathan Olsson, som står bakom initiativet, säger att elräkningarna skapar hål i svenskarnas plånböcker.",
+   "url": "https://omni.se/kampanjmannen-lat-det-gora-lite-ont-i-deras-vardag/a/M51pXJ",
+   "src": "Omni"
+  },
+  {
+   "t": "Dödliga översvämningar drabbar Ecuador",
+   "sum": "Kraftigt regn har orsakat översvämningar i Ecuador och flera personer har dött. Särskilt drabbad är kuststaden San Vicente.",
+   "url": "https://www.svt.se/nyheter/utrikes/dodliga-oversvamningar-drabbar-ecuador",
    "src": "SVT Nyheter"
   },
   {
-   "t": "”Pappa finns kvar här”  – dödade musikerns son fortsätter att spela på operan",
-   "sum": "Andrij Melnyk sitter på sin pappas plats i orkesterdiket på Ukrainas nationalopera. Båda är kontrabasister och hade skilda repetitioner dagen då operan attackerades. Andrij gick hem. Sedan fick han ett samtal från sin syster.",
-   "url": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Skjutning i Upplands-Bro – polisen söker gärningsmän",
-   "sum": "Skott har avlossats genom en fönsterruta till en bostad i Upplands-Bro norr om Stockholm, skriver polisen på sin hemsida. Ingen person har skadats och polisen har inte lyckats gripa någon gärningsman.",
-   "url": "https://omni.se/skjutning-i-upplands-bro-polisen-soker-garningsman/a/Vx1en6",
+   "t": "Elkriser kan mildras – så blockeras ”batteri”-tankar av skatt",
+   "sum": "Det kan finnas ett sätt att lindra elkrisvintrarnas prisrusningar som inte behöver dröja till 2035. Det kräver varken statligt ägande eller stora subventioner och politikerna behöver endast slopa en skatt.",
+   "url": "https://omni.se/elkriser-kan-mildras-sa-blockeras-batteri-tankar-av-skatt/a/Lon28J",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-21T00:30+01:00",
+ "topUpdated": "2026-12-21T12:45+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -474,7 +467,7 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 35,
+     "gp": 36,
      "g": 6,
      "a": 9,
      "p": 15,
@@ -482,12 +475,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-18",
+    "d": "2026-12-20",
     "lg": "NHL",
     "g": 0,
     "a": 0,
-    "pm": -1,
-    "vs": "förlust 2–5 mot Philadelphia"
+    "pm": 0,
+    "vs": "vinst 4–1 mot Tampa Bay"
    }
   },
   {
@@ -498,7 +491,7 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 15,
+     "gp": 16,
      "g": 4,
      "a": 9,
      "p": 13,
@@ -515,12 +508,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-18",
+    "d": "2026-12-20",
     "lg": "NHL",
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 2–3 mot Minnesota"
+    "vs": "förlust 2–3 mot Edmonton"
    }
   },
   {
