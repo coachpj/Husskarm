@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:45:32+01:00",
+ "updated": "2026-12-21T22:02:24+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -376,6 +376,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2026-12-28T16:30:00Z",
+   "opp": "JYP",
+   "s": "JYP",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2026-12-30T00:00:00Z",
    "opp": "Ottawa Senators",
@@ -427,37 +436,37 @@
  ],
  "top": [
   {
-   "t": "Åkesson: Därför svängde SD om kravet på ministerposter",
-   "sum": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
-   "url": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
+   "t": "Årets mörkaste dag – nu blir det ljusare",
+   "sum": "På måndagskvällen inträffar vintersolståndet. Nu går vi mot ljusare tider.",
+   "url": "https://www.svt.se/nyheter/inrikes/arets-morkaste-dag-nu-blir-det-ljusare",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Statsministern: Pågår intensivt arbete med elstödet",
-   "sum": "Statsminister Ulf Kristersson (M) säger till Aftonbladet att regeringen tar de höga elpriserna på ”mycket stort allvar” och att det pågår ett intensivt arbete.",
-   "url": "https://omni.se/kristersson-pagar-intensivt-arbete-med-elstodet/a/vkObLw",
+   "t": "Zelenskyj säger ja till nya operationer på rysk mark",
+   "sum": "Ukraina ska genomföra nya operationer mot mål på ryskt territorium. Det meddelar presidenten Volodymyr Zelenskyj under måndagskvällen.",
+   "url": "https://omni.se/zelenskyj-sager-ja-till-nya-operationer-pa-rysk-mark/a/Lo1d9Q",
    "src": "Omni"
   },
   {
-   "t": "Kampanjmannen: Låt det göra lite ont i deras vardag",
-   "sum": "Kampanjen för sänkt elskatt har lett till att svenska politiker tagit emot omkring 28 000 mejl, skriver Aftonbladet. 35-årige Jonathan Olsson, som står bakom initiativet, säger att elräkningarna skapar hål i svenskarnas plånböcker.",
-   "url": "https://omni.se/kampanjmannen-lat-det-gora-lite-ont-i-deras-vardag/a/M51pXJ",
-   "src": "Omni"
-  },
-  {
-   "t": "Dödliga översvämningar drabbar Ecuador",
-   "sum": "Kraftigt regn har orsakat översvämningar i Ecuador och flera personer har dött. Särskilt drabbad är kuststaden San Vicente.",
-   "url": "https://www.svt.se/nyheter/utrikes/dodliga-oversvamningar-drabbar-ecuador",
+   "t": "Tidigare premiärminister eftersöks för hamnexplosion",
+   "sum": "En arresteringsorder har utfärdats mot den före detta premiärministern Hassan Diab för kopplingar till en förödande explosion i Beiruts hamn år 2020, uppger källor för flera medier. En tidigare arméchef har gripits.",
+   "url": "https://www.svt.se/nyheter/utrikes/tidigare-premiarminister-eftersoks-for-hamnexplosion",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Elkriser kan mildras – så blockeras ”batteri”-tankar av skatt",
-   "sum": "Det kan finnas ett sätt att lindra elkrisvintrarnas prisrusningar som inte behöver dröja till 2035. Det kräver varken statligt ägande eller stora subventioner och politikerna behöver endast slopa en skatt.",
-   "url": "https://omni.se/elkriser-kan-mildras-sa-blockeras-batteri-tankar-av-skatt/a/Lon28J",
+   "t": "Svensk ex-soldat har stridit för Ryssland i kriget",
+   "sum": "En tidigare svensk soldat har stridit på den ryska sidan i Ukrainakriget, rapporterar Expressen.",
+   "url": "https://omni.se/svensk-ex-soldat-har-stridit-for-ryssland-i-kriget/a/aGWkG4",
    "src": "Omni"
+  },
+  {
+   "t": "Analys: ”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
+   "sum": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
+   "url": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-21T12:45+01:00",
+ "topUpdated": "2026-12-21T22:02+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
