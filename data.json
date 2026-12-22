@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:16:51+01:00",
+ "updated": "2026-12-23T00:52:17+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -393,6 +393,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Kuhta",
+   "club": "UMass",
+   "t": "2026-12-29T21:00:00Z",
+   "opp": "Arizona State",
+   "s": "Arizona State",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-30T00:00:00Z",
    "opp": "Ottawa Senators",
@@ -451,37 +460,37 @@
  ],
  "top": [
   {
-   "t": "Svenska Emma dokumenterar våldet på Västbanken",
-   "sum": "Skottlossningar, hot och belägrade familjer. På Västbanken träffar Emma Edström palestinier som utsatts för det israeliska bosättarvåldet – och beskriver en situation som är värre än hon hade föreställt sig.",
-   "url": "https://www.svt.se/nyheter/utrikes/svenska-emma-dokumenterar-valdet-pa-vastbanken",
+   "t": "30-tal arbetare fast i gruva",
+   "sum": "35 gruvarbetare har fastnat i en boliviansk guldgruva norr om huvudstaden La Paz.",
+   "url": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
    "src": "SVT Nyheter"
   },
   {
-   "t": "C: Det skulle varit det bästa undercoverjobbet någonsin",
-   "sum": "Kulturminister Niels Paarup-Petersen tillbakavisar alla påståenden om att Centerpartiet hela tiden planerade att ansluta sig till högersidan, säger han till Dagens Nyheter.",
-   "url": "https://omni.se/c-det-skulle-varit-det-basta-undercoverjobbet-nagonsin/a/Qrx2JJ",
+   "t": "Kushners utspel om Ukraina viftas bort av europeiska källor: ”Bara frustration”",
+   "sum": "Jared Kushners utspel om att USA kräver ett nytt avtal mellan Europa och Ryssland om en ny säkerhetsordning viftas bort av europeiska källor som Politico pratat med.",
+   "url": "https://omni.se/kushners-utspel-mot-ukraina-viftas-bort-av-europeiska-kallor-bara-frustration/a/R1y285",
    "src": "Omni"
   },
   {
-   "t": "Kraftig ökning av antalet anmälningar om dataintrång",
-   "sum": "Antalet anmälningar till Integritetsskyddsmyndigheten (IMY) om läckta personuppgifter till följd av dataintrång har eskalerat under vintern. Bara hittills i december har det inkommit mer än dubbelt så många anmälningar som under hela november.",
-   "url": "https://www.svt.se/nyheter/inrikes/kraftig-okning-av-antalet-anmalningar-om-dataintrang",
+   "t": "Tiotusentals journalister drabbade av cyberattack",
+   "sum": "Personuppgifter för Frankrikes 35 000 registrerade journalister har läckt i en hackerattack mot den statliga kommission som utfärdar presskort i landet.",
+   "url": "https://www.svt.se/nyheter/utrikes/tiotusentals-journalister-drabbade-av-cyberattack",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Jultrafiken tilltar: ”Sätt på en podd och koppla av”",
-   "sum": "Jultrafiken drog i gång på allvar under tisdagseftermiddagen, uppger Trafikverket för TV4 Nyheterna. Pressekreteraren Daniel Mossberg säger att det främst handlar om storstäderna men att det också lär bli mycket trafik ”på hela vägnätet”.",
-   "url": "https://omni.se/jultrafiken-tilltar-satt-pa-en-podd-och-koppla-av/a/9BELzp",
+   "t": "Ukraina pausar arbetet med ryska tillgångar: ”Svårt”",
+   "sum": "Ukraina pausar arbetet med att få tillgång till frysta ryska tillgångar, uppger Vsevolod Tjentsov, ansvarig för EU-frågor i den ukrainska regeringen, för Bloomberg.",
+   "url": "https://omni.se/ukraina-pausar-arbetet-med-ryska-tillgangar-svart/a/Ebwk8l",
    "src": "Omni"
   },
   {
-   "t": "”Tomterally” på börsen – men småspararen bör se upp",
-   "sum": "”Tomterally” är en teori om att börsen stiger vid jul och nyår. Men stämmer det? Ja, sett till historiken – men det kan ändå vara en dålig idé för småspararen.",
-   "url": "https://www.svt.se/nyheter/ekonomi/tomterally-pa-borsen-men-smaspararen-bor-se-upp",
+   "t": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
+   "sum": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
+   "url": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-22T20:16+01:00",
+ "topUpdated": "2026-12-23T00:52+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
