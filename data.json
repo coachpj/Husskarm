@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:02:24+01:00",
+ "updated": "2026-12-22T03:39:57+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -294,16 +294,6 @@
    "game": "Lethbridge Hurricanes 3–2 Kamloops Blazers",
    "sum": "−2 i plus/minus, 1 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-17-Schmidt-1023437",
-   "d": "2026-12-17",
-   "who": "Cameron Schmidt",
-   "kind": "news",
-   "title": "Schmidt poänglös när Victoria vann 8–4 mot Vancouver",
-   "game": "Victoria Royals 8–4 Vancouver Giants",
-   "sum": "+1 i plus/minus, 3 skott, 2 utvisningsminuter.",
-   "auto": true
   }
  ],
  "next": [
@@ -432,41 +422,48 @@
    "opp": "Rockford IceHogs",
    "s": "Rockford",
    "home": true
+  },
+  {
+   "team": "dallas",
+   "t": "2027-01-05T01:00:00Z",
+   "opp": "Detroit Red Wings",
+   "s": "Detroit",
+   "home": true
   }
  ],
  "top": [
   {
-   "t": "Årets mörkaste dag – nu blir det ljusare",
-   "sum": "På måndagskvällen inträffar vintersolståndet. Nu går vi mot ljusare tider.",
-   "url": "https://www.svt.se/nyheter/inrikes/arets-morkaste-dag-nu-blir-det-ljusare",
+   "t": "S-profilen döms för förtal",
+   "sum": "S-debattören Daniel Suhonen, chef för tankesmedjan Katalys, döms för förtal av SD:s topptjänsteman Gustav Gellerbrants sambo, rapporterar Sveriges Radio Ekot.",
+   "url": "https://www.svt.se/nyheter/inrikes/s-profilen-doms-for-fortal",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Zelenskyj säger ja till nya operationer på rysk mark",
-   "sum": "Ukraina ska genomföra nya operationer mot mål på ryskt territorium. Det meddelar presidenten Volodymyr Zelenskyj under måndagskvällen.",
-   "url": "https://omni.se/zelenskyj-sager-ja-till-nya-operationer-pa-rysk-mark/a/Lo1d9Q",
+   "t": "Kina och Ryssland i unikt spionsamarbete mot britter",
+   "sum": "Spioner från Kina och Ryssland har jobbat tillsammans för att kartlägga brittiska politiker, rapporterar The Telegraph. Det handlar bland annat om flera tidigare ministrar.",
+   "url": "https://omni.se/kina-och-ryssland-i-unikt-spionsamarbete-mot-britter/a/7P5Jww",
    "src": "Omni"
   },
   {
-   "t": "Tidigare premiärminister eftersöks för hamnexplosion",
-   "sum": "En arresteringsorder har utfärdats mot den före detta premiärministern Hassan Diab för kopplingar till en förödande explosion i Beiruts hamn år 2020, uppger källor för flera medier. En tidigare arméchef har gripits.",
-   "url": "https://www.svt.se/nyheter/utrikes/tidigare-premiarminister-eftersoks-for-hamnexplosion",
+   "t": "Mangroveskogen vid Hormuzsundet sårbar för attackerna mot oljetankers",
+   "sum": "Kriget mellan USA och Iran hotar den känsliga naturen i Hormuzsundet. I kuststaden Sirik i södra Iran skulle ett större oljeutsläpp kunna få förödande konsekvenser för områdets mangroveskogar.",
+   "url": "https://www.svt.se/nyheter/utrikes/mangroveskogen-vid-hormuzsundet-sarbar-for-attackerna-mot-oljetankers",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Svensk ex-soldat har stridit för Ryssland i kriget",
-   "sum": "En tidigare svensk soldat har stridit på den ryska sidan i Ukrainakriget, rapporterar Expressen.",
-   "url": "https://omni.se/svensk-ex-soldat-har-stridit-for-ryssland-i-kriget/a/aGWkG4",
+   "t": "Putin väntas trappa upp mot Europa – så stor är risken för ett nytt krig",
+   "sum": "Putins försök att skrämma Europa till att överge Ukraina har misslyckats – samtidigt som tiden blir allt knappare för Ryssland. Nu växer risken för en farligare konfrontation mellan Ryssland och Nato.",
+   "url": "https://omni.se/putin-vantas-trappa-upp-mot-europa-sa-stor-ar-risken-for-ett-nytt-krig/a/QrxxwP",
    "src": "Omni"
   },
   {
-   "t": "Analys: ”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
-   "sum": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
-   "url": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+   "t": "Expertens varning: Har inte tekniker för att träna AI-agenter så att de lyder",
+   "sum": "Chat GPT-ägaren Open AI avbryter ett experiment efter att företagets AI-modeller börjat sätta upp egna mål och runda säkerhetsrutiner. Professor i cybersäkerhet på KTH, Pontus Johnson, varnar för större risker när modellerna blir smartare. – Vi har inte tekniker för att träna agenter så att de lyder oss.",
+   "url": "https://www.svt.se/nyheter/inrikes/open-ai-stoppar-projekt-bjod-in-till-brollop",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-21T22:02+01:00",
+ "topUpdated": "2026-12-22T03:39+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
