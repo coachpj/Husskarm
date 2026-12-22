@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:30:48+01:00",
+ "updated": "2026-12-22T20:16:51+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -384,6 +384,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2026-12-29T18:00:00Z",
+   "opp": "Kalmar HC",
+   "s": "Kalmar",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2026-12-30T00:00:00Z",
    "opp": "Ottawa Senators",
@@ -442,37 +451,37 @@
  ],
  "top": [
   {
-   "t": "Hovrätten fastställer livstids fängelse för krigsbrott i Syrien",
-   "sum": "Svea hovrätt fastställer livstids fängelse för en 56-årig man som deltog i beskjutningen av en demonstration och gripanden av civila i Syrien.",
-   "url": "https://www.svt.se/nyheter/utrikes/hovratten-faststaller-livstids-fangelse-for-krigsbrott-i-syrien",
+   "t": "Svenska Emma dokumenterar våldet på Västbanken",
+   "sum": "Skottlossningar, hot och belägrade familjer. På Västbanken träffar Emma Edström palestinier som utsatts för det israeliska bosättarvåldet – och beskriver en situation som är värre än hon hade föreställt sig.",
+   "url": "https://www.svt.se/nyheter/utrikes/svenska-emma-dokumenterar-valdet-pa-vastbanken",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ytterligare en anhållen – greps på buss mot Tyskland",
-   "sum": "Ytterligare en person har gripits misstänkt för kryptorånet i Tyresö. Mannen, som är i 20-årsåldern, greps på en buss i Malmö, på väg mot Tyskland, skriver Åklagarmyndigheten.",
-   "url": "https://omni.se/ytterligare-en-gripen-efter-kryptoranet/a/Lo1Qpp",
+   "t": "C: Det skulle varit det bästa undercoverjobbet någonsin",
+   "sum": "Kulturminister Niels Paarup-Petersen tillbakavisar alla påståenden om att Centerpartiet hela tiden planerade att ansluta sig till högersidan, säger han till Dagens Nyheter.",
+   "url": "https://omni.se/c-det-skulle-varit-det-basta-undercoverjobbet-nagonsin/a/Qrx2JJ",
    "src": "Omni"
   },
   {
-   "t": "Regeringens besked: Extra IVF-försök även 2027",
-   "sum": "Regeringens satsning på tre extra IVF-försök förlängs. Samtidigt påbörjas ett arbete för att möjliggöra syskonförsök. – Där finns också en stor längtan efter att det barn man fått ska kunna få ett syskon, säger Jakob Forssmed (KD).",
-   "url": "https://www.svt.se/nyheter/inrikes/regeringens-besked-extra-ivf-forsok-aven-2027",
+   "t": "Kraftig ökning av antalet anmälningar om dataintrång",
+   "sum": "Antalet anmälningar till Integritetsskyddsmyndigheten (IMY) om läckta personuppgifter till följd av dataintrång har eskalerat under vintern. Bara hittills i december har det inkommit mer än dubbelt så många anmälningar som under hela november.",
+   "url": "https://www.svt.se/nyheter/inrikes/kraftig-okning-av-antalet-anmalningar-om-dataintrang",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Polisen: Rånbeställarna har ingen som helst heder",
-   "sum": "Beställningar av kryptorån läggs ut i sociala medier på samma sätt som grova våldsbrott – och i många fall rör det sig om en och samma anstiftare som beställer olika typer av brott. Det säger Micael Andersson, kommissarie på polisens nationella driftcenter, till GP.",
-   "url": "https://omni.se/polisen-ranbestallarna-har-ingen-som-helst-heder/a/KLpkK6",
+   "t": "Jultrafiken tilltar: ”Sätt på en podd och koppla av”",
+   "sum": "Jultrafiken drog i gång på allvar under tisdagseftermiddagen, uppger Trafikverket för TV4 Nyheterna. Pressekreteraren Daniel Mossberg säger att det främst handlar om storstäderna men att det också lär bli mycket trafik ”på hela vägnätet”.",
+   "url": "https://omni.se/jultrafiken-tilltar-satt-pa-en-podd-och-koppla-av/a/9BELzp",
    "src": "Omni"
   },
   {
-   "t": "Två isbjörnar sköts till döds på Island",
-   "sum": "Två isbjörnar syntes under söndagen på norra Island. Isländsk polis har meddelat att båda björnarna nu har skjutits till döds. – Det fanns inga andra genomförbara alternativ än att avliva dessa djur, säger polischefen för nordvästra Island, enligt Rúv.",
-   "url": "https://www.svt.se/nyheter/utrikes/tva-isbjornar-skots-till-dods-pa-island",
+   "t": "”Tomterally” på börsen – men småspararen bör se upp",
+   "sum": "”Tomterally” är en teori om att börsen stiger vid jul och nyår. Men stämmer det? Ja, sett till historiken – men det kan ändå vara en dålig idé för småspararen.",
+   "url": "https://www.svt.se/nyheter/ekonomi/tomterally-pa-borsen-men-smaspararen-bor-se-upp",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-22T12:30+01:00",
+ "topUpdated": "2026-12-22T20:16+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
