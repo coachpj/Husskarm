@@ -912,7 +912,7 @@
   var DATA_AT = "";
   function setFoot() {
     // Skärmens egen uppdatering + när matcher/nyheter senast hämtades (kan skilja flera timmar)
-    el("foot").innerHTML = "Skärm " + hm(SE()) + (DATA_AT ? " · matcher &amp; nyheter " + DATA_AT : "") + " · v27";
+    el("foot").innerHTML = "Skärm " + hm(SE()) + (DATA_AT ? " · matcher &amp; nyheter " + DATA_AT : "") + " · v28";
   }
   function applyData(d) {
     if (d.updated) { var dd = d.updated.substr(0, 10), today = SE(); DATA_AT = (dd === (today.getFullYear() + "-" + ("0" + (today.getMonth() + 1)).slice(-2) + "-" + ("0" + today.getDate()).slice(-2)) ? "" : dShort(dd) + " ") + d.updated.substr(11, 5); setFoot(); }
