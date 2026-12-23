@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:52:17+01:00",
+ "updated": "2026-12-23T12:27:12+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -151,6 +151,20 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-22",
+   "title": "Dallas Stars 5–2 Calgary Flames",
+   "res": "W",
+   "sc": [
+    "Wyatt Johnston",
+    "Jason Robertson",
+    "Joel Kiviranta",
+    "Jamie Benn",
+    "Oskar Bäck"
+   ],
+   "note": "J. Oettinger 23 räddningar"
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-20",
    "title": "Dallas Stars 5–3 Winnipeg Jets",
    "res": "W",
@@ -180,16 +194,6 @@
    "sc": [
     "Ben Gleason",
     "Cameron Hughes"
-   ],
-   "note": ""
-  },
-  {
-   "team": "texas",
-   "d": "2026-12-18",
-   "title": "Texas Stars 1–4 Chicago Wolves",
-   "res": "L",
-   "sc": [
-    "Matthew Seminoff"
    ],
    "note": ""
   }
@@ -234,76 +238,9 @@
    "game": "Windsor Spitfires 3–1 London Knights",
    "sum": "0 i plus/minus, 2 skott.",
    "auto": true
-  },
-  {
-   "id": "2026-12-18-Vaněček-1023442",
-   "d": "2026-12-18",
-   "who": "Jakub Vaněček",
-   "kind": "out",
-   "title": "Vaněček inte med när Tri-City föll 1–2 mot Portland",
-   "game": "Portland Winterhawks 2–1 Tri-City Americans",
-   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-18-Joki-2701552",
-   "d": "2026-12-18",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK vann 5–4 mot Lukko",
-   "game": "HIFK 5–4 Lukko",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-18-Schmidt-1023447",
-   "d": "2026-12-18",
-   "who": "Cameron Schmidt",
-   "kind": "hl",
-   "title": "Schmidt 0+1 när Victoria vann 3–2 mot Vancouver",
-   "game": "Vancouver Giants 2–3 Victoria Royals",
-   "sum": "0 i plus/minus, 8 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-18-Gorzynski-1023443",
-   "d": "2026-12-18",
-   "who": "Brandon Gorzynski",
-   "kind": "hl",
-   "title": "Gorzynski 1+0, matchvinnare när Prince Albert vann 4–3 efter förlängning mot Swift Current",
-   "game": "Prince Albert Raiders 4–3 Swift Current Broncos",
-   "sum": "+2 i plus/minus, 2 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-18-Brown-29325",
-   "d": "2026-12-18",
-   "who": "Ryan Brown",
-   "kind": "news",
-   "title": "Brown poänglös när London föll 0–1 mot Sault Ste. Marie",
-   "game": "London Knights 0–1 Soo Greyhounds",
-   "sum": "0 i plus/minus, 0 skott.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-18-Cherepanov-1023440",
-   "d": "2026-12-18",
-   "who": "Mikhail Cherepanov",
-   "kind": "news",
-   "title": "Cherepanov poänglös när Kamloops föll 2–3 mot Lethbridge",
-   "game": "Lethbridge Hurricanes 3–2 Kamloops Blazers",
-   "sum": "−2 i plus/minus, 1 skott.",
-   "auto": true
   }
  ],
  "next": [
-  {
-   "team": "dallas",
-   "t": "2026-12-23T01:00:00Z",
-   "opp": "Calgary Flames",
-   "s": "Calgary",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -416,6 +353,33 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2026-12-30T00:05:00Z",
+   "opp": "Sarnia Sting",
+   "s": "Sarnia",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2026-12-30T01:00:00Z",
+   "opp": "Saskatoon Blades",
+   "s": "Saskatoon",
+   "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Vaněček",
+   "club": "Tri-City Americans",
+   "t": "2026-12-30T03:05:00Z",
+   "opp": "Portland Winterhawks",
+   "s": "Portland",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2027-01-01T00:00:00Z",
    "opp": "Iowa Wild",
@@ -460,37 +424,37 @@
  ],
  "top": [
   {
-   "t": "30-tal arbetare fast i gruva",
-   "sum": "35 gruvarbetare har fastnat i en boliviansk guldgruva norr om huvudstaden La Paz.",
-   "url": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
+   "t": "Rikspolischefen: Därför flyttas svensk polis till Bagdad",
+   "sum": "Över 300 efterlysta personer har gripits utomlands under 2026. Nu ska Sverige ta nästa steg i jakten på gängtopparna – genom att stationera poliser i andra länder. Först ut är Irak. – Vi tror jättemycket på det här, säger Petra Lundh, rikspolischef.",
+   "url": "https://www.svt.se/nyheter/inrikes/rikspolischefen-darfor-flyttas-svensk-polis-till-bagdad",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Kushners utspel om Ukraina viftas bort av europeiska källor: ”Bara frustration”",
-   "sum": "Jared Kushners utspel om att USA kräver ett nytt avtal mellan Europa och Ryssland om en ny säkerhetsordning viftas bort av europeiska källor som Politico pratat med.",
-   "url": "https://omni.se/kushners-utspel-mot-ukraina-viftas-bort-av-europeiska-kallor-bara-frustration/a/R1y285",
+   "t": "Brukare bands fast under fikastund – fyra stängs av",
+   "sum": "Fyra anställda vid ett vårdboende i Hudiksvalls kommun har stängs av sedan de bundit fast en brukare i en stol medan de själva förmiddagsfikade, skriver Hudiksvalls Tidning.",
+   "url": "https://omni.se/brukare-bands-fast-under-fikastund-stangs-av/a/dJmBB1",
    "src": "Omni"
   },
   {
-   "t": "Tiotusentals journalister drabbade av cyberattack",
-   "sum": "Personuppgifter för Frankrikes 35 000 registrerade journalister har läckt i en hackerattack mot den statliga kommission som utfärdar presskort i landet.",
-   "url": "https://www.svt.se/nyheter/utrikes/tiotusentals-journalister-drabbade-av-cyberattack",
+   "t": "Ubåtar i Östersjön stor utmaning för Nato – därför är de svåra att upptäcka",
+   "sum": "Nato har ett militärt övertag i Östersjön – men en enda fientlig ubåt kan fortfarande utgöra ett betydande hot. Och trots avancerad teknik är det mycket svårt att upptäcka en ubåt just här.",
+   "url": "https://www.svt.se/nyheter/inrikes/ubatar-i-ostersjon-stor-utmaning-for-nato-darfor-ar-de-svara-att-upptacka",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ukraina pausar arbetet med ryska tillgångar: ”Svårt”",
-   "sum": "Ukraina pausar arbetet med att få tillgång till frysta ryska tillgångar, uppger Vsevolod Tjentsov, ansvarig för EU-frågor i den ukrainska regeringen, för Bloomberg.",
-   "url": "https://omni.se/ukraina-pausar-arbetet-med-ryska-tillgangar-svart/a/Ebwk8l",
+   "t": "Norlén ord efter hustruns död: ”Å vad jag har haft roligt med dig”",
+   "sum": "Riksdagens talman Andreas Norlén (M) skickar via Instagram sina varmaste tack till alla som skickat sina kondeleanser till honom och sonen efter att hustrun Helena Norlén hastigt dött, skriver Aftonbladet.",
+   "url": "https://omni.se/norlen-forsta-ord-efter-dodsfallet-tack/a/9BEVAr",
    "src": "Omni"
   },
   {
-   "t": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
-   "sum": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
-   "url": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
+   "t": "Efter attacken mot Kertjbron – Liwång: ”Pressar Ryssland”",
+   "sum": "Ukrainska attacker kan ha satt stopp för järnvägstrafiken över Kertjbron. Enligt militärexperten Hans Liwång handlar det inte bara om att slå mot en transportled. – Den är både en symbol för annekteringen av Krym och en strategisk förbindelse. Att kunna slå mot den visar att Ukraina kan nå mål som Ryssland vill skydda mycket hårt.",
+   "url": "https://www.svt.se/nyheter/utrikes/efter-attacken-mot-kertjbron-liwang-pressar-ryssland",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-23T00:52+01:00",
+ "topUpdated": "2026-12-23T12:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -500,20 +464,20 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 36,
+     "gp": 37,
      "g": 6,
-     "a": 9,
-     "p": 15,
-     "pm": 12
+     "a": 10,
+     "p": 16,
+     "pm": 14
     }
    ],
    "last": {
-    "d": "2026-12-20",
+    "d": "2026-12-22",
     "lg": "NHL",
     "g": 0,
-    "a": 0,
-    "pm": 0,
-    "vs": "vinst 4–1 mot Tampa Bay"
+    "a": 1,
+    "pm": 2,
+    "vs": "vinst 6–3 mot Toronto"
    }
   },
   {
@@ -524,11 +488,11 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 16,
+     "gp": 17,
      "g": 4,
      "a": 9,
      "p": 13,
-     "pm": 7
+     "pm": 8
     },
     {
      "lg": "AHL",
@@ -541,12 +505,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-20",
+    "d": "2026-12-22",
     "lg": "NHL",
     "g": 0,
     "a": 0,
-    "pm": 0,
-    "vs": "förlust 2–3 mot Edmonton"
+    "pm": 1,
+    "vs": "vinst 3–1 mot Vegas"
    }
   },
   {
