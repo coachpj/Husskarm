@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:43:39+01:00",
+ "updated": "2026-12-24T12:27:06+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -208,36 +208,6 @@
    "game": "IF Malmö Redhawks 8–5 Linköping HC",
    "sum": "31 räddningar, 7 insläppta mål.",
    "auto": true
-  },
-  {
-   "id": "2026-12-19-Vaněček-1023452",
-   "d": "2026-12-19",
-   "who": "Jakub Vaněček",
-   "kind": "out",
-   "title": "Vaněček inte med när Tri-City föll 4–7 mot Spokane",
-   "game": "Spokane Chiefs 7–4 Tri-City Americans",
-   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-19-Joki-2701554",
-   "d": "2026-12-19",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK vann 3–2 mot HPK",
-   "game": "HPK 2–3 HIFK",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
-  },
-  {
-   "id": "2026-12-19-Brown-29335",
-   "d": "2026-12-19",
-   "who": "Ryan Brown",
-   "kind": "hl",
-   "title": "Brown 0+1 när London föll 1–3 mot Windsor",
-   "game": "Windsor Spitfires 3–1 London Knights",
-   "sum": "0 i plus/minus, 2 skott.",
-   "auto": true
   }
  ],
  "next": [
@@ -380,6 +350,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Schmidt",
+   "club": "Victoria Royals",
+   "t": "2026-12-31T03:00:00Z",
+   "opp": "Kamloops Blazers",
+   "s": "Kamloops",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Cherepanov",
+   "club": "Kamloops Blazers",
+   "t": "2026-12-31T03:00:00Z",
+   "opp": "Victoria Royals",
+   "s": "Victoria",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2027-01-01T00:00:00Z",
    "opp": "Iowa Wild",
@@ -420,41 +408,48 @@
    "opp": "Detroit Red Wings",
    "s": "Detroit",
    "home": true
+  },
+  {
+   "team": "dallas",
+   "t": "2027-01-07T03:00:00Z",
+   "opp": "San Jose Sharks",
+   "s": "San Jose",
+   "home": false
   }
  ],
  "top": [
   {
-   "t": "Överbelastningsattacker drabbar Bingolotto fortsatt",
-   "sum": "Under Bingolottos uppesittarkväll är det många som inte kunnat spela digitalt eller köpa en lott. Överbelastningsattacker ska vara orsaken till problemet.",
-   "url": "https://www.svt.se/nyheter/inrikes/overbelastningsattack-drabbar-bingolotto",
+   "t": "Problemet hos Bank-id är löst",
+   "sum": "Användare utomlands har upplevt störningar med Bank-id efter en överbelastningsattack. – Vi arbetar för fullt för att lösa problemet, säger Malina Röstlund på Bank-id.",
+   "url": "https://www.svt.se/nyheter/inrikes/storningar-hos-bank-id",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Källa: Nedskjutna farkosten är troligen ukrainsk",
-   "sum": "Myndigheterna i Finland bedömer att den oidentifierade farkost som sköts ner av flygvapnet på onsdagen är ukrainsk, uppger en källa för Iltalehti.",
-   "url": "https://omni.se/kalla-nedskjutna-farkosten-ar-troligen-ukrainsk/a/g30Go9",
+   "t": "Politikernas nej på julbordet: Grisfötter och dopp i grytan",
+   "sum": "I svensk politik har hösten präglats av röda linjer, något politikerna verkar ta med sig även när det vankas julbord. När SVT Nyheter frågar politikerna om vilka röda linjer de har finns det två rätter som verkar vara extra illa omtyckta: grisfötter och dopp i grytan.",
+   "url": "https://omni.se/politikernas-nej-pa-julbordet-grisfotter-och-dopp-i-grytan/a/nLw7VL",
    "src": "Omni"
   },
   {
-   "t": "Speciell supermåne lyser upp julafton",
-   "sum": "Årets största och ljusaste supermåne lyser upp natten, lagom till julafton. Supermånen kommer närmare jorden än någon supermåne gjort sedan 2018.",
-   "url": "https://www.svt.se/nyheter/inrikes/speciell-supermane-lyser-upp-julafton",
+   "t": "Följ med bakom kulisserna med SVT:s julvärd Carina Bergfeldt",
+   "sum": "Carina Bergfeldt är årets julvärd i SVT. Följ med bakom kulisserna när Bergfeldt förbereder sig – och berättar om hur hon ska sätta sin prägel på kvällen.",
+   "url": "https://www.svt.se/nyheter/inrikes/folj-med-bakom-kulisserna-med-svts-julvard-carina-bergfeldt",
    "src": "SVT Nyheter"
   },
   {
-   "t": "USA: Förlänger tullpaus med Kina",
-   "sum": "USA och Kina är överens om att förlänga vapenvilan i handelskriget mellan länderna med sex månader, uppger amerikanske finansministern Scott Bessent.",
-   "url": "https://www.svt.se/nyheter/ekonomi/usa-forlanger-tullpaus-med-kina-xmmpyy",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Kristerssons besked: Redo att hjälpa vårt grannland",
-   "sum": "Statsminister Ulf Kristersson (M) har tagit kontakt med sin finländske motsvarighet Petteri Orpo efter att Finland skjutit ner en misstänkt drönare i landets luftrum.",
-   "url": "https://omni.se/kristerssons-besked-redo-att-hjalpa-vart-grannland/a/nLwJkd",
+   "t": "Tomtesvepet: Många ledtrådar om tomtens identitet",
+   "sum": "En av julens mest välbevarade hemligheter är vem jultomten är. Karaktären är rikt avhandlad i svenska medier i dag och många ledtrådar lämnas i rapporteringen.",
+   "url": "https://omni.se/tomtesvepet-manga-ledtradar-om-tomtens-identitet/a/2v3eVr",
    "src": "Omni"
+  },
+  {
+   "t": "Polisen till Yle: Misstänkta drönaren i Finland hittad",
+   "sum": "Den obemannade luftfarkosten som det finska flygvapnet sköt ner på onsdagen har nu hittats, uppger polisen för Yle Uutiset.",
+   "url": "https://www.svt.se/nyheter/utrikes/polisen-till-yle-misstankta-dronaren-i-finland-hittad",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-24T00:43+01:00",
+ "topUpdated": "2026-12-24T12:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
