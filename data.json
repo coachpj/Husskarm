@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:42:51+01:00",
+ "updated": "2026-12-25T00:27:00+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -368,6 +368,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2026-12-31T21:00:00Z",
+   "opp": "Sarnia Sting",
+   "s": "Sarnia",
+   "home": true
+  },
+  {
    "team": "texas",
    "t": "2027-01-01T00:00:00Z",
    "opp": "Iowa Wild",
@@ -419,27 +428,27 @@
  ],
  "top": [
   {
-   "t": "Över 100 döda i översvämningar i Kongo",
-   "sum": "Minst 115 människor har mist livet i stora översvämningar i Kongo-Kinshasas huvudstad under veckan.",
-   "url": "https://www.svt.se/nyheter/utrikes/over-100-doda-i-oversvamningar-i-kongo",
+   "t": "Han räddade krigets hundar – 200 bor på gården",
+   "sum": "Hussein Hamza trotsade både flygattacker och raketanfall för att rädda hundar från krigets ruiner. Och än i dag bor över 200 hundar på hans gård i södra Libanon. – Kriget gjorde mig fast besluten att försöka rädda dem alla, säger Hussein Hamza.",
+   "url": "https://www.svt.se/nyheter/utrikes/han-raddade-krigets-hundar-200-bor-pa-garden",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Branschchef: Ukrainastödet ökar hotet mot svenska vapenföretag",
-   "sum": "Stödet till Ukraina förvärrar hotbilden mot svenska vapenföretag. Det säger Robert Limmergård, generalsekreterare för försvarsföretagens branschorganisation, till Ekot med anledning av det misstänkta sabotaget i Karlskoga.",
-   "url": "https://omni.se/branschchef-ukrainastodet-okar-hotet-mot-svenska-vapenforetag/a/Br31A9",
+   "t": "Trump om Kubaattack: Vi vet inom de närmaste veckorna",
+   "sum": "Donald Trump har återigen kommenterat uppgifterna om att USA planerar en attack mot Kuba. Administrationen ska genomföra en granskning av huruvida en militär insats är nödvändig eller inte.",
+   "url": "https://omni.se/trump-om-kubaattack-vi-vet-inom-de-narmaste-veckorna/a/0v4AVG",
    "src": "Omni"
-  },
-  {
-   "t": "Snöoväder lamslår delar av USA",
-   "sum": "Snöoväder, hårda vindar och kraftig nederbörd ställer till det i delar av USA som väntas resa före och efter julhelgen.",
-   "url": "https://www.svt.se/nyheter/utrikes/snoovader-lamslar-delar-av-usa",
-   "src": "SVT Nyheter"
   },
   {
    "t": "God jul – hur firar du? Dela med dig i SVT:s julchatt 2026",
    "sum": "Hur ser din julafton ut? Firar du med familjen, vänner, på jobbet eller kanske helt på ditt eget sätt? Dela med dig av dina traditioner, bilder och berättelser i SVT:s chatt. Följ hela julsändningen live på SVT Play. Mejla chatt@svt.se om du vill skicka med en bild.",
    "url": "https://www.svt.se/nyheter/inrikes/god-jul-hur-firar-du-dela-med-dig-i-svts-julchatt-2026",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Skakig vapenvila i Ukraina – länderna anklagar varandra",
+   "sum": "Vapenvilan som är utlyst mellan Ryssland och Ukraina har börjat skakigt. Båda länder har anklaga varandra för att bryta mot eldupphöret.",
+   "url": "https://www.svt.se/nyheter/utrikes/skakig-vapenvila-i-ukraina-landerna-anklagar-varandra",
    "src": "SVT Nyheter"
   },
   {
@@ -449,7 +458,7 @@
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-24T19:42+01:00",
+ "topUpdated": "2026-12-25T00:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
