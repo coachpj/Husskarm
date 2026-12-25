@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:27:00+01:00",
+ "updated": "2026-12-25T12:29:38+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -198,18 +198,7 @@
    "note": ""
   }
  ],
- "news": [
-  {
-   "id": "2026-12-20-Wilde Larsen-IFMalmRedh",
-   "d": "2026-12-20",
-   "who": "Anton Emil Wilde Larsen",
-   "kind": "news",
-   "title": "Wilde Larsen stod när Linköping föll 5–8 mot Malmö Redhawks",
-   "game": "IF Malmö Redhawks 8–5 Linköping HC",
-   "sum": "31 räddningar, 7 insläppta mål.",
-   "auto": true
-  }
- ],
+ "news": [],
  "next": [
   {
    "team": "prospect",
@@ -391,6 +380,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Vaněček",
+   "club": "Tri-City Americans",
+   "t": "2027-01-01T02:05:00Z",
+   "opp": "Spokane Chiefs",
+   "s": "Spokane",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2027-01-03T01:00:00Z",
    "opp": "Chicago Blackhawks",
@@ -428,37 +426,37 @@
  ],
  "top": [
   {
+   "t": "Finska presidenten: Försvaret sköt ner rysk robot",
+   "sum": "Finlands president Alexander Stubb uppger att det ”med mycket stor sannolikhet” var en rysk kryssningsrobot som det finska flygvapnet sköt ner i onsdags. – Vi har inga skäl, tills vidare, att anta att det rörde sig om en avsiktligt handling riktad mot Finland, säger Stubb.",
+   "url": "https://www.svt.se/nyheter/utrikes/finska-presidenten-forsvaret-skot-ner-rysk-robot",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Stopp för tågen mellan Karlskrona och Hässleholm",
+   "sum": "Det är totalstopp i tågtrafiken mellan Karlskrona och Hässleholm på juldagen, rapporterar P4 Blekinge. Ett trasigt tåg har blivit stående mellan Bräkne-Hoby och Karlshamn och blockerar övrig trafik.",
+   "url": "https://omni.se/stopp-for-tagen-mellan-karlskrona-och-hassleholm/a/Lo1OgR",
+   "src": "Omni"
+  },
+  {
+   "t": "SMHI: Varning för ishalka",
+   "sum": "SMHI har utfärdat en gul varning för plötslig ishalka längs stora delar av Norrlandskusten.",
+   "url": "https://www.svt.se/nyheter/inrikes/smhi-varning-for-ishalka-h9n33n",
+   "src": "SVT Nyheter"
+  },
+  {
    "t": "Han räddade krigets hundar – 200 bor på gården",
    "sum": "Hussein Hamza trotsade både flygattacker och raketanfall för att rädda hundar från krigets ruiner. Och än i dag bor över 200 hundar på hans gård i södra Libanon. – Kriget gjorde mig fast besluten att försöka rädda dem alla, säger Hussein Hamza.",
    "url": "https://www.svt.se/nyheter/utrikes/han-raddade-krigets-hundar-200-bor-pa-garden",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Trump om Kubaattack: Vi vet inom de närmaste veckorna",
-   "sum": "Donald Trump har återigen kommenterat uppgifterna om att USA planerar en attack mot Kuba. Administrationen ska genomföra en granskning av huruvida en militär insats är nödvändig eller inte.",
-   "url": "https://omni.se/trump-om-kubaattack-vi-vet-inom-de-narmaste-veckorna/a/0v4AVG",
+   "t": "Kristersson: ”Ryssland bär det fulla ansvaret”",
+   "sum": "Sveriges statsminister Ulf Kristersson (M) uttrycker ”full solidaritet” med Finland, det skriver han på X.",
+   "url": "https://omni.se/kristersson-ryssland-bar-det-fulla-ansvaret/a/0v4AlJ",
    "src": "Omni"
-  },
-  {
-   "t": "God jul – hur firar du? Dela med dig i SVT:s julchatt 2026",
-   "sum": "Hur ser din julafton ut? Firar du med familjen, vänner, på jobbet eller kanske helt på ditt eget sätt? Dela med dig av dina traditioner, bilder och berättelser i SVT:s chatt. Följ hela julsändningen live på SVT Play. Mejla chatt@svt.se om du vill skicka med en bild.",
-   "url": "https://www.svt.se/nyheter/inrikes/god-jul-hur-firar-du-dela-med-dig-i-svts-julchatt-2026",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Skakig vapenvila i Ukraina – länderna anklagar varandra",
-   "sum": "Vapenvilan som är utlyst mellan Ryssland och Ukraina har börjat skakigt. Båda länder har anklaga varandra för att bryta mot eldupphöret.",
-   "url": "https://www.svt.se/nyheter/utrikes/skakig-vapenvila-i-ukraina-landerna-anklagar-varandra",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Polisen beslagtog skyltdocka – utreder hets mot folkgrupp",
-   "sum": "Aktivistgruppen Rojavakommittéerna har placerat en skyltdocka utanför Centerpartiets lokaler. Dockan föreställde Centerpartiets partiledare Elisabeth Thand Ringqvist och avbildades med en Hitlerhälsning. Händelsen utreds nu som misstänkt hets mot folkgrupp.",
-   "url": "https://www.svt.se/nyheter/inrikes/polisen-beslagtog-skyltdocka-utreder-hets-mot-folkgrupp",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-25T00:27+01:00",
+ "topUpdated": "2026-12-25T12:29+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
