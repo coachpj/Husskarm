@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:41:38+01:00",
+ "updated": "2026-12-26T00:25:40+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -389,6 +389,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2027-01-01T22:00:00Z",
+   "opp": "Regina Pats",
+   "s": "Regina",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2027-01-03T01:00:00Z",
    "opp": "Chicago Blackhawks",
@@ -426,37 +435,37 @@
  ],
  "top": [
   {
-   "t": "Stefan Åsberg: ”Risken är stor att vi kommer att tvingas åka tillbaka”",
-   "sum": "Störtflod i Nepal och Tibet, rekordvärme i Europa, starkare El Niño än någonsin – och ett misslyckat klimatmöte. 2026 blev året då klimatkrisens följder blev tydliga. Och enligt Met Office väntas nästa år bli det varmaste som hittills uppmätts globalt. – Risken är stor att vi kommer att tvingas åka tillbaka, säger SVT:s Asienkorrespondent Stefan Åsberg",
-   "url": "https://www.svt.se/nyheter/utrikes/stefan-asberg-risken-ar-stor-att-vi-kommer-att-tvingas-aka-tillbaka",
+   "t": "Pakistan förbjuder Al Jazeera",
+   "sum": "Pakistan har infört ett förbud mot nyhetskanalen Al Jazeera att verka i landet, meddelar den pakistanska regeringen på juldagen.",
+   "url": "https://www.svt.se/nyheter/utrikes/pakistan-forbjuder-al-jazeera",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ukraina stöttar Finland: ”Står redo att hjälpa”",
-   "sum": "Ukraina står i full solidaritet med Finland efter incidenten med den ryska kryssningsroboten, skriver utrikesminister Andrij Sybiha på X.",
-   "url": "https://omni.se/ukraina-stottar-finland-redo-att-hjalpa/a/z0rjnv",
+   "t": "Expert: Kränkningen är inget utöver det vanliga",
+   "sum": "Enligt tidiga uppgifter tyder inget på att den misstänkta ryska kränkningen av finskt luftrum var något utöver det vanliga. Det säger Jarmo Lindberg, riksdagsledamot och tidigare försvarschef i Finland, till Helsingin Sanomat.",
+   "url": "https://omni.se/expert-krankningen-ar-inget-utover-det-vanliga/a/Lo1En4",
    "src": "Omni"
   },
   {
-   "t": "Vad minns du från 2026?",
-   "sum": "Nytt år nya möjligheter, brukar det heta. Men vad tar du med dig från året som har varit? Här kan du dela med av din bästa minnen från 2026.",
-   "url": "https://www.svt.se/nyheter/inrikes/vad-minns-du-fran-2026",
+   "t": "Tonåring misstänkt för försök till terrorbrott i Norge",
+   "sum": "En tonårspojke i Norge har gripits misstänkt för försök till terrorbrott, rapporterar norska medier.",
+   "url": "https://www.svt.se/nyheter/utrikes/tonaring-misstankt-for-terrorbrott-i-norge",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nyhetsåret 2026",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
+   "t": "De vinner På Spåret 2026",
+   "sum": "Lotta Lundgren och Erik Haag vinner På Spåret 2026 efter finalen mot förra årets vinnare Kirsty Armstrong och Hanna Lublin Niklasson. – Det var första gången vi tävlade ihop i ”På spåret” och så vinner vi mot våra egna favoriter. Det känns väldigt kul, säger Lotta Lundgren och Erik Haag.",
+   "url": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026",
    "src": "SVT Nyheter"
   },
   {
-   "t": "AI-teknik i nya vitvaror ska sänka elförbrukningen",
-   "sum": "Artificiell intelligens har blivit ett verktyg för att minska hushållens energiförbrukning. Hos NetOnNet finns nu vitvaror från den internationella tillverkaren Midea, vars teknik automatiskt anpassar produkternas inställningar för att spara energi.",
-   "url": "https://omni.se/ai-teknik-i-nya-vitvaror-ska-sanka-elforbrukningen/a/GPaVmx",
+   "t": "Ryssland rustar i Östersjön: ”Ökar riskerna även för Sverige”",
+   "sum": "Ukrainska drönare når allt längre och Ryssland rustar i Östersjön. . Försvarsprofessorn Hans Liwång summerar året och förklarar vad utvecklingen kan innebära för Sverige 2027.",
+   "url": "https://omni.se/ryssland-rustar-i-ostersjon-okar-riskerna-aven-for-sverige/a/lMzM7k",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-25T19:41+01:00",
+ "topUpdated": "2026-12-26T00:25+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
