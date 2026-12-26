@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:25:40+01:00",
+ "updated": "2026-12-26T11:57:05+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -398,6 +398,24 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Schmidt",
+   "club": "Victoria Royals",
+   "t": "2027-01-02T00:00:00Z",
+   "opp": "Penticton Vees",
+   "s": "Penticton",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Cherepanov",
+   "club": "Kamloops Blazers",
+   "t": "2027-01-02T00:00:00Z",
+   "opp": "Kelowna Rockets",
+   "s": "Kelowna",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2027-01-03T01:00:00Z",
    "opp": "Chicago Blackhawks",
@@ -431,41 +449,55 @@
    "opp": "San Jose Sharks",
    "s": "San Jose",
    "home": false
+  },
+  {
+   "team": "texas",
+   "t": "2027-01-09T01:00:00Z",
+   "opp": "Manitoba Moose",
+   "s": "Manitoba",
+   "home": false
+  },
+  {
+   "team": "dallas",
+   "t": "2027-01-09T03:00:00Z",
+   "opp": "Anaheim Ducks",
+   "s": "Anaheim",
+   "home": false
   }
  ],
  "top": [
   {
-   "t": "Pakistan förbjuder Al Jazeera",
-   "sum": "Pakistan har infört ett förbud mot nyhetskanalen Al Jazeera att verka i landet, meddelar den pakistanska regeringen på juldagen.",
-   "url": "https://www.svt.se/nyheter/utrikes/pakistan-forbjuder-al-jazeera",
+   "t": "56 tchadiska soldater dödade i attack av Boko Haram",
+   "sum": "Det islamistiska terrornätverket Boko Haram har dödat 56 soldater och skadat ytterligare 145 personer i en attack i Tchad, uppger en talesperson från militären. Det rapporterar AP.",
+   "url": "https://www.svt.se/nyheter/utrikes/56-tchadiska-soldater-dodade-i-attack-av-boko-haram",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Kränkningen är inget utöver det vanliga",
-   "sum": "Enligt tidiga uppgifter tyder inget på att den misstänkta ryska kränkningen av finskt luftrum var något utöver det vanliga. Det säger Jarmo Lindberg, riksdagsledamot och tidigare försvarschef i Finland, till Helsingin Sanomat.",
-   "url": "https://omni.se/expert-krankningen-ar-inget-utover-det-vanliga/a/Lo1En4",
+   "t": "Analyser: Våldet i Israel liknar det i Tyskland 1938",
+   "sum": "Efter de senaste veckornas våldsamma protester mot Gadi Eisenkots regering i Israel är stämningen i landet spänd. I The Times of Israel får tidningens politiska kommentator Haviv Rettig Gur den raka frågan om landet befinner sig i ett inbördeskrig.",
+   "url": "https://omni.se/analyser-valdet-i-israel-liknar-det-i-tyskland-1938/a/9BE46M",
    "src": "Omni"
   },
   {
-   "t": "Tonåring misstänkt för försök till terrorbrott i Norge",
-   "sum": "En tonårspojke i Norge har gripits misstänkt för försök till terrorbrott, rapporterar norska medier.",
-   "url": "https://www.svt.se/nyheter/utrikes/tonaring-misstankt-for-terrorbrott-i-norge",
+   "t": "Efter robot och flygkränkning – Finland väntar på svar från Ryssland",
+   "sum": "Frilansjournalisten Liselott Lindström säger att många i Finland tolkar händelsen med kryssningsroboten som en rysk provokation för att testa Nato.",
+   "url": "https://www.svt.se/nyheter/utrikes/efter-robotnedskjutning-och-flygkrankning-ostersjon-har-blivit-en-hotspot",
    "src": "SVT Nyheter"
   },
   {
-   "t": "De vinner På Spåret 2026",
-   "sum": "Lotta Lundgren och Erik Haag vinner På Spåret 2026 efter finalen mot förra årets vinnare Kirsty Armstrong och Hanna Lublin Niklasson. – Det var första gången vi tävlade ihop i ”På spåret” och så vinner vi mot våra egna favoriter. Det känns väldigt kul, säger Lotta Lundgren och Erik Haag.",
-   "url": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026",
+   "t": "Nyhetsåret 2026",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ryssland rustar i Östersjön: ”Ökar riskerna även för Sverige”",
-   "sum": "Ukrainska drönare når allt längre och Ryssland rustar i Östersjön. . Försvarsprofessorn Hans Liwång summerar året och förklarar vad utvecklingen kan innebära för Sverige 2027.",
-   "url": "https://omni.se/ryssland-rustar-i-ostersjon-okar-riskerna-aven-for-sverige/a/lMzM7k",
-   "src": "Omni"
+   "t": "Vad minns du från 2026?",
+   "sum": "Nytt år nya möjligheter, brukar det heta. Men vad tar du med dig från året som har varit? Här kan du dela med dig av dina bästa minnen från 2026.",
+   "url": "https://www.svt.se/nyheter/inrikes/vad-minns-du-fran-2026",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-26T00:25+01:00",
+ "topUpdated": "2026-12-26T11:57+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
