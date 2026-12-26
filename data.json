@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:50:43+01:00",
+ "updated": "2026-12-26T21:50:37+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -198,17 +198,19 @@
    "note": ""
   }
  ],
- "news": [],
- "next": [
+ "news": [
   {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-12-26T15:00:00Z",
-   "opp": "KalPa",
-   "s": "KalPa",
-   "home": false
-  },
+   "id": "2026-12-26-Joki-2701563",
+   "d": "2026-12-26",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK vann 5–1 mot KalPa",
+   "game": "KalPa 1–5 HIFK",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  }
+ ],
+ "next": [
   {
    "team": "prospect",
    "who": "Goos",
@@ -476,9 +478,27 @@
  ],
  "top": [
   {
-   "t": "Uppgifter: Finska och ryska gränsmyndigheter ska mötas",
-   "sum": "Finland har utsatts för två misstänkta ryska kränkningar under julveckan. Enligt uppgifter till Yle ska ländernas gränsmyndigheter nu mötas för att diskutera hur en kryssningsrobot hamnade i Finland.",
-   "url": "https://www.svt.se/nyheter/utrikes/efter-dubbla-luftkrankningarna-svt-sander-live-fran-finland",
+   "t": "Israel: Attack mot Hizbollah-ledare i Libanon",
+   "sum": "Israel har slagit till mot en av de högst uppsatta Hizbollah-ledarna, uppger den israeliska militären på annandagens kväll.",
+   "url": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Experten: Hybridkrig större oro än robotar",
+   "sum": "Dubbla luftkränkningar i Finland i jul. Men försvarsanalytikern Joel Linnainmäki är mer orolig för hybridkrig än missriktade robotar. – Det skulle kunna leda oss till en ny typ av situation med Ryssland, säger han.",
+   "url": "https://www.svt.se/nyheter/utrikes/experten-hybridkrig-storre-oro-an-robotar",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Analyser: Putins tystnad är en härskarteknik",
+   "sum": "Vladimir Putins tystnad om kryssningsroboten i Ryssland handlar om maktspråk och härskarteknik, skriver TV4 Nyheternas Johan Fredriksson.",
+   "url": "https://omni.se/analyser-putins-tystnad-ar-en-harskarteknik/a/3B609A",
+   "src": "Omni"
+  },
+  {
+   "t": "Regeringens hemliga ”situation room” följer hoten mot Sverige",
+   "sum": "Regeringen har låtit bygga en högteknologisk lägescentral med inspiration från Vita husets ”situation room”. Notan landar på närmare 16 miljoner kronor. – Jag skulle vilja säga att den är ganska cool, säger krishanteringschefen Fredrik Bynander.",
+   "url": "https://www.svt.se/nyheter/inrikes/regeringens-hemliga-situation-room-foljer-hoten-mot-sverige",
    "src": "SVT Nyheter"
   },
   {
@@ -486,27 +506,9 @@
    "sum": "",
    "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Zelenskyj varnar för en ”massiv” attack innan nyår",
-   "sum": "Volodymyr Zelenskyj varnar Ukrainas befolkning för att Ryssland planerar en storskalig attack mot landet före nyår. Den ukrainske presidenten säger också att Vladimir Putin planerar att eskalera kriget, skriver AFP.",
-   "url": "https://omni.se/zelenskyj-varnar-for-en-massiv-attack-innan-nyar/a/aGWQR4",
-   "src": "Omni"
-  },
-  {
-   "t": "Var femte dricksar mindre när kortläsaren föreslår belopp",
-   "sum": "5, 10 eller 15 procent? De färdiga dricksalternativen i kortläsaren har blivit en del av vardagen på caféer, barer och restauranger. Men för många väcker de irritation – och 21 procent säger att de faktiskt dricksar mindre när knapparna dyker upp.",
-   "url": "https://www.svt.se/nyheter/ekonomi/var-femte-dricksar-mindre-nar-kortlasaren-foreslar-belopp",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "SMHI: Fortsatt varning för ishalka i norra Sverige",
-   "sum": "SMHI har utfärdat en gul varning för plötslig ishalka i stora delar av södra Norrland samt även för delar av Västerbotten och Norrbottens kustland.",
-   "url": "https://www.svt.se/nyheter/inrikes/smhi-varning-for-ishalka-h9n33n",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-26T17:50+01:00",
+ "topUpdated": "2026-12-26T21:50+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
