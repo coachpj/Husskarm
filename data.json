@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:22:15+01:00",
+ "updated": "2026-12-27T23:13:15+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -8,8 +8,8 @@
    "lg": "WHL",
    "dr": "2025 R3",
    "s": "25 GP · 16 M · 19 A · 35 P · −2",
-   "l5": "2+3=5",
-   "l5p": 5,
+   "l5": "1+2=3",
+   "l5p": 3,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -52,8 +52,8 @@
    "lg": "WHL",
    "dr": "2026 R7 #219",
    "s": "30 GP · 3 M · 11 A · 14 P · +7",
-   "l5": "0+2=2",
-   "l5p": 2,
+   "l5": "0+1=1",
+   "l5p": 1,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -211,15 +211,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-27T17:00:00Z",
-   "opp": "Mora IK",
-   "s": "Mora",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Gorzynski",
@@ -504,6 +495,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2027-01-03T20:00:00Z",
+   "opp": "Ottawa 67's",
+   "s": "Ottawa",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Fegaras",
+   "club": "Cornell",
+   "t": "2027-01-03T20:00:00Z",
+   "opp": "University of Nebraska Omaha",
+   "s": "Nebraska Omaha",
+   "home": false
+  },
+  {
    "team": "texas",
    "t": "2027-01-03T23:00:00Z",
    "opp": "Rockford IceHogs",
@@ -544,41 +553,48 @@
    "opp": "Los Angeles Kings",
    "s": "Los Angeles",
    "home": false
+  },
+  {
+   "team": "texas",
+   "t": "2027-01-10T20:00:00Z",
+   "opp": "Manitoba Moose",
+   "s": "Manitoba",
+   "home": false
   }
  ],
  "top": [
   {
+   "t": "Studentlistan utropar seger i Serbiens presidentval",
+   "sum": "Radomir Saicic har vunnit presidentvalet i Serbien, enligt hans parti Studentlistan.",
+   "url": "https://www.svt.se/nyheter/utrikes/studentlistan-utropar-seger-i-serbiens-presidentval",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Trumps son sågar Irankriget: ”Jag är inte ett fan”",
+   "sum": "Donald Trumps son, Donald Trump Jr, är kritisk till Irankriget och känner inte längre att han kan ställa sig bakom Republikanernas politik. Det säger han i podden ”The Charlie Kirk show”, skriver The Guardian.",
+   "url": "https://omni.se/trumps-son-sagar-irankriget-jag-ar-inte-ett-fan/a/0v4890",
+   "src": "Omni"
+  },
+  {
    "t": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-   "sum": "Ett av offren i dödsskjutningen i Tallkrogen i södra Stockholm var polisanställd. – Jag har varit i kontakt med rikspolischef Petra Lundh och djupt beklagat det inträffade, säger justitieminister Gunnar Strömmer (M) i en kommentar till SVT.",
+   "sum": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
    "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Mamma och son sköts ihjäl i Tallkrogen",
-   "sum": "En mamma och hennes son sköts ihjäl i dubbelmordet i Tallkrogen, enligt Expressens uppgifter.",
-   "url": "https://omni.se/uppgifter-mamma-och-son-dodades/a/z0rK5r",
+   "t": "SVT på plats vid finsk-ryska gränsen: ”Speciella tider”",
+   "sum": "Det är spänt läge längs den rysk-finska gränsen efter julhelgens två incidenter. Trots det präglas det finska bemötandet av ett samlat lugn, men vid gränsen märks det att läget är förändrat. – Det är speciella tider, säger Joni Sjöberg vid Finska vikens Sjöbevakningssektion.",
+   "url": "https://www.svt.se/nyheter/utrikes/svt-pa-plats-vid-finsk-ryska-gransen-speciella-tider",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Hårt pressat Iran prioriterar försvaret i ny budget",
+   "sum": "Iran kommer att lägga nästan 13 procent av statsbudgeten på försvaret nästa år, rapporterar Reuters.",
+   "url": "https://omni.se/hart-pressat-iran-prioriterar-forsvaret-i-ny-budget/a/3B608P",
    "src": "Omni"
-  },
-  {
-   "t": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
-   "sum": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
-   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Skräpmatsförbud nära skolor ska stoppa fetmakris i Indien",
-   "sum": "I Indien har övervikt blivit en akut hälsokris, och högsta domstolen har beslutat om drastiska åtgärder. Snabbmatställen måste stänga och viss mat ska få varningssymboler. Samtidigt exploderar intresset för protein och hälsa på indiska sociala medier.",
-   "url": "https://www.svt.se/nyheter/utrikes/skrapmatsforbud-nara-skolor-ska-stoppa-fetmakris-i-indien",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Diesel på väg till Kuba beslagtagen",
-   "sum": "Dominikanska republiken har med hjälp av amerikanska gränsmyndigheter beslagtagit 70 000 fat diesel ombord ett fartyg på väg till Kuba.",
-   "url": "https://www.svt.se/nyheter/utrikes/diesel-pa-vag-till-kuba-beslagtagen",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-27T18:22+01:00",
+ "topUpdated": "2026-12-27T23:13+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -653,12 +669,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-19",
+    "d": "2026-12-27",
     "lg": "AHL",
     "g": 0,
     "a": 0,
-    "pm": -1,
-    "vs": "förlust 2–3 mot Cleveland"
+    "pm": 0,
+    "vs": "vinst 4–2 mot Rochester"
    }
   },
   {
