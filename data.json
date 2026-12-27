@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:08:14+01:00",
+ "updated": "2026-12-27T18:22:15+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -41,8 +41,8 @@
    "lg": "WHL",
    "dr": "2025 R4 #126",
    "s": "31 GP · 16 M · 15 A · 31 P · +6",
-   "l5": "3+4=7",
-   "l5p": 7,
+   "l5": "2+3=5",
+   "l5p": 5,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -548,16 +548,22 @@
  ],
  "top": [
   {
-   "t": "AI-manipulerat eller äkta: Kan du se skillnaden?",
-   "sum": "Kan du se vad som är äkta och vad som är AI-manipulerat? Kan du snabbt och självsäkert upptäcka en deepfake? Är ditt nyårslöfte att aldrig mer bli lurad av fejkade videor? Här har du chansen att hårdträna ditt AI-öga – testa SVT:s quiz!",
-   "url": "https://www.svt.se/nyheter/inrikes/ai-manipulerat-eller-akta-kan-du-se-skillnaden",
+   "t": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+   "sum": "Ett av offren i dödsskjutningen i Tallkrogen i södra Stockholm var polisanställd. – Jag har varit i kontakt med rikspolischef Petra Lundh och djupt beklagat det inträffade, säger justitieminister Gunnar Strömmer (M) i en kommentar till SVT.",
+   "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
    "src": "SVT Nyheter"
   },
   {
-   "t": "E4 avstängd efter masskrock utanför Gävle",
-   "sum": "Fyra bilar och en lastbil har krockat på E4 strax norr om Gävle, rapporterar Aftonbladet.",
-   "url": "https://omni.se/e4-avstangd-efter-masskrock-utanfor-gavle/a/WmqM5K",
+   "t": "Uppgifter: Mamma och son sköts ihjäl i Tallkrogen",
+   "sum": "En mamma och hennes son sköts ihjäl i dubbelmordet i Tallkrogen, enligt Expressens uppgifter.",
+   "url": "https://omni.se/uppgifter-mamma-och-son-dodades/a/z0rK5r",
    "src": "Omni"
+  },
+  {
+   "t": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
+   "sum": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
+   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Skräpmatsförbud nära skolor ska stoppa fetmakris i Indien",
@@ -566,19 +572,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Polisen: Flera personer i villan under dubbelmordet",
-   "sum": "Fler personer än de nu döda befann sig i villan i Tallkrogen när två vuxna sköts ihjäl strax efter klockan 03 i natt. Det uppger polisen för Expressen.",
-   "url": "https://omni.se/polisen-flera-personer-i-villan-under-dodsskjutningen/a/z0r2yO",
-   "src": "Omni"
-  },
-  {
    "t": "Diesel på väg till Kuba beslagtagen",
    "sum": "Dominikanska republiken har med hjälp av amerikanska gränsmyndigheter beslagtagit 70 000 fat diesel ombord ett fartyg på väg till Kuba.",
    "url": "https://www.svt.se/nyheter/utrikes/diesel-pa-vag-till-kuba-beslagtagen",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-27T12:08+01:00",
+ "topUpdated": "2026-12-27T18:22+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
