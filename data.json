@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:50:37+01:00",
+ "updated": "2026-12-27T01:42:16+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -427,6 +427,33 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Brown",
+   "club": "London Knights",
+   "t": "2027-01-02T21:05:00Z",
+   "opp": "Kingston Frontenacs",
+   "s": "Kingston",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Fegaras",
+   "club": "Cornell",
+   "t": "2027-01-02T22:00:00Z",
+   "opp": "University of Nebraska Omaha",
+   "s": "Nebraska Omaha",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Samuelsson",
+   "club": "Lake Superior State",
+   "t": "2027-01-03T00:05:00Z",
+   "opp": "Air Force",
+   "s": "Air Force",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2027-01-03T01:00:00Z",
    "opp": "Chicago Blackhawks",
@@ -478,21 +505,27 @@
  ],
  "top": [
   {
-   "t": "Israel: Attack mot Hizbollah-ledare i Libanon",
-   "sum": "Israel har slagit till mot en av de högst uppsatta Hizbollah-ledarna, uppger den israeliska militären på annandagens kväll.",
-   "url": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon",
+   "t": "Diesel på väg till Kuba beslagtagen",
+   "sum": "Dominikanska republiken har med hjälp av amerikanska gränsmyndigheter beslagtagit 70 000 fat diesel ombord ett fartyg på väg till Kuba.",
+   "url": "https://www.svt.se/nyheter/utrikes/diesel-pa-vag-till-kuba-beslagtagen",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Experten: Hybridkrig större oro än robotar",
-   "sum": "Dubbla luftkränkningar i Finland i jul. Men försvarsanalytikern Joel Linnainmäki är mer orolig för hybridkrig än missriktade robotar. – Det skulle kunna leda oss till en ny typ av situation med Ryssland, säger han.",
-   "url": "https://www.svt.se/nyheter/utrikes/experten-hybridkrig-storre-oro-an-robotar",
+   "t": "Ryske desertören: Betalade en halv miljon för att slippa dö vid fronten",
+   "sum": "Den ryska armén har stora problem med korruption och soldater tvingas betala för att få mat och medicin. I vissa fall måste de även betala för att slippa skickas till frontlinjen, där den förväntade livslängden kan vara så kort som några veckor. Det berättar den ryske desertören Mika, som tjänstgjorde i närheten av Pokrovsk i över ett års tid, i ett långt reportage i The Independent.",
+   "url": "https://omni.se/ryske-desertoren-betalade-en-halv-miljon-for-att-slippa-do-vid-fronten/a/g30lWA",
+   "src": "Omni"
+  },
+  {
+   "t": "Protester stoppar flygtrafiken i Beirut",
+   "sum": "Hizbollah-anhängare har blockerat vägar till Beiruts flygplats på lördagen. Flygtrafiken stoppas under sex timmar på söndagen, meddelar libanesiska myndigheter.",
+   "url": "https://www.svt.se/nyheter/utrikes/protester-stoppar-flygtrafiken-i-beirut",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Putins tystnad är en härskarteknik",
-   "sum": "Vladimir Putins tystnad om kryssningsroboten i Ryssland handlar om maktspråk och härskarteknik, skriver TV4 Nyheternas Johan Fredriksson.",
-   "url": "https://omni.se/analyser-putins-tystnad-ar-en-harskarteknik/a/3B609A",
+   "t": "Rysk skämtsajt blev viral – kan nu förbjudas",
+   "sum": "Den ryska skämtsajten Gossrastrel, ”Statlig avrättning”, kan bli stämplad som extremistisk av myndigheterna och förbjudas. Det uppger skaparen enligt oberoende Meduza.",
+   "url": "https://omni.se/rysk-skamtsajt-blev-viral-kan-nu-forbjudas/a/xJ4k1R",
    "src": "Omni"
   },
   {
@@ -500,15 +533,9 @@
    "sum": "Regeringen har låtit bygga en högteknologisk lägescentral med inspiration från Vita husets ”situation room”. Notan landar på närmare 16 miljoner kronor. – Jag skulle vilja säga att den är ganska cool, säger krishanteringschefen Fredrik Bynander.",
    "url": "https://www.svt.se/nyheter/inrikes/regeringens-hemliga-situation-room-foljer-hoten-mot-sverige",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Nyhetsåret 2026",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-26T21:50+01:00",
+ "topUpdated": "2026-12-27T01:42+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
