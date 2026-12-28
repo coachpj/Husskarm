@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:00:34+01:00",
+ "updated": "2026-12-29T00:21:33+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -199,6 +199,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-28-Joki-2701570",
+   "d": "2026-12-28",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK föll 2–3 mot JYP",
+   "game": "JYP 3–2 HIFK",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2026-12-27-Vaněček-1023458",
    "d": "2026-12-27",
    "who": "Jakub Vaněček",
@@ -250,15 +260,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2026-12-28T16:30:00Z",
-   "opp": "JYP",
-   "s": "JYP",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Schmidt",
@@ -569,15 +570,15 @@
  ],
  "top": [
   {
-   "t": "Analys: ”USA har sökt en Venezuela-lösning”",
-   "sum": "USA:s militära angrepp mot Kuba ska framför allt förstås som ett försök att tvinga fram ett regimskifte i Havanna. Att Kuba skulle utveckla drönare som utgör ett militärt hot mot USA är svårt att tro på.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-har-sokt-en-venezuela-losning",
+   "t": "USA har attackerat Kuba",
+   "sum": "USA har attackerat Kubas huvudstad Havanna, uppger president Donald Trump på plattformen Truth Social. SVT rapporterar direkt med den senaste händelseutvecklingen.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Busch: ”Regimen fortsätter att förtrycka sitt folk”",
-   "sum": "Utrikesminister Ebba Busch (KD) uttalar sig om USA:s attack mot Kuba och säger att alla länder har ett ansvar att agera enligt folkrätten, men säger inte att USA har brutit mot den.",
-   "url": "https://omni.se/busch-regeringen-uppmanar-till-snabb-de-eskalering/a/dJmW0J",
+   "t": "Analyser: Trumps mål är att göra Kuba till lydstat",
+   "sum": "Pratet om ett kubanskt drönarhot mot USA är just bara prat, enligt en lång rad analytiker i internationella medier.",
+   "url": "https://omni.se/analyser-trumps-mal-ar-att-gora-kuba-till-lydstat/a/Xo6mWx",
    "src": "Omni"
   },
   {
@@ -587,19 +588,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
-   "sum": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
-   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
+   "t": "Nyhetsåret 2026",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Stannade för att ta bilder – hittade två strypta änder",
-   "sum": "Två änder hittades med snaror runt halsen vid en rastplats utanför Tingsryd på annandagen, rapporterar P4 Kronoberg.",
-   "url": "https://omni.se/stannade-for-att-ta-bilder-hittade-tva-strypta-ander/a/bkz1vd",
+   "t": "Femte krigsvintern utan el: Så överlever ukrainarna i kylan",
+   "sum": "Elen har slagits ut, elementen har kallnat och för varje timme kryper kylan allt längre in i bostaden. För miljontals ukrainare har det blivit vardag sedan Ryssland började rikta allt fler attacker mot landets energiinfrastruktur.\n\nNu spås Ukraina gå mot en av de kallaste vintrarna på över tre decennier. Hur gör ukrainarna för att överleva?",
+   "url": "https://omni.se/femte-krigsvintern-utan-el-sa-overlever-ukrainarna-i-kylan/a/mMBn7v",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-28T14:00+01:00",
+ "topUpdated": "2026-12-29T00:21+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -690,20 +691,20 @@
     {
      "lg": "SHL",
      "team": "Malmö",
-     "gp": 23,
+     "gp": 24,
      "g": 8,
-     "a": 2,
-     "p": 10,
+     "a": 3,
+     "p": 11,
      "pm": null
     }
    ],
    "last": {
-    "d": "2026-12-26",
+    "d": "2026-12-28",
     "lg": "SHL",
-    "g": 1,
-    "a": 0,
+    "g": 0,
+    "a": 1,
     "pm": null,
-    "vs": "vinst 2–0 mot Linköping"
+    "vs": "vinst 5–3 mot Björklöven"
    },
    "c2": {
     "1109942": [
@@ -855,6 +856,12 @@
      1,
      1,
      0
+    ],
+    "1110118": [
+     "2026-12-28",
+     1,
+     0,
+     1
     ]
    }
   }
