@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:13:15+01:00",
+ "updated": "2026-12-28T03:08:02+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,9 +7,9 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "25 GP · 16 M · 19 A · 35 P · −2",
-   "l5": "1+2=3",
-   "l5p": 3,
+   "s": "26 GP · 16 M · 21 A · 37 P · −1",
+   "l5": "1+4=5",
+   "l5p": 5,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -40,7 +40,7 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "31 GP · 16 M · 15 A · 31 P · +6",
+   "s": "32 GP · 16 M · 15 A · 31 P · +6",
    "l5": "2+3=5",
    "l5p": 5,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
@@ -51,7 +51,7 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "30 GP · 3 M · 11 A · 14 P · +7",
+   "s": "31 GP · 3 M · 11 A · 14 P · +7",
    "l5": "0+1=1",
    "l5p": 1,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
@@ -200,6 +200,36 @@
  ],
  "news": [
   {
+   "id": "2026-12-27-Schmidt-1023463",
+   "d": "2026-12-27",
+   "who": "Cameron Schmidt",
+   "kind": "hl",
+   "title": "Schmidt 0+2 när Victoria vann 4–1 mot Prince George",
+   "game": "Victoria Royals 4–1 Prince George Cougars",
+   "sum": "+1 i plus/minus, 8 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-27-Gorzynski-1023459",
+   "d": "2026-12-27",
+   "who": "Brandon Gorzynski",
+   "kind": "news",
+   "title": "Gorzynski poänglös när Prince Albert föll 0–1 mot Saskatoon",
+   "game": "Saskatoon Blades 1–0 Prince Albert Raiders",
+   "sum": "0 i plus/minus, 2 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-27-Cherepanov-1023462",
+   "d": "2026-12-27",
+   "who": "Mikhail Cherepanov",
+   "kind": "news",
+   "title": "Cherepanov poänglös när Kamloops vann 3–2 efter förlängning mot Vancouver",
+   "game": "Vancouver Giants 2–3 Kamloops Blazers",
+   "sum": "0 i plus/minus, 1 skott, 2 utvisningsminuter.",
+   "auto": true
+  },
+  {
    "id": "2026-12-26-Joki-2701563",
    "d": "2026-12-26",
    "who": "Atte Joki",
@@ -213,15 +243,6 @@
  "next": [
   {
    "team": "prospect",
-   "who": "Gorzynski",
-   "club": "Prince Albert Raiders",
-   "t": "2026-12-27T22:00:00Z",
-   "opp": "Saskatoon Blades",
-   "s": "Saskatoon",
-   "home": false
-  },
-  {
-   "team": "prospect",
    "who": "Vaněček",
    "club": "Tri-City Americans",
    "t": "2026-12-28T00:00:00Z",
@@ -230,29 +251,11 @@
    "home": false
   },
   {
-   "team": "prospect",
-   "who": "Cherepanov",
-   "club": "Kamloops Blazers",
-   "t": "2026-12-28T00:00:00Z",
-   "opp": "Vancouver Giants",
-   "s": "Vancouver",
-   "home": false
-  },
-  {
    "team": "dallas",
    "t": "2026-12-28T00:00:00Z",
    "opp": "Montréal Canadiens",
    "s": "Montréal",
    "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-28T00:05:00Z",
-   "opp": "Prince George Cougars",
-   "s": "Prince George",
-   "home": true
   },
   {
    "team": "prospect",
@@ -520,6 +523,15 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Samuelsson",
+   "club": "Lake Superior State",
+   "t": "2027-01-04T00:05:00Z",
+   "opp": "Air Force",
+   "s": "Air Force",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2027-01-05T01:00:00Z",
    "opp": "Detroit Red Wings",
@@ -564,22 +576,16 @@
  ],
  "top": [
   {
-   "t": "Studentlistan utropar seger i Serbiens presidentval",
-   "sum": "Radomir Saicic har vunnit presidentvalet i Serbien, enligt hans parti Studentlistan.",
-   "url": "https://www.svt.se/nyheter/utrikes/studentlistan-utropar-seger-i-serbiens-presidentval",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Trumps son sågar Irankriget: ”Jag är inte ett fan”",
-   "sum": "Donald Trumps son, Donald Trump Jr, är kritisk till Irankriget och känner inte längre att han kan ställa sig bakom Republikanernas politik. Det säger han i podden ”The Charlie Kirk show”, skriver The Guardian.",
-   "url": "https://omni.se/trumps-son-sagar-irankriget-jag-ar-inte-ett-fan/a/0v4890",
-   "src": "Omni"
-  },
-  {
    "t": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
    "sum": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
    "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Uppgifter: Tonåringar begick dubbelmordet för pengar – greps i skogsdunge",
+   "sum": "De två tonårspojkar som misstänks för dubbelmordet på en mamma och hennes son i Tallkrogen tog det betalda morduppdraget via den krypterade appen Signal, enligt Aftonbladets uppgifter.",
+   "url": "https://omni.se/uppgifter-tonaringar-begick-dubbelmordet-for-pengar-greps-i-skogsdunge/a/6PkJXo",
+   "src": "Omni"
   },
   {
    "t": "SVT på plats vid finsk-ryska gränsen: ”Speciella tider”",
@@ -588,13 +594,19 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Hårt pressat Iran prioriterar försvaret i ny budget",
-   "sum": "Iran kommer att lägga nästan 13 procent av statsbudgeten på försvaret nästa år, rapporterar Reuters.",
-   "url": "https://omni.se/hart-pressat-iran-prioriterar-forsvaret-i-ny-budget/a/3B608P",
-   "src": "Omni"
+   "t": "Experten: Hybridkrig större oro än robotar",
+   "sum": "Dubbla luftkränkningar i Finland i jul. Men försvarsanalytikern Joel Linnainmäki är mer orolig för hybridkrig än missriktade robotar. – Det skulle kunna leda oss till en ny typ av situation med Ryssland, säger han.",
+   "url": "https://www.svt.se/nyheter/utrikes/experten-hybridkrig-storre-oro-an-robotar",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Efter prischocken – nu kan elpriset dämpas resten av vintern",
+   "sum": "Milt och blåsigt väder har fått elpriserna att dyka. Samtidigt skapas nu en buffert som tros kunna pressa priserna resten av vintern. – Om vi skulle få en kall period så hjälper detta väldigt mycket, säger Hans Johansson, energiexpert på Fjordkraft.",
+   "url": "https://www.svt.se/nyheter/inrikes/efter-prischocken-nu-kan-elpriset-dampas-resten-av-vintern",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-27T23:13+01:00",
+ "topUpdated": "2026-12-28T03:08+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -661,7 +673,7 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 24,
+     "gp": 25,
      "g": 4,
      "a": 1,
      "p": 5,
@@ -674,7 +686,7 @@
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "vinst 4–2 mot Rochester"
+    "vs": "förlust 4–5 mot Rochester"
    }
   },
   {
