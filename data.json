@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:08:02+01:00",
+ "updated": "2026-12-28T14:00:34+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -151,6 +151,16 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-27",
+   "title": "Dallas Stars 2–3 Montréal Canadiens",
+   "res": "OTL",
+   "sc": [
+    "Wyatt Johnston 2"
+   ],
+   "note": "J. Oettinger 28 räddningar"
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-22",
    "title": "Dallas Stars 5–2 Calgary Flames",
    "res": "W",
@@ -185,20 +195,19 @@
     "Wyatt Johnston 2 (PP)"
    ],
    "note": "J. Oettinger 24 räddningar"
-  },
-  {
-   "team": "texas",
-   "d": "2026-12-19",
-   "title": "Texas Stars 2–3 Chicago Wolves",
-   "res": "L",
-   "sc": [
-    "Ben Gleason",
-    "Cameron Hughes"
-   ],
-   "note": ""
   }
  ],
  "news": [
+  {
+   "id": "2026-12-27-Vaněček-1023458",
+   "d": "2026-12-27",
+   "who": "Jakub Vaněček",
+   "kind": "out",
+   "title": "Vaněček inte med när Tri-City föll 2–5 mot Portland",
+   "game": "Portland Winterhawks 5–2 Tri-City Americans",
+   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
+   "auto": true
+  },
   {
    "id": "2026-12-27-Schmidt-1023463",
    "d": "2026-12-27",
@@ -241,22 +250,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Vaněček",
-   "club": "Tri-City Americans",
-   "t": "2026-12-28T00:00:00Z",
-   "opp": "Portland Winterhawks",
-   "s": "Portland",
-   "home": false
-  },
-  {
-   "team": "dallas",
-   "t": "2026-12-28T00:00:00Z",
-   "opp": "Montréal Canadiens",
-   "s": "Montréal",
-   "home": false
-  },
   {
    "team": "prospect",
    "who": "Joki",
@@ -576,37 +569,37 @@
  ],
  "top": [
   {
-   "t": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-   "sum": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
-   "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
+   "t": "Analys: ”USA har sökt en Venezuela-lösning”",
+   "sum": "USA:s militära angrepp mot Kuba ska framför allt förstås som ett försök att tvinga fram ett regimskifte i Havanna. Att Kuba skulle utveckla drönare som utgör ett militärt hot mot USA är svårt att tro på.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-har-sokt-en-venezuela-losning",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Tonåringar begick dubbelmordet för pengar – greps i skogsdunge",
-   "sum": "De två tonårspojkar som misstänks för dubbelmordet på en mamma och hennes son i Tallkrogen tog det betalda morduppdraget via den krypterade appen Signal, enligt Aftonbladets uppgifter.",
-   "url": "https://omni.se/uppgifter-tonaringar-begick-dubbelmordet-for-pengar-greps-i-skogsdunge/a/6PkJXo",
+   "t": "Busch: ”Regimen fortsätter att förtrycka sitt folk”",
+   "sum": "Utrikesminister Ebba Busch (KD) uttalar sig om USA:s attack mot Kuba och säger att alla länder har ett ansvar att agera enligt folkrätten, men säger inte att USA har brutit mot den.",
+   "url": "https://omni.se/busch-regeringen-uppmanar-till-snabb-de-eskalering/a/dJmW0J",
    "src": "Omni"
   },
   {
-   "t": "SVT på plats vid finsk-ryska gränsen: ”Speciella tider”",
-   "sum": "Det är spänt läge längs den rysk-finska gränsen efter julhelgens två incidenter. Trots det präglas det finska bemötandet av ett samlat lugn, men vid gränsen märks det att läget är förändrat. – Det är speciella tider, säger Joni Sjöberg vid Finska vikens Sjöbevakningssektion.",
-   "url": "https://www.svt.se/nyheter/utrikes/svt-pa-plats-vid-finsk-ryska-gransen-speciella-tider",
+   "t": "Profiler som lämnade oss 2026",
+   "sum": "En rad profiler inom sport, musik och film lämnade oss under 2026.",
+   "url": "https://www.svt.se/nyheter/inrikes/profilerna-som-lamnade-oss-2026",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Experten: Hybridkrig större oro än robotar",
-   "sum": "Dubbla luftkränkningar i Finland i jul. Men försvarsanalytikern Joel Linnainmäki är mer orolig för hybridkrig än missriktade robotar. – Det skulle kunna leda oss till en ny typ av situation med Ryssland, säger han.",
-   "url": "https://www.svt.se/nyheter/utrikes/experten-hybridkrig-storre-oro-an-robotar",
+   "t": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
+   "sum": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
+   "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Efter prischocken – nu kan elpriset dämpas resten av vintern",
-   "sum": "Milt och blåsigt väder har fått elpriserna att dyka. Samtidigt skapas nu en buffert som tros kunna pressa priserna resten av vintern. – Om vi skulle få en kall period så hjälper detta väldigt mycket, säger Hans Johansson, energiexpert på Fjordkraft.",
-   "url": "https://www.svt.se/nyheter/inrikes/efter-prischocken-nu-kan-elpriset-dampas-resten-av-vintern",
-   "src": "SVT Nyheter"
+   "t": "Stannade för att ta bilder – hittade två strypta änder",
+   "sum": "Två änder hittades med snaror runt halsen vid en rastplats utanför Tingsryd på annandagen, rapporterar P4 Kronoberg.",
+   "url": "https://omni.se/stannade-for-att-ta-bilder-hittade-tva-strypta-ander/a/bkz1vd",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-28T03:08+01:00",
+ "topUpdated": "2026-12-28T14:00+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -640,11 +633,11 @@
     {
      "lg": "NHL",
      "team": "Anaheim Ducks",
-     "gp": 17,
+     "gp": 18,
      "g": 4,
-     "a": 9,
-     "p": 13,
-     "pm": 8
+     "a": 10,
+     "p": 14,
+     "pm": 11
     },
     {
      "lg": "AHL",
@@ -657,12 +650,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-22",
+    "d": "2026-12-27",
     "lg": "NHL",
     "g": 0,
-    "a": 0,
-    "pm": 1,
-    "vs": "vinst 3–1 mot Vegas"
+    "a": 1,
+    "pm": 3,
+    "vs": "vinst 4–3 mot Colorado"
    }
   },
   {
