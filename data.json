@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:21:33+01:00",
+ "updated": "2026-12-29T13:27:41+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,9 +7,9 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "26 GP · 16 M · 21 A · 37 P · −1",
-   "l5": "1+4=5",
-   "l5p": 5,
+   "s": "27 GP · 17 M · 22 A · 39 P · −1",
+   "l5": "2+5=7",
+   "l5p": 7,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
   },
   {
@@ -209,6 +209,16 @@
    "auto": true
   },
   {
+   "id": "2026-12-28-Schmidt-1023464",
+   "d": "2026-12-28",
+   "who": "Cameron Schmidt",
+   "kind": "hl",
+   "title": "Schmidt 1+1 när Victoria vann 4–1 mot Prince George",
+   "game": "Victoria Royals 4–1 Prince George Cougars",
+   "sum": "0 i plus/minus, 2 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-12-27-Vaněček-1023458",
    "d": "2026-12-27",
    "who": "Jakub Vaněček",
@@ -260,15 +270,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-29T03:05:00Z",
-   "opp": "Prince George Cougars",
-   "s": "Prince George",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Goos",
@@ -570,37 +571,37 @@
  ],
  "top": [
   {
-   "t": "USA har attackerat Kuba",
-   "sum": "USA har attackerat Kubas huvudstad Havanna, uppger president Donald Trump på plattformen Truth Social. SVT rapporterar direkt med den senaste händelseutvecklingen.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba",
+   "t": "ISW: Putins ursäkt – förtäckt kärnvapenhot mot Finland",
+   "sum": "Vladimir Putin bekräftar att det var en rysk kryssningsrobot som avfyrades in i Finland strax innan jul. Han uppger att det ska ha berott på ett ”tekniskt fel”. Enligt tankesmedjan ISW kan ursäkten dock betraktas som ett förtäckt hot.",
+   "url": "https://www.svt.se/nyheter/utrikes/isw-putins-ursakt-fortackt-karnvapenhot-mot-finland",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Analyser: Trumps mål är att göra Kuba till lydstat",
-   "sum": "Pratet om ett kubanskt drönarhot mot USA är just bara prat, enligt en lång rad analytiker i internationella medier.",
-   "url": "https://omni.se/analyser-trumps-mal-ar-att-gora-kuba-till-lydstat/a/Xo6mWx",
+   "t": "Uppgifter: Trump övervägde större attack och mord på ledare",
+   "sum": "Donald Trump övervägde en mycket större attack än den USA genomförde mot Kuba natten mot måndagen. Det uppger flera källor med insyn för Wall Street Journal.",
+   "url": "https://omni.se/uppgifter-trump-overvagde-storre-attack-och-mord-pa-ledare/a/KLp5VG",
    "src": "Omni"
   },
   {
-   "t": "Profiler som lämnade oss 2026",
-   "sum": "En rad profiler inom sport, musik och film lämnade oss under 2026.",
-   "url": "https://www.svt.se/nyheter/inrikes/profilerna-som-lamnade-oss-2026",
+   "t": "Sällsynta pärlemormoln över Sverige – tittare fångar färgerna på bild",
+   "sum": "Sällsynta pärlemormoln har synts över Sverige. Tittare har skickat bilder från Värmland, Göteborg och Bohuslän. Så uppstår molnens olika färger.",
+   "url": "https://www.svt.se/nyheter/inrikes/sallsynta-parlemormoln-over-sverige-manga-drommer-om-att-se-dem",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Nyhetsåret 2026",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Femte krigsvintern utan el: Så överlever ukrainarna i kylan",
-   "sum": "Elen har slagits ut, elementen har kallnat och för varje timme kryper kylan allt längre in i bostaden. För miljontals ukrainare har det blivit vardag sedan Ryssland började rikta allt fler attacker mot landets energiinfrastruktur.\n\nNu spås Ukraina gå mot en av de kallaste vintrarna på över tre decennier. Hur gör ukrainarna för att överleva?",
-   "url": "https://omni.se/femte-krigsvintern-utan-el-sa-overlever-ukrainarna-i-kylan/a/mMBn7v",
+   "t": "Misstänkt AI-bild från TT publicerades av SVT",
+   "sum": "Under måndagen publicerade SVT en bild från nyhetsbyrån TT som påstods visa en explosion i samband med USA:s attack mot Havanna.",
+   "url": "https://omni.se/tt-skickade-ut-ai-bild-till-redaktioner-i-hela-sverige/a/Br3Qx9",
    "src": "Omni"
+  },
+  {
+   "t": "Hösten när allt förändrades i Fagersta",
+   "sum": "En skolstart som slutade i tragedi, en höst präglad av sorg och en brottsutredning som har tagit en ny vändning. När 2026 går mot sitt slut är många frågor fortfarande obesvarade efter skolattacken i Fagersta.",
+   "url": "https://www.svt.se/nyheter/inrikes/hosten-nar-allt-forandrades-i-fagersta",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-29T00:21+01:00",
+ "topUpdated": "2026-12-29T13:27+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -610,7 +611,7 @@
     {
      "lg": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 38,
+     "gp": 39,
      "g": 6,
      "a": 10,
      "p": 16,
@@ -618,12 +619,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-26",
+    "d": "2026-12-28",
     "lg": "NHL",
     "g": 0,
     "a": 0,
-    "pm": -1,
-    "vs": "förlust 1–3 mot Nashville"
+    "pm": 0,
+    "vs": "vinst 6–2 mot Buffalo"
    }
   },
   {
