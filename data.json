@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:27:41+01:00",
+ "updated": "2026-12-29T21:46:34+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -272,15 +272,6 @@
  "next": [
   {
    "team": "prospect",
-   "who": "Goos",
-   "club": "BIK Karlskoga",
-   "t": "2026-12-29T18:00:00Z",
-   "opp": "Kalmar HC",
-   "s": "Kalmar",
-   "home": true
-  },
-  {
-   "team": "prospect",
    "who": "Kuhta",
    "club": "UMass",
    "t": "2026-12-29T21:00:00Z",
@@ -534,6 +525,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Wilde Larsen",
+   "club": "Linköping HC J20",
+   "t": "2027-01-05T15:00:00Z",
+   "opp": "Södertälje SK J20",
+   "s": "Södertälje",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2027-01-05T16:30:00Z",
+   "opp": "Sport",
+   "s": "Sport",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2027-01-07T03:00:00Z",
    "opp": "San Jose Sharks",
@@ -571,16 +580,22 @@
  ],
  "top": [
   {
-   "t": "ISW: Putins ursäkt – förtäckt kärnvapenhot mot Finland",
-   "sum": "Vladimir Putin bekräftar att det var en rysk kryssningsrobot som avfyrades in i Finland strax innan jul. Han uppger att det ska ha berott på ett ”tekniskt fel”. Enligt tankesmedjan ISW kan ursäkten dock betraktas som ett förtäckt hot.",
-   "url": "https://www.svt.se/nyheter/utrikes/isw-putins-ursakt-fortackt-karnvapenhot-mot-finland",
+   "t": "Ukrainska krigsbarn beter sig som vuxna",
+   "sum": "Miljontals barn i Ukraina kan behöva stöd av psykolog för krigstrauman. En uppmärksammad video med en familj under en kraftig attack visar ett psykologiskt fenomen: små barn som under stress beter sig som vuxna.",
+   "url": "https://www.svt.se/nyheter/utrikes/ukrainska-krigsbarn-beter-sig-som-vuxna",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Uppgifter: Trump övervägde större attack och mord på ledare",
-   "sum": "Donald Trump övervägde en mycket större attack än den USA genomförde mot Kuba natten mot måndagen. Det uppger flera källor med insyn för Wall Street Journal.",
-   "url": "https://omni.se/uppgifter-trump-overvagde-storre-attack-och-mord-pa-ledare/a/KLp5VG",
+   "t": "Stubb: Putins ursäkt är mycket, mycket ovanlig",
+   "sum": "Ryssland vill inte eskalera situationen med Finland. Så tolkar Finlands president Alexander Stubb budskapet från Vladimir Putin, efter att den ryska presidenten bett om ursäkt för roboten som kränkte Finlands luftrum.",
+   "url": "https://omni.se/stubb-putins-ursakt-ar-mycket-mycket-ovanlig/a/wd8qzd",
    "src": "Omni"
+  },
+  {
+   "t": "Misstänkt i dubbelmordet begärdes häktad dagar innan – för andra grova brott",
+   "sum": "En av de tonårspojkar som misstänks för dubbelmordet i Tallkrogen släpptes från en häktningsförhandling en dryg vecka före morden. Han hade begärts häktad av åklagare för andra grova brott. Tingsrätten bedömde dock att han inte kunde anses vara på sannolika skäl misstänkt för brotten och han förblev på fri fot.",
+   "url": "https://www.svt.se/nyheter/inrikes/misstankt-i-dubbelmordet-begardes-haktad-dagar-innan",
+   "src": "SVT Nyheter"
   },
   {
    "t": "Sällsynta pärlemormoln över Sverige – tittare fångar färgerna på bild",
@@ -589,19 +604,13 @@
    "src": "SVT Nyheter"
   },
   {
-   "t": "Misstänkt AI-bild från TT publicerades av SVT",
-   "sum": "Under måndagen publicerade SVT en bild från nyhetsbyrån TT som påstods visa en explosion i samband med USA:s attack mot Havanna.",
-   "url": "https://omni.se/tt-skickade-ut-ai-bild-till-redaktioner-i-hela-sverige/a/Br3Qx9",
+   "t": "Netanyahu vill inte flytta ut – Eisenkot får bo på hotell",
+   "sum": "Den israeliske oppositionsledaren Benjamin Netanyahu vägrar flytta ut från premiärministerns officiella residens, skriver CBS News. Netanyahu anser att han bör få bo kvar där i väntan på stärkt säkerhet vid sin privata adress.",
+   "url": "https://omni.se/netanyahu-vill-inte-flytta-ut-eisenkot-far-bo-pa-hotell/a/PvyVQJ",
    "src": "Omni"
-  },
-  {
-   "t": "Hösten när allt förändrades i Fagersta",
-   "sum": "En skolstart som slutade i tragedi, en höst präglad av sorg och en brottsutredning som har tagit en ny vändning. När 2026 går mot sitt slut är många frågor fortfarande obesvarade efter skolattacken i Fagersta.",
-   "url": "https://www.svt.se/nyheter/inrikes/hosten-nar-allt-forandrades-i-fagersta",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-29T13:27+01:00",
+ "topUpdated": "2026-12-29T21:46+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
