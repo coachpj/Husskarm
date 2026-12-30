@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:46:34+01:00",
+ "updated": "2026-12-30T02:51:45+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -29,7 +29,7 @@
    "team": "London Knights",
    "lg": "OHL",
    "dr": "2026 R5 #155",
-   "s": "29 GP · 12 M · 23 A · 35 P · +10",
+   "s": "30 GP · 13 M · 23 A · 36 P · +10",
    "l5": "2+2=4",
    "l5p": 4,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
@@ -40,9 +40,9 @@
    "team": "Prince Albert Raiders",
    "lg": "WHL",
    "dr": "2025 R4 #126",
-   "s": "32 GP · 16 M · 15 A · 31 P · +6",
-   "l5": "2+3=5",
-   "l5p": 5,
+   "s": "33 GP · 16 M · 15 A · 31 P · +6",
+   "l5": "1+3=4",
+   "l5p": 4,
    "note": "Valde bort NCAA för en ny säsong i Prince Albert. Vände den tunga starten med mål i sex raka matcher; poängsviten bröts i 0–2-förlusten i Red Deer 7 nov."
   },
   {
@@ -62,9 +62,9 @@
    "team": "UMass",
    "lg": "NCAA",
    "dr": "2026 R7 #197",
-   "s": "16 GP · 1 M · 4 A · 5 P · −9",
-   "l5": "1+1=2",
-   "l5p": 2,
+   "s": "17 GP · 1 M · 5 A · 6 P · −7",
+   "l5": "1+2=3",
+   "l5p": 3,
    "note": "Freshman i UMass powerplay. Saknades i båda matcherna i Maine 6–7 nov men var tillbaka i uppställningen mot Boston College 13 nov."
   },
   {
@@ -199,6 +199,16 @@
  ],
  "news": [
   {
+   "id": "2026-12-29-Kuhta-ArizonaState",
+   "d": "2026-12-29",
+   "who": "Jasper Kuhta",
+   "kind": "hl",
+   "title": "Kuhta 0+1 när UMass föll 3–4 mot Arizona State",
+   "game": "UMass 3–4 Arizona State",
+   "sum": "+2 i plus/minus, 3 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-12-28-Joki-2701570",
    "d": "2026-12-28",
    "who": "Atte Joki",
@@ -270,15 +280,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Kuhta",
-   "club": "UMass",
-   "t": "2026-12-29T21:00:00Z",
-   "opp": "Arizona State",
-   "s": "Arizona State",
-   "home": true
-  },
   {
    "team": "dallas",
    "t": "2026-12-30T00:00:00Z",
@@ -576,41 +577,48 @@
    "opp": "Manitoba Moose",
    "s": "Manitoba",
    "home": false
+  },
+  {
+   "team": "dallas",
+   "t": "2027-01-13T01:00:00Z",
+   "opp": "Ottawa Senators",
+   "s": "Ottawa",
+   "home": true
   }
  ],
  "top": [
   {
-   "t": "Ukrainska krigsbarn beter sig som vuxna",
-   "sum": "Miljontals barn i Ukraina kan behöva stöd av psykolog för krigstrauman. En uppmärksammad video med en familj under en kraftig attack visar ett psykologiskt fenomen: små barn som under stress beter sig som vuxna.",
-   "url": "https://www.svt.se/nyheter/utrikes/ukrainska-krigsbarn-beter-sig-som-vuxna",
+   "t": "Över 40 döda i lastbilskrasch i Nigeria",
+   "sum": "Minst 41 personer har dött och över 70 skadats efter att en lastbil kraschat i delstaten Niger i norra centrala Nigeria, uppger landets myndigheter under tisdagen.",
+   "url": "https://www.svt.se/nyheter/utrikes/over-40-doda-i-lastbilskrasch-i-nigeria",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Stubb: Putins ursäkt är mycket, mycket ovanlig",
-   "sum": "Ryssland vill inte eskalera situationen med Finland. Så tolkar Finlands president Alexander Stubb budskapet från Vladimir Putin, efter att den ryska presidenten bett om ursäkt för roboten som kränkte Finlands luftrum.",
-   "url": "https://omni.se/stubb-putins-ursakt-ar-mycket-mycket-ovanlig/a/wd8qzd",
+   "t": "Expert: Trump är ute efter att spänna sina muskler",
+   "sum": "Det är svårt att förstå vad Donald Trump har för mål med att attackera Kuba. Det säger Dag Blanck, seniorprofessor i Nordamerikastudier vid Uppsala universitet, till DN. Han tror att det mest handlar om att Donald Trump vill ”spänna musklerna”.",
+   "url": "https://omni.se/expert-trump-ar-ute-efter-att-spanna-sina-muskler/a/kM354v",
    "src": "Omni"
   },
   {
-   "t": "Misstänkt i dubbelmordet begärdes häktad dagar innan – för andra grova brott",
-   "sum": "En av de tonårspojkar som misstänks för dubbelmordet i Tallkrogen släpptes från en häktningsförhandling en dryg vecka före morden. Han hade begärts häktad av åklagare för andra grova brott. Tingsrätten bedömde dock att han inte kunde anses vara på sannolika skäl misstänkt för brotten och han förblev på fri fot.",
-   "url": "https://www.svt.se/nyheter/inrikes/misstankt-i-dubbelmordet-begardes-haktad-dagar-innan",
+   "t": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
+   "sum": "Två tonårspojkar är häktade misstänkta på sannolika skäl för dubbelmordet i Tallkrogen. Max Åkerwall, polisområdeschef i Stockholm Syd, berättar i tisdagens Aktuellt att brottet följer många mönster. Han ser även tendenser till en eskalering i den våldsvåg som under senaste åren minskat i omfattning. – Den senaste tiden är det fler utförare som har nappat.",
+   "url": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Sällsynta pärlemormoln över Sverige – tittare fångar färgerna på bild",
-   "sum": "Sällsynta pärlemormoln har synts över Sverige. Tittare har skickat bilder från Värmland, Göteborg och Bohuslän. Så uppstår molnens olika färger.",
-   "url": "https://www.svt.se/nyheter/inrikes/sallsynta-parlemormoln-over-sverige-manga-drommer-om-att-se-dem",
-   "src": "SVT Nyheter"
+   "t": "Tidigare Pentagonanställda: Drönarna var inget hot",
+   "sum": "Det stämmer inte att drönarna som Kuba hade utgjorde ett hot mot USA, enligt flera oberoende analytiker och tidigare tjänstepersoner på Pentagon som New York Times talat med.",
+   "url": "https://omni.se/tidigare-pentagonanstallda-dronarna-var-inget-hot/a/ezPpbK",
+   "src": "Omni"
   },
   {
-   "t": "Netanyahu vill inte flytta ut – Eisenkot får bo på hotell",
-   "sum": "Den israeliske oppositionsledaren Benjamin Netanyahu vägrar flytta ut från premiärministerns officiella residens, skriver CBS News. Netanyahu anser att han bör få bo kvar där i väntan på stärkt säkerhet vid sin privata adress.",
-   "url": "https://omni.se/netanyahu-vill-inte-flytta-ut-eisenkot-far-bo-pa-hotell/a/PvyVQJ",
+   "t": "Hårda ord under mötet: ”Jag tänker inte bli uppläxad”",
+   "sum": "USA angreps från flera håll under det extrainkallade mötet i FN:s säkerhetsråd på tisdagen, skriver AFP.",
+   "url": "https://omni.se/harda-ord-under-motet-jag-tanker-inte-bli-upplaxad/a/AR3AoE",
    "src": "Omni"
   }
  ],
- "topUpdated": "2026-12-29T21:46+01:00",
+ "topUpdated": "2026-12-30T02:51+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -677,7 +685,7 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 25,
+     "gp": 26,
      "g": 4,
      "a": 1,
      "p": 5,
@@ -685,12 +693,12 @@
     }
    ],
    "last": {
-    "d": "2026-12-27",
+    "d": "2026-12-29",
     "lg": "AHL",
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 4–5 mot Rochester"
+    "vs": "förlust 0–1 mot Toronto"
    }
   },
   {
