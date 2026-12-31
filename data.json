@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:01:26+01:00",
+ "updated": "2026-12-31T13:16:07+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -7,7 +7,7 @@
    "team": "Victoria Royals",
    "lg": "WHL",
    "dr": "2025 R3",
-   "s": "27 GP · 17 M · 22 A · 39 P · −1",
+   "s": "28 GP · 17 M · 22 A · 39 P · 0",
    "l5": "1+4=5",
    "l5p": 5,
    "note": "Ledde WHL med 51 mål förra säsongen. Assisterande lagkapten i Victoria efter trejden i maj. NHL.com rankar honom som Dallas näst bästa prospect."
@@ -51,9 +51,9 @@
    "team": "Kamloops Blazers",
    "lg": "WHL",
    "dr": "2026 R7 #219",
-   "s": "31 GP · 3 M · 11 A · 14 P · +7",
-   "l5": "0+1=1",
-   "l5p": 1,
+   "s": "32 GP · 3 M · 12 A · 15 P · +6",
+   "l5": "0+2=2",
+   "l5p": 2,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -62,9 +62,9 @@
    "team": "UMass",
    "lg": "NCAA",
    "dr": "2026 R7 #197",
-   "s": "17 GP · 1 M · 5 A · 6 P · −7",
-   "l5": "1+2=3",
-   "l5p": 3,
+   "s": "18 GP · 1 M · 5 A · 6 P · −8",
+   "l5": "0+2=2",
+   "l5p": 2,
    "note": "Freshman i UMass powerplay. Saknades i båda matcherna i Maine 6–7 nov men var tillbaka i uppställningen mot Boston College 13 nov."
   },
   {
@@ -196,6 +196,36 @@
  ],
  "news": [
   {
+   "id": "2026-12-30-Cherepanov-1023473",
+   "d": "2026-12-30",
+   "who": "Mikhail Cherepanov",
+   "kind": "hl",
+   "title": "Cherepanov 0+1 när Kamloops föll 2–3 efter straffar mot Victoria",
+   "game": "Kamloops Blazers 2–3 Victoria Royals",
+   "sum": "−1 i plus/minus, 3 skott.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-30-Schmidt-1023473",
+   "d": "2026-12-30",
+   "who": "Cameron Schmidt",
+   "kind": "news",
+   "title": "Schmidt poänglös när Victoria vann 3–2 efter straffar mot Kamloops",
+   "game": "Kamloops Blazers 2–3 Victoria Royals",
+   "sum": "+1 i plus/minus, 2 skott, 4 utvisningsminuter.",
+   "auto": true
+  },
+  {
+   "id": "2026-12-30-Kuhta-Wisconsin",
+   "d": "2026-12-30",
+   "who": "Jasper Kuhta",
+   "kind": "news",
+   "title": "Kuhta poänglös när UMass föll 1–6 mot Wisconsin",
+   "game": "UMass 1–6 Wisconsin",
+   "sum": "−1 i plus/minus, 1 skott.",
+   "auto": true
+  },
+  {
    "id": "2026-12-29-Vaněček-1023471",
    "d": "2026-12-29",
    "who": "Jakub Vaněček",
@@ -297,24 +327,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Schmidt",
-   "club": "Victoria Royals",
-   "t": "2026-12-31T03:00:00Z",
-   "opp": "Kamloops Blazers",
-   "s": "Kamloops",
-   "home": false
-  },
-  {
-   "team": "prospect",
-   "who": "Cherepanov",
-   "club": "Kamloops Blazers",
-   "t": "2026-12-31T03:00:00Z",
-   "opp": "Victoria Royals",
-   "s": "Victoria",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -600,37 +612,37 @@
  ],
  "top": [
   {
-   "t": "Polisen varnar: 60 viltolyckor senaste dygnet",
-   "sum": "Ett 60-tal viltolyckor har inträffat under det senaste dygnet, uppger polisen på sin hemsida. Nu uppmanas bilister till försiktighet.",
-   "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-60-viltolyckor-senaste-dygnet",
+   "t": "Nytt forskningsprojekt: Kan AI hjälpa dig med nyårslöftet?",
+   "sum": "Av alla de som avlägger nyårslöften har faktiskt över hälften lyckats hålla dem ett år senare, men det är fortfarande många som kämpar med självdisciplinen. Nu ska ett nytt forskningsprojekt undersöka om en AI-coach kan göra det lättare att lyckas.",
+   "url": "https://www.svt.se/nyheter/inrikes/nytt-forskningsprojekt-kan-ai-hjalpa-dig-med-nyarsloftet",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Professor: Putin bollar upp inför samtal med Europa",
-   "sum": "Vladimir Putins ursäktande samtal till Finlands president Alexander Stubb kan vara ett sätt för den ryske presidenten att markera vilka europeiska ledare han vill föra dialog med. Det säger Katri Pynnöniemi, professor i rysk säkerhetspolitik vid Helsingfors universitet, till TT.",
-   "url": "https://omni.se/professor-putin-bollar-upp-infor-samtal-med-europa/a/j3z4Vn",
+   "t": "Minst 65 döda efter lavin i Kashmir",
+   "sum": "Minst 65 personer befaras ha dött i en lavin i byn Gurez i den indiskkontrollerade delen av Kashmir. Det uppger Indiens forskningsminister Jitendra Singh för AP.",
+   "url": "https://omni.se/60-befaras-doda-efter-lavin-i-kashmir/a/pMp3Jj",
    "src": "Omni"
   },
   {
-   "t": "USA har attackerat Kuba",
-   "sum": "USA har attackerat Kubas huvudstad Havanna. SVT rapporterar direkt med den senaste händelseutvecklingen.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba",
+   "t": "Gott nytt år, 2026 är slut! Skriv av dig i SVT:s nyårschatt",
+   "sum": "Vad gör du denna nyårsafton? Firar du att 2026 äntligen är över – eller något kul som väntar? Oavsett om det blir fest, middag eller soffläge för dig så får du gärna dela med dig i SVT:s nyårschatt. Gott nytt år!",
+   "url": "https://www.svt.se/nyheter/inrikes/gott-nytt-ar-2026-ar-slut-skriv-av-dig-i-svts-nyarschatt",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "Vittnet: Nio-tio personer slungades ur bussen",
+   "sum": "Vittnet Cihan Simsek färdades med researrangören Digere bakom den olycksdrabbade bussen i Turkiet under natten mot torsdagen. Han berättar för AFP att bussen plötsligt störtade ut över vägkanten i en brant bergssluttning, i riktning mot staden Tortum.",
+   "url": "https://omni.se/vittnet-nio-tio-personer-slungades-ur-bussen/a/8PBeQd",
+   "src": "Omni"
   },
   {
    "t": "El Niño driver på kraftigt oväder i USA: ”Tidsmaskin för klimatet”",
    "sum": "Dödsfall, strömavbrott och inställda nyårsfiranden drabbar USA när kraftigt regn- och snöoväder slår mot kusterna. Inför nyårshelgen varnas invånare i Kalifornien för livsfarliga översvämningar. Oceanografen Ola Kalén är inte förvånad över ovädrets framfart. – Det är ett ganska typiskt mönster för en kraftig El Niño.",
    "url": "https://www.svt.se/nyheter/utrikes/el-nino-driver-pa-kraftigt-ovader-i-usa-tidsmaskin-for-klimatet",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "Forskaren: AI-hastigheten i sig är ett hot mot samhällssystemen",
-   "sum": "AI-utvecklingen fortsätter i rasande takt, med AI-genererade cyberangrepp som följd. Hastigheten i sig är hot mot ett så digitaliserat land som Sverige, menar forskaren Carl Heath vid Rise. – Det här innebär att vi på kort tid nu behöver hitta sätt att rusta och skydda oss på ett bättre och mera effektfullt sätt än vad vi kanske någonsin har gjort tidigare, säger han.",
-   "url": "https://www.svt.se/nyheter/inrikes/forskaren-ai-hastigheten-i-sig-ar-ett-hot-mot-samhallssystemen",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-31T02:01+01:00",
+ "topUpdated": "2026-12-31T13:16+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -697,7 +709,7 @@
     {
      "lg": "AHL",
      "team": "Syracuse Crunch",
-     "gp": 26,
+     "gp": 27,
      "g": 4,
      "a": 1,
      "p": 5,
@@ -710,7 +722,7 @@
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 0–1 mot Hamilton"
+    "vs": "vinst 2–1 mot Hamilton"
    }
   },
   {
