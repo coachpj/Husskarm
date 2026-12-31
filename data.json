@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:16:07+01:00",
+ "updated": "2026-12-31T20:53:26+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -30,8 +30,8 @@
    "lg": "OHL",
    "dr": "2026 R5 #155",
    "s": "30 GP · 13 M · 24 A · 37 P · +9",
-   "l5": "2+3=5",
-   "l5p": 5,
+   "l5": "2+2=4",
+   "l5p": 4,
    "note": "Ny lagkapten i London. Energispelare som utvecklat sitt passningsspel. Har åtagit sig att spela för Ohio State längre fram."
   },
   {
@@ -612,37 +612,37 @@
  ],
  "top": [
   {
-   "t": "Nytt forskningsprojekt: Kan AI hjälpa dig med nyårslöftet?",
-   "sum": "Av alla de som avlägger nyårslöften har faktiskt över hälften lyckats hålla dem ett år senare, men det är fortfarande många som kämpar med självdisciplinen. Nu ska ett nytt forskningsprojekt undersöka om en AI-coach kan göra det lättare att lyckas.",
-   "url": "https://www.svt.se/nyheter/inrikes/nytt-forskningsprojekt-kan-ai-hjalpa-dig-med-nyarsloftet",
+   "t": "USA inför tullar på koppar",
+   "sum": "USA inför handelstullar om 15 procent på raffinerad koppar från och med fredag, meddelar Vita huset.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-infor-tullar-pa-koppar",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Minst 65 döda efter lavin i Kashmir",
-   "sum": "Minst 65 personer befaras ha dött i en lavin i byn Gurez i den indiskkontrollerade delen av Kashmir. Det uppger Indiens forskningsminister Jitendra Singh för AP.",
-   "url": "https://omni.se/60-befaras-doda-efter-lavin-i-kashmir/a/pMp3Jj",
+   "t": "SMHI varnar för ishalka och snöfall på årets första dag",
+   "sum": "I delar av Sverige inleds det nya året med risk för kraftigt snöfall och plötslig ishalka.",
+   "url": "https://omni.se/smhi-varnar-for-ishalka-och-snofall-pa-arets-forsta-dag/a/kM32rk",
    "src": "Omni"
   },
   {
-   "t": "Gott nytt år, 2026 är slut! Skriv av dig i SVT:s nyårschatt",
-   "sum": "Vad gör du denna nyårsafton? Firar du att 2026 äntligen är över – eller något kul som väntar? Oavsett om det blir fest, middag eller soffläge för dig så får du gärna dela med dig i SVT:s nyårschatt. Gott nytt år!",
-   "url": "https://www.svt.se/nyheter/inrikes/gott-nytt-ar-2026-ar-slut-skriv-av-dig-i-svts-nyarschatt",
+   "t": "Sofia Yohannes: Nu börjar kampen om partiernas framtid",
+   "sum": "Mellanårsvalet blev ett historiskt bakslag för Donald Trump. I flera områden där Republikanerna normalt vinner – vann nu Demokraterna. – Genom mina möten och resor förstod jag att det fanns en besvikelse, men hur utbredd den var skulle inte visa sig förrän under valnatten, säger SVT:s USA-korrespondent Sofia Yohannes,",
+   "url": "https://www.svt.se/nyheter/utrikes/sofia-yohannes-nu-borjar-kampen-om-partiernas-framtid",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Vittnet: Nio-tio personer slungades ur bussen",
-   "sum": "Vittnet Cihan Simsek färdades med researrangören Digere bakom den olycksdrabbade bussen i Turkiet under natten mot torsdagen. Han berättar för AFP att bussen plötsligt störtade ut över vägkanten i en brant bergssluttning, i riktning mot staden Tortum.",
-   "url": "https://omni.se/vittnet-nio-tio-personer-slungades-ur-bussen/a/8PBeQd",
+   "t": "Nyhetsåret 2026",
+   "sum": "",
+   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Föräldrar uppmanas ta ansvar: ”Fullständigt livsfarligt”",
+   "sum": "Mellandagarna har inneburit en stor mängd polisinsatser kopplade till fyrverkerier, rapporterar Aftonbladet. Polisen uppmanar nu föräldrar att ”ta ansvar” och ställa relevanta frågor till sina barn för att förhindra allvarliga olyckor.",
+   "url": "https://omni.se/foraldrar-uppmanas-ta-ansvar-livsfarligt/a/vkO0w5",
    "src": "Omni"
-  },
-  {
-   "t": "El Niño driver på kraftigt oväder i USA: ”Tidsmaskin för klimatet”",
-   "sum": "Dödsfall, strömavbrott och inställda nyårsfiranden drabbar USA när kraftigt regn- och snöoväder slår mot kusterna. Inför nyårshelgen varnas invånare i Kalifornien för livsfarliga översvämningar. Oceanografen Ola Kalén är inte förvånad över ovädrets framfart. – Det är ett ganska typiskt mönster för en kraftig El Niño.",
-   "url": "https://www.svt.se/nyheter/utrikes/el-nino-driver-pa-kraftigt-ovader-i-usa-tidsmaskin-for-klimatet",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-31T13:16+01:00",
+ "topUpdated": "2026-12-31T20:53+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
