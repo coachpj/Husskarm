@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:36:08+01:00",
+ "updated": "2026-12-31T02:01:26+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -294,16 +294,6 @@
    "game": "Vancouver Giants 2–3 Kamloops Blazers",
    "sum": "0 i plus/minus, 1 skott, 2 utvisningsminuter.",
    "auto": true
-  },
-  {
-   "id": "2026-12-26-Joki-2701563",
-   "d": "2026-12-26",
-   "who": "Atte Joki",
-   "kind": "out",
-   "title": "Joki inte med när HIFK vann 5–1 mot KalPa",
-   "game": "KalPa 1–5 HIFK",
-   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
-   "auto": true
   }
  ],
  "next": [
@@ -548,6 +538,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Vaněček",
+   "club": "Tri-City Americans",
+   "t": "2027-01-07T01:00:00Z",
+   "opp": "Prince Albert Raiders",
+   "s": "Prince Albert",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Gorzynski",
+   "club": "Prince Albert Raiders",
+   "t": "2027-01-07T01:00:00Z",
+   "opp": "Tri-City Americans",
+   "s": "Tri-City",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2027-01-07T03:00:00Z",
    "opp": "San Jose Sharks",
@@ -592,9 +600,9 @@
  ],
  "top": [
   {
-   "t": "USA har attackerat Kuba",
-   "sum": "USA har attackerat Kubas huvudstad Havanna. SVT rapporterar direkt med den senaste händelseutvecklingen.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba",
+   "t": "Polisen varnar: 60 viltolyckor senaste dygnet",
+   "sum": "Ett 60-tal viltolyckor har inträffat under det senaste dygnet, uppger polisen på sin hemsida. Nu uppmanas bilister till försiktighet.",
+   "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-60-viltolyckor-senaste-dygnet",
    "src": "SVT Nyheter"
   },
   {
@@ -602,6 +610,12 @@
    "sum": "Vladimir Putins ursäktande samtal till Finlands president Alexander Stubb kan vara ett sätt för den ryske presidenten att markera vilka europeiska ledare han vill föra dialog med. Det säger Katri Pynnöniemi, professor i rysk säkerhetspolitik vid Helsingfors universitet, till TT.",
    "url": "https://omni.se/professor-putin-bollar-upp-infor-samtal-med-europa/a/j3z4Vn",
    "src": "Omni"
+  },
+  {
+   "t": "USA har attackerat Kuba",
+   "sum": "USA har attackerat Kubas huvudstad Havanna. SVT rapporterar direkt med den senaste händelseutvecklingen.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba",
+   "src": "SVT Nyheter"
   },
   {
    "t": "El Niño driver på kraftigt oväder i USA: ”Tidsmaskin för klimatet”",
@@ -614,15 +628,9 @@
    "sum": "AI-utvecklingen fortsätter i rasande takt, med AI-genererade cyberangrepp som följd. Hastigheten i sig är hot mot ett så digitaliserat land som Sverige, menar forskaren Carl Heath vid Rise. – Det här innebär att vi på kort tid nu behöver hitta sätt att rusta och skydda oss på ett bättre och mera effektfullt sätt än vad vi kanske någonsin har gjort tidigare, säger han.",
    "url": "https://www.svt.se/nyheter/inrikes/forskaren-ai-hastigheten-i-sig-ar-ett-hot-mot-samhallssystemen",
    "src": "SVT Nyheter"
-  },
-  {
-   "t": "AI-manipulerat eller äkta: Kan du se skillnaden?",
-   "sum": "Kan du se vad som är äkta och vad som är AI-manipulerat? Kan du snabbt och självsäkert upptäcka en deepfake? Är ditt nyårslöfte att aldrig mer bli lurad av fejkade videor? Här har du chansen att hårdträna ditt AI-öga – testa SVT:s quiz!",
-   "url": "https://www.svt.se/nyheter/inrikes/ai-manipulerat-eller-akta-kan-du-se-skillnaden",
-   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2026-12-31T00:36+01:00",
+ "topUpdated": "2026-12-31T02:01+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -702,7 +710,7 @@
     "g": 0,
     "a": 0,
     "pm": 0,
-    "vs": "förlust 0–0 mot Hamilton"
+    "vs": "förlust 0–1 mot Hamilton"
    }
   },
   {
