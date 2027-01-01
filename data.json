@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:22:55+01:00",
+ "updated": "2027-01-01T13:45:33+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -151,6 +151,29 @@
  "games": [
   {
    "team": "dallas",
+   "d": "2026-12-31",
+   "title": "Dallas Stars 4–5 New York Rangers",
+   "res": "L",
+   "sc": [
+    "Wyatt Johnston 2 (PP)",
+    "Roope Hintz (PP)",
+    "Thomas Harley (PP)"
+   ],
+   "note": "C. DeSmith 18 räddningar"
+  },
+  {
+   "team": "texas",
+   "d": "2026-12-31",
+   "title": "Texas Stars 2–3 Iowa Wild",
+   "res": "OTL",
+   "sc": [
+    "Charlie Paquette (PP)",
+    "Cameron Hughes"
+   ],
+   "note": ""
+  },
+  {
+   "team": "dallas",
    "d": "2026-12-29",
    "title": "Dallas Stars 2–5 Ottawa Senators",
    "res": "L",
@@ -168,33 +191,19 @@
     "Harrison Scott"
    ],
    "note": ""
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-27",
-   "title": "Dallas Stars 2–3 Montréal Canadiens",
-   "res": "OTL",
-   "sc": [
-    "Wyatt Johnston 2"
-   ],
-   "note": "J. Oettinger 28 räddningar"
-  },
-  {
-   "team": "dallas",
-   "d": "2026-12-22",
-   "title": "Dallas Stars 5–2 Calgary Flames",
-   "res": "W",
-   "sc": [
-    "Wyatt Johnston",
-    "Jason Robertson",
-    "Joel Kiviranta",
-    "Jamie Benn",
-    "Oskar Bäck"
-   ],
-   "note": "J. Oettinger 23 räddningar"
   }
  ],
  "news": [
+  {
+   "id": "2026-12-31-Vaněček-1023478",
+   "d": "2026-12-31",
+   "who": "Jakub Vaněček",
+   "kind": "out",
+   "title": "Vaněček inte med när Tri-City föll 2–4 mot Spokane",
+   "game": "Tri-City Americans 2–4 Spokane Chiefs",
+   "sum": "Fanns inte i matchprotokollet. Orsaken framgår inte av ligans data – se Prospekt-radarn.",
+   "auto": true
+  },
   {
    "id": "2026-12-31-Brown-29351",
    "d": "2026-12-31",
@@ -297,29 +306,6 @@
   }
  ],
  "next": [
-  {
-   "team": "texas",
-   "t": "2027-01-01T00:00:00Z",
-   "opp": "Iowa Wild",
-   "s": "Iowa",
-   "home": false
-  },
-  {
-   "team": "dallas",
-   "t": "2027-01-01T02:00:00Z",
-   "opp": "New York Rangers",
-   "s": "New York",
-   "home": true
-  },
-  {
-   "team": "prospect",
-   "who": "Vaněček",
-   "club": "Tri-City Americans",
-   "t": "2027-01-01T02:05:00Z",
-   "opp": "Spokane Chiefs",
-   "s": "Spokane",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Gorzynski",
@@ -580,37 +566,37 @@
  ],
  "top": [
   {
-   "t": "Här ringdes 2027 in",
-   "sum": "Skådespelaren Gustaf Hammarsten fick äran att ringa in det nya året. Hör honom läsa Alfred Tennysons dikt ”Nyårsklockan”.",
-   "url": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in",
+   "t": "SMHI varnar för trafikläget",
+   "sum": "Ett kraftigt snöfall har dragit in över Mellansverige på nyårsdagen. SMHI varnar för att det kan leda till problem i trafiken.",
+   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-trafiklaget",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Ukraina vinner mark: ”Det bästa året sedan 2023”",
-   "sum": "För första gången på flera år är det Ukraina och inte Ryssland som har medvind på slagfältet, skriver New York Times.",
-   "url": "https://omni.se/ukraina-vinner-mark-det-basta-aret-sedan-2023/a/QrxQGx",
+   "t": "Putins nyårstal: ”Vi kommer att segra”",
+   "sum": "Ryssland ska gå segrande ur kriget i Ukraina. Det löftet gav Vladimir Putin i sitt nyårstal, där han också hyllade de ryska soldaterna som hjältar, rapporterar den oberoende ryska exiltidningen Meduza.",
+   "url": "https://omni.se/putins-nyarstal-vi-kommer-att-segra/a/lMzpmA",
    "src": "Omni"
   },
   {
-   "t": "Sofia Yohannes: Nu börjar kampen om partiernas framtid",
-   "sum": "Mellanårsvalet blev ett historiskt bakslag för Donald Trump. I flera områden där Republikanerna normalt vinner – vann nu Demokraterna. – Genom mina möten och resor förstod jag att det fanns en besvikelse, men hur utbredd den var skulle inte visa sig förrän under valnatten, säger SVT:s USA-korrespondent Sofia Yohannes,",
-   "url": "https://www.svt.se/nyheter/utrikes/sofia-yohannes-nu-borjar-kampen-om-partiernas-framtid",
+   "t": "Fyrverkerier mot polis och våldtäkt utomhus – så var nyårsnatten",
+   "sum": "Fyrverkerier mot polis, pistolskott på tolvslaget och en misstänkt våldtäkt i ett skogsparti. Nyårsnatten blev stökig på flera platser i landet. – Jag ställer mig frågan: var är alla vårdnadshavare? säger polisens presstalesperson Mats Pettersson till NT.",
+   "url": "https://www.svt.se/nyheter/inrikes/fyrverkerier-mot-polis-och-valdtakt-utomhus-sa-var-nyarsnatten",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Expert: Ingen fred 2027 – kriget är Putins identitet",
-   "sum": "Sannolikheten för att det blir fred i Ukraina nästa år är mycket liten, enligt experter som TV4 Nyheterna pratat med. Ingen av dem tror på något större genombrott.",
-   "url": "https://omni.se/expert-ingen-fred-2027-krig-ar-putins-identitet/a/JnEk9b",
-   "src": "Omni"
+   "t": "Sju positiva miljönyheter du kan ha missat från 2026",
+   "sum": "Rekordstora områden återskapas, tigern är på väg tillbaka och solenergin går fortsatt starkt. 2026 bjöd på flera ljusglimtar inom klimat- och miljöområdet.",
+   "url": "https://www.svt.se/nyheter/utrikes/sju-positiva-miljonyheter-du-kan-ha-missat",
+   "src": "SVT Nyheter"
   },
   {
-   "t": "Nyhetsåret 2026",
-   "sum": "",
-   "url": "https://www.svt.se/nyheter/inrikes/quiz-har-du-koll-pa-nyhetsaret-2026",
+   "t": "Flera skadade i explosion vid nyårsfirande i Frankrike",
+   "sum": "20 personer har skadats, varav sex allvarligt, i en explosion vid en nyårsbrasa i Frankrike.",
+   "url": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2027-01-01T02:22+01:00",
+ "topUpdated": "2027-01-01T13:45+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
