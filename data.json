@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:45:33+01:00",
+ "updated": "2027-01-01T21:51:08+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -52,8 +52,8 @@
    "lg": "WHL",
    "dr": "2026 R7 #219",
    "s": "32 GP · 3 M · 12 A · 15 P · +6",
-   "l5": "0+2=2",
-   "l5p": 2,
+   "l5": "0+1=1",
+   "l5p": 1,
    "note": "Rysk back, kom från NAHL (31 poäng på 56 matcher). Valdes av Kamloops i CHL:s importdraft."
   },
   {
@@ -522,6 +522,24 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2027-01-08T16:30:00Z",
+   "opp": "Ässät",
+   "s": "Ässät",
+   "home": true
+  },
+  {
+   "team": "prospect",
+   "who": "Goos",
+   "club": "BIK Karlskoga",
+   "t": "2027-01-08T18:00:00Z",
+   "opp": "Vimmerby HC",
+   "s": "Vimmerby",
+   "home": false
+  },
+  {
    "team": "texas",
    "t": "2027-01-09T01:00:00Z",
    "opp": "Manitoba Moose",
@@ -566,37 +584,37 @@
  ],
  "top": [
   {
-   "t": "SMHI varnar för trafikläget",
-   "sum": "Ett kraftigt snöfall har dragit in över Mellansverige på nyårsdagen. SMHI varnar för att det kan leda till problem i trafiken.",
-   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-trafiklaget",
+   "t": "Minst 29 döda i militär attack mot väpnad grupp i Colombia",
+   "sum": "Minst 29 medlemmar av den väpnade gruppen Conquistadores de la Sierra Nevada (ACSN) har dödats i en militär flygattack i norra Colombia. Det uppger landets president Abelardo De La Espriella.",
+   "url": "https://www.svt.se/nyheter/utrikes/minst-29-doda-i-militar-attack-mot-vapnad-grupp-i-colombia",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Putins nyårstal: ”Vi kommer att segra”",
-   "sum": "Ryssland ska gå segrande ur kriget i Ukraina. Det löftet gav Vladimir Putin i sitt nyårstal, där han också hyllade de ryska soldaterna som hjältar, rapporterar den oberoende ryska exiltidningen Meduza.",
-   "url": "https://omni.se/putins-nyarstal-vi-kommer-att-segra/a/lMzpmA",
+   "t": "Många halkolyckor i trafiken: ”Väldigt, väldigt halt”",
+   "sum": "Det har inträffat flera trafikolyckor på grund av halt väglag i kväll. Mellan Alingsås och Vårgårda krockade fem fordon med varandra, något som orsakat stora trafikstörningar på E20.",
+   "url": "https://omni.se/manga-halkolyckor-i-trafiken-en-fruktansvard-halka/a/6Pkpwe",
    "src": "Omni"
   },
   {
-   "t": "Fyrverkerier mot polis och våldtäkt utomhus – så var nyårsnatten",
-   "sum": "Fyrverkerier mot polis, pistolskott på tolvslaget och en misstänkt våldtäkt i ett skogsparti. Nyårsnatten blev stökig på flera platser i landet. – Jag ställer mig frågan: var är alla vårdnadshavare? säger polisens presstalesperson Mats Pettersson till NT.",
-   "url": "https://www.svt.se/nyheter/inrikes/fyrverkerier-mot-polis-och-valdtakt-utomhus-sa-var-nyarsnatten",
+   "t": "Efter USA:s bombning – så ser det ut i Havanna",
+   "sum": "Internationella medier har för första gången fått besöka den militära industrianläggning nära Havannas hamn – som USA bombade under mellandagarna.",
+   "url": "https://www.svt.se/nyheter/utrikes/efter-usas-bombning-sa-ser-det-ut-i-havanna",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Sju positiva miljönyheter du kan ha missat från 2026",
-   "sum": "Rekordstora områden återskapas, tigern är på väg tillbaka och solenergin går fortsatt starkt. 2026 bjöd på flera ljusglimtar inom klimat- och miljöområdet.",
-   "url": "https://www.svt.se/nyheter/utrikes/sju-positiva-miljonyheter-du-kan-ha-missat",
-   "src": "SVT Nyheter"
+   "t": "Fortsatta varningar under kvällen: ”Vägar kan frysa på”",
+   "sum": "Det finns fortfarande all anledning för nyårsresenärer att ta det försiktigt i trafiken, trots att SMHI:s gula vädervarningar inte längre gäller. Det säger myndighetens meteorolog Viktor Bergman till Ekot.",
+   "url": "https://omni.se/fortsatta-varningar-under-kvallen-vagar-kan-frysa-pa/a/AR368E",
+   "src": "Omni"
   },
   {
-   "t": "Flera skadade i explosion vid nyårsfirande i Frankrike",
-   "sum": "20 personer har skadats, varav sex allvarligt, i en explosion vid en nyårsbrasa i Frankrike.",
-   "url": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike",
+   "t": "Pokémonliga fast – misstänks för miljonstölder",
+   "sum": "Tre män i 40-årsåldern har gripits, misstänkta för en stöldturné av bland annat Pokémonkort till ett potentiellt värde av nästan 1,5 miljoner kronor, rapporterar Ystads Allehanda.",
+   "url": "https://www.svt.se/nyheter/inrikes/pokemonliga-fast-misstanks-for-miljonstolder",
    "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2027-01-01T13:45+01:00",
+ "topUpdated": "2027-01-01T21:51+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
