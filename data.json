@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:58:17+01:00",
+ "updated": "2027-01-02T12:25:54+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -593,11 +593,29 @@
    "home": false
   },
   {
+   "team": "prospect",
+   "who": "Cherepanov",
+   "club": "Kamloops Blazers",
+   "t": "2027-01-09T03:00:00Z",
+   "opp": "Everett Silvertips",
+   "s": "Everett",
+   "home": true
+  },
+  {
    "team": "dallas",
    "t": "2027-01-09T03:00:00Z",
    "opp": "Anaheim Ducks",
    "s": "Anaheim",
    "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Schmidt",
+   "club": "Victoria Royals",
+   "t": "2027-01-09T03:05:00Z",
+   "opp": "Portland Winterhawks",
+   "s": "Portland",
+   "home": true
   },
   {
    "team": "dallas",
@@ -637,27 +655,15 @@
  ],
  "top": [
   {
-   "t": "Tankfartyg i brand utanför Danmark – besättningen evakueras",
-   "sum": "Ett tankfartyg har fattat eld till havs utanför danska Hirtshals, rapporterar danska TV2 Nord. En omfattande räddningsinsats pågår och flera personer ur besättningen har förts i land med helikopter. Ytterligare besättningsmedlemmar behöver evakueras.",
-   "url": "https://www.svt.se/nyheter/utrikes/tankfartyg-i-brand-utanfor-danmark-besattningen-evakueras",
+   "t": "USA och Israel har inlett storskalig attack mot Iran",
+   "sum": "USA och Israel har inlett en omfattande gemensam militär operation mot Iran. Landet har även gått till motangrepp. ”Iran kommer aldrig att få ha kärnvapen!” skriver Donald Trump som motivering på Truth Social.",
+   "url": "https://www.svt.se/nyheter/utrikes/usa-och-israel-har-inlett-storskalig-attack-mot-iran",
    "src": "SVT Nyheter"
   },
   {
-   "t": "USA och Israel genomför nya storskaliga anfall mot Iran – explosioner i flera städer",
-   "sum": "USA och Israel har återupptagit attackerna mot Iran. Sent på fredagskvällen hördes explosioner i flera iranska städer, däribland Teheran. Attackerna ska ha riktats mot minst 16 städer, skriver New York Times med hänvisning till iranska statsmedier.",
-   "url": "https://omni.se/flera-explosioner-i-iran/a/53nABW",
-   "src": "Omni"
-  },
-  {
-   "t": "SMHI varnar för trafikläget",
-   "sum": "Ett kraftigt snöfall har dragit in över Mellansverige på nyårsdagen. SMHI varnar för att det kan leda till problem i trafiken.",
-   "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-trafiklaget",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "Källor: Israel har försökt döda högste ledaren",
-   "sum": "Israel har försökt döda Irans högste ledare Mojtaba Khamenei, enligt källor till Axios. Det är oklart om försöket lyckats.",
-   "url": "https://omni.se/kallor-har-forsokt-doda-hogste-ledaren/a/0v4ep2",
+   "t": "Busch om attackerna: Riskerar att eskalera läget",
+   "sum": "Utrikesminister Ebba Busch kommenterar nattens Iranattacker:",
+   "url": "https://omni.se/busch-om-attackerna-riskerar-att-eskalera-situationen/a/vkOvEw",
    "src": "Omni"
   },
   {
@@ -665,9 +671,15 @@
    "sum": "Tre män i 40-årsåldern har gripits, misstänkta för en stöldturné av bland annat Pokémonkort till ett potentiellt värde av nästan 1,5 miljoner kronor, rapporterar Ystads Allehanda.",
    "url": "https://www.svt.se/nyheter/inrikes/pokemonliga-fast-misstanks-for-miljonstolder",
    "src": "SVT Nyheter"
+  },
+  {
+   "t": "SVT granskar ditt flöde – tipsa Verifieringshjälpen",
+   "sum": "Vilka bilder och videor i ditt flöde behöver du hjälp att granska? Nu är det enklare än någonsin att tipsa SVT Nyheters verifieringsreportrar.",
+   "url": "https://www.svt.se/nyheter/inrikes/nu-kan-du-tipsa-svt-verifierar-med-verifieringshjalpen",
+   "src": "SVT Nyheter"
   }
  ],
- "topUpdated": "2027-01-02T02:58+01:00",
+ "topUpdated": "2027-01-02T12:25+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
