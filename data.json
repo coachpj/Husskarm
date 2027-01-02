@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:25:54+01:00",
+ "updated": "2027-01-02T19:19:57+01:00",
  "prospects": [
   {
    "n": "Cameron Schmidt",
@@ -195,6 +195,16 @@
  ],
  "news": [
   {
+   "id": "2027-01-02-Joki-2701589",
+   "d": "2027-01-02",
+   "who": "Atte Joki",
+   "kind": "out",
+   "title": "Joki inte med när HIFK vann 5–1 mot Tappara",
+   "game": "HIFK 5–1 Tappara",
+   "sum": "Fanns inte i matchens spelarstatistik. Orsaken framgår inte – se Prospekt-radarn.",
+   "auto": true
+  },
+  {
    "id": "2027-01-01-Schmidt-1023484",
    "d": "2027-01-01",
    "who": "Cameron Schmidt",
@@ -316,15 +326,6 @@
   }
  ],
  "next": [
-  {
-   "team": "prospect",
-   "who": "Joki",
-   "club": "HIFK",
-   "t": "2027-01-02T14:00:00Z",
-   "opp": "Tappara",
-   "s": "Tappara",
-   "home": true
-  },
   {
    "team": "prospect",
    "who": "Brown",
@@ -618,6 +619,24 @@
    "home": true
   },
   {
+   "team": "prospect",
+   "who": "Joki",
+   "club": "HIFK",
+   "t": "2027-01-09T15:00:00Z",
+   "opp": "Ilves",
+   "s": "Ilves",
+   "home": false
+  },
+  {
+   "team": "prospect",
+   "who": "Wilde Larsen",
+   "club": "Linköping HC J20",
+   "t": "2027-01-09T15:00:00Z",
+   "opp": "Tingsryds AIF J20",
+   "s": "Tingsryds",
+   "home": false
+  },
+  {
    "team": "dallas",
    "t": "2027-01-10T02:00:00Z",
    "opp": "Los Angeles Kings",
@@ -655,31 +674,31 @@
  ],
  "top": [
   {
-   "t": "USA och Israel har inlett storskalig attack mot Iran",
-   "sum": "USA och Israel har inlett en omfattande gemensam militär operation mot Iran. Landet har även gått till motangrepp. ”Iran kommer aldrig att få ha kärnvapen!” skriver Donald Trump som motivering på Truth Social.",
-   "url": "https://www.svt.se/nyheter/utrikes/usa-och-israel-har-inlett-storskalig-attack-mot-iran",
+   "t": "Trumps budskap: USA lämnar inte",
+   "sum": "President Donald Trump höll under lördagen en pressträff med anledning av nattens eskalering av kriget mellan USA, Israel och Iran. – Vi har utfört massiva och förödande attacker mot Iran för att förgöra hotet som denna terroristregim utgör, säger Trump. Enligt USA:s försvarschef angreps över 1 000 mål under attackerna.",
+   "url": "https://www.svt.se/nyheter/utrikes/trumps-budskap-usa-lamnar-inte",
    "src": "SVT Nyheter"
   },
   {
-   "t": "Busch om attackerna: Riskerar att eskalera läget",
-   "sum": "Utrikesminister Ebba Busch kommenterar nattens Iranattacker:",
-   "url": "https://omni.se/busch-om-attackerna-riskerar-att-eskalera-situationen/a/vkOvEw",
+   "t": "AI-manipulerat eller äkta: Kan du se skillnaden?",
+   "sum": "Kan du se vad som är äkta och vad som är AI-manipulerat? Kan du snabbt och självsäkert upptäcka en deepfake? Är ditt nyårslöfte att aldrig mer bli lurad av fejkade videor? Här har du chansen att hårdträna ditt AI-öga – testa SVT:s quiz!",
+   "url": "https://www.svt.se/nyheter/inrikes/ai-manipulerat-eller-akta-kan-du-se-skillnaden",
+   "src": "SVT Nyheter"
+  },
+  {
+   "t": "Iranier vågar inte hoppas på förändring efter anfallen",
+   "sum": "Iranier som Ekot pratat med tror inte att de nya attackerna mot regimen kommer att leda till några större förändringar.",
+   "url": "https://omni.se/iranier-vagar-inte-hoppas-pa-forandring-efter-anfallen/a/Pvy6BJ",
    "src": "Omni"
   },
   {
-   "t": "Pokémonliga fast – misstänks för miljonstölder",
-   "sum": "Tre män i 40-årsåldern har gripits, misstänkta för en stöldturné av bland annat Pokémonkort till ett potentiellt värde av nästan 1,5 miljoner kronor, rapporterar Ystads Allehanda.",
-   "url": "https://www.svt.se/nyheter/inrikes/pokemonliga-fast-misstanks-for-miljonstolder",
-   "src": "SVT Nyheter"
-  },
-  {
-   "t": "SVT granskar ditt flöde – tipsa Verifieringshjälpen",
-   "sum": "Vilka bilder och videor i ditt flöde behöver du hjälp att granska? Nu är det enklare än någonsin att tipsa SVT Nyheters verifieringsreportrar.",
-   "url": "https://www.svt.se/nyheter/inrikes/nu-kan-du-tipsa-svt-verifierar-med-verifieringshjalpen",
-   "src": "SVT Nyheter"
+   "t": "Europeiska länder skickar hjälp till Iranmål på Cypern",
+   "sum": "Frankrike, Italien och Grekland har alla skickat militär hjälp till södra Cypern, där den brittiska basen Akrotiri är en måltavla för iranska attacker. Det rapporterar AFP.",
+   "url": "https://omni.se/europeiska-lander-skickar-hjalp-till-iranmal-pa-cypern/a/2v3MeB",
+   "src": "Omni"
   }
  ],
- "topUpdated": "2027-01-02T12:25+01:00",
+ "topUpdated": "2027-01-02T19:19+01:00",
  "tett": [
   {
    "n": "Michael Brandsegg-Nygård",
@@ -770,20 +789,20 @@
     {
      "lg": "SHL",
      "team": "Malmö",
-     "gp": 25,
-     "g": 8,
+     "gp": 26,
+     "g": 9,
      "a": 7,
-     "p": 15,
+     "p": 16,
      "pm": null
     }
    ],
    "last": {
-    "d": "2026-12-30",
+    "d": "2027-01-02",
     "lg": "SHL",
-    "g": 0,
-    "a": 4,
+    "g": 1,
+    "a": 0,
     "pm": null,
-    "vs": "vinst 6–2 mot Växjö"
+    "vs": "vinst 5–1 mot Djurgårdens"
    },
    "c2": {
     "1109942": [
@@ -947,6 +966,12 @@
      1,
      0,
      4
+    ],
+    "1110137": [
+     "2027-01-02",
+     1,
+     1,
+     0
     ]
    }
   }
